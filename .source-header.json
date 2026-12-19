@@ -1,0 +1,12 @@
+{
+  "include": [
+    "README.md",
+    "docs/**/*.md"
+  ],
+  "exclude": [
+    "**/*.bak",
+    "**/*.bak/**",
+    "raw/**",
+    "catalog/**"
+  ]
+}

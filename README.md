@@ -1,6 +1,6 @@
 ---
 title: must-read-papers
-description: 세계 최상위 연구 세미나 기준 인공지능 코딩 에이전트·에이전트 운영체제·소프트웨어 공학 제어 필독 정본(8대 기둥 48편), 19대 개발 방법론·실무 하네스(affaan-m/ECC 포함)·11개 글로벌 기업 사례 및 20개 저장소 적대적 감사 원장
+description: 인공지능 코딩 에이전트·에이전트 운영체제·소프트웨어 공학 제어와 관련해 읽어 두어야 할 문서(8대 기둥 48편), 19대 개발 방법론·실무 하네스(affaan-m/ECC 포함)·11개 기업 사례 및 20개 저장소 적대적 감사 원장
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
@@ -10,15 +10,15 @@ updated_date: '2026-12-19'
 
 # must-read-papers
 
-- **소개**: 세계 최상위 연구 세미나 기준으로 인공지능(Artificial Intelligence) 코딩 에이전트·에이전트 운영체제·소프트웨어 공학 제어 필독 정본(8대 기둥 48편), 19대 개발 방법론·실무 하네스(`affaan-m/ECC` 포함)·11개 글로벌 기업 사례, 20개 저장소 적대적 감사 원장, 반증 가능한 실험 가설을 정리한 무중복 연구 아카이브입니다.
-- **실측 · 특징**: v1 123편(2.35MB)에서 단일 논지 1편 원칙으로 48편 무중복 정본(동료 심사·원전 32편 `66.7%`, 명시 태그 최전선 프리프린트 16편 `33.3%`, 중복 `0건`, 허위 식별자 `0건`)으로 압축했고, 20개 저장소 42건 적대적 감사 원장과 건전 수식 5종·반증 가능 가설 `H1~H4`를 고정했습니다.
-- **핵심 정본 · 읽기 순서**: [최우선 핵심 12선 (Starter Pack)](#3-빠른-시작) · [세계 최상위 핵심 필독 정본 48편 (01)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) · [19대 방법론·실무 하네스·11개 기업 사례 (02)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md)
-- **체계 · 문서 지도**: [8대 기둥 체계 정본 (01)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론·기업 사례 총람 (02)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [이론·가설·미해결 과제 (04)](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [전체 문서 (docs/)](docs/)
-- **감사 · 출처**: [적대적 인용·방법론 감사 원장 (03)](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) · [서지 정본 카탈로그 (essential-canon.json)](catalog/essential-canon.json) · [감사 원장 원시 데이터 (adversarial-audit-ledger.json)](catalog/adversarial-audit-ledger.json)
+- **소개**: 인공지능(Artificial Intelligence) 코딩 에이전트·에이전트 운영체제·소프트웨어 공학 제어와 관련해 읽어 두어야 할 문서(8대 기둥 48편), 19대 개발 방법론·실무 하네스(`affaan-m/ECC` 포함)·11개 기업 사례, 20개 저장소 적대적 감사 원장, 반증 가능한 실험 가설을 정리한 무중복 아카이브입니다.
+- **실측 · 특징**: v1 123편(2.35MB)에서 단일 논지 1편 원칙으로 48편 무중복 목록(동료 심사·원전 32편 `66.7%`, 명시 태그 프리프린트 16편 `33.3%`, 중복 `0건`, 허위 식별자 `0건`)으로 압축했고, 20개 저장소 42건 적대적 감사 원장과 건전 수식 5종·반증 가능 가설 `H1~H4`를 고정했습니다.
+- **핵심 정본 · 읽기 순서**: [우선 읽기 12선 (Starter Pack)](#3-빠른-시작) · [핵심 읽어야 할 문서 48편 (01)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) · [19대 방법론·실무 하네스·11개 기업 사례 (02)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md)
+- **체계 · 문서 지도**: [8대 기둥 체계 (01)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론·기업 사례 총람 (02)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [이론·가설·미해결 과제 (04)](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [전체 문서 (docs/)](docs/)
+- **감사 · 출처**: [적대적 인용·방법론 감사 원장 (03)](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) · [서지 카탈로그 (essential-canon.json)](catalog/essential-canon.json) · [감사 원장 원시 데이터 (adversarial-audit-ledger.json)](catalog/adversarial-audit-ledger.json)
 
-> **출발 질문 (프로필 공통 섹션 계승)**: *“사람의 자연어 발화 속 의도를 어떻게 놓치지 않고 결정론적인 시스템 동작으로 옮길 것인가 — 그리고 확률적 대형 언어 모델(Large Language Model)에게 코딩을 맡길 때, 통제 장치(훅·린트·격리)·소프트웨어 공학 방법론·표준 명령줄 인터페이스(Command-Line Interface) 중 어디까지를 결정론적으로 강제해야 실제 품질과 효율이 극대화되는가?”*
+> **출발 질문**: *“사람의 자연어 발화 속 의도를 어떻게 놓치지 않고 결정론적인 시스템 동작으로 옮길 것인가 — 그리고 확률적 대형 언어 모델(Large Language Model)에게 코딩을 맡길 때, 통제 장치(훅·린트·격리)·소프트웨어 공학 방법론·표준 명령줄 인터페이스(Command-Line Interface) 중 어디까지를 결정론적으로 강제해야 실제 품질과 효율이 높아지는가?”*
 >
-> **품질 기준**: 국내 석·박사 개론 수준이 아니라 **세계 최상위 연구 세미나(MIT · CMU · UC Berkeley · ETH Zurich · Google DeepMind 및 `Nature Machine Intelligence` · `NeurIPS` · `ICLR` · `ICML` · `USENIX NSDI` · `IEEE SaTML` · `ICSE` · `ACM FSE` · `ACM POPL` · `ACL` 기준)**로 중복·군살·유사 수학·허위 인용을 전량 제거했습니다.
+> **정리 원칙**: 중복 논지와 미검증·허위 식별자를 걷어내고, 주요 학회·저널(`Nature Machine Intelligence`, `NeurIPS`, `ICLR`, `ICML`, `USENIX NSDI`, `IEEE SaTML`, `ICSE`, `ACM FSE`, `ACM POPL`, `ACL` 등) 동료 심사 문헌과 최신 프리프린트를 구분해 읽어 두어야 할 문서로 묶었습니다.
 
 ---
 
@@ -68,7 +68,7 @@ must-read-papers/
 
 ## 3. 빠른 시작
 
-### 최우선 핵심 12선 (Global Top-Tier Starter Pack)
+### 우선 읽기 12선 (Starter Pack)
 
 48편 정본 가운데 실험 1·2의 이론·시스템·실증 뼈대를 가장 빠르게 관통하는 12편의 권장 읽기 순서입니다.
 
@@ -102,10 +102,10 @@ python3 -m json.tool catalog/adversarial-audit-ledger.json > /dev/null
 
 | 구분 | 문서 / 정본 데이터 | 핵심 내용 | 규모 · 검증 상태 |
 | :---: | :--- | :--- | :--- |
-| **01** | [세계 최상위 핵심 필독 정본 (docs/01-ESSENTIAL_CANON_TOP_TIER.md)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) | 다중 에이전트 한계(P1) · 에이전트 운영체제(P2) · 결정론 제어/오라클(P3) · 소프트웨어 공학 방법론 실증(P4) · 소프트웨어 팩토리/스킬 라이브러리(P5) · 명령줄 도구 스케일링(P6) · 문맥/명세/캐시(P7) · 장기 부채/리뷰 병목/벤치마크 착시(P8) | 48편 무중복 (동료 심사 32 · 프리프린트 16) |
-| **02** | [19대 소프트웨어 공학 방법론 · 실무 하네스 · 11개 기업 사례 (docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) | `UP/RUP`·`XP`·`Scrum`·`Kanban`·`Waterfall`·`V-Model`·`Spiral`·`Cleanroom`·`DDD`·`BDD`·`SDD`·`DbC`·`MDE`·`DevOps`·`SRE`·`TBD`·`Shape Up` 전수 대조, 5대 연구 공백, [`affaan-m/ECC` 저장소](https://github.com/affaan-m/ECC) 심층 비교, 11개 글로벌 기업 실측 | 19대 방법론 · 5대 포스트-애자일 · 9종 하네스 · 11개 기업 1차 원문 검증 |
+| **01** | [핵심 읽어야 할 문서 48편 (docs/01-ESSENTIAL_CANON_TOP_TIER.md)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) | 다중 에이전트 한계(P1) · 에이전트 운영체제(P2) · 결정론 제어/오라클(P3) · 소프트웨어 공학 방법론 실증(P4) · 소프트웨어 팩토리/스킬 라이브러리(P5) · 명령줄 도구 스케일링(P6) · 문맥/명세/캐시(P7) · 장기 부채/리뷰 병목/벤치마크 착시(P8) | 48편 무중복 (동료 심사 32 · 프리프린트 16) |
+| **02** | [19대 소프트웨어 공학 방법론 · 실무 하네스 · 11개 기업 사례 (docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) | `UP/RUP`·`XP`·`Scrum`·`Kanban`·`Waterfall`·`V-Model`·`Spiral`·`Cleanroom`·`DDD`·`BDD`·`SDD`·`DbC`·`MDE`·`DevOps`·`SRE`·`TBD`·`Shape Up` 전수 대조, 5대 연구 공백, [`affaan-m/ECC` 저장소](https://github.com/affaan-m/ECC) 비교, 11개 기업 사례 | 19대 방법론 · 5대 포스트-애자일 · 9종 하네스 · 11개 기업 1차 원문 확인 |
 | **03** | [적대적 인용 · 방법론 감사 및 문서 정리 원장 (docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md)](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) | `must-read-papers` 자가 감사·즉시 삭제 내역(`MRP-01~05`), 10종 허위 식별자 격리 블랙리스트, 타 저장소 20곳 42건 판정표(`DELETE`/`FIX`/`NARROW`/`KEEP`), 정화된 36개 저장소 출발 질문 색인 | 20개 저장소 · 42건 감사 |
-| **04** | [이론 토대 · 반증 가능한 실험 가설 · 최전선 미해결 과제 (docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) | v1 유사 수학 정정 고지, 수학적으로 건전한 5대 정식화 보존, 실험 1·2 반증 가능 가설 `H1~H4`, `experiment-rubric.md` `pass^3`·구성 오염 교정안, 최상위 학계 기준 평가 및 6대 미해결 과제 | 건전 수식 5종 · 반증 가능 가설 4종 · 미해결 과제 6선 |
+| **04** | [이론 토대 · 반증 가능한 실험 가설 · 미해결 과제 (docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) | v1 유사 수학 정정 고지, 수학적으로 건전한 5대 정식화 보존, 실험 1·2 반증 가능 가설 `H1~H4`, `experiment-rubric.md` `pass^3`·구성 오염 교정안 및 6대 미해결 과제 | 건전 수식 5종 · 반증 가능 가설 4종 · 미해결 과제 6선 |
 | **정본** | [서지 정본 원장 JSON (catalog/essential-canon.json)](catalog/essential-canon.json) | 8대 기둥 48편 서지 메타데이터·식별자(`DOI`/`arXiv`/`ISBN`)·동료 심사 여부 기계 가독 단일 정본 | 48편 · 중복 0건 · 허위 식별자 0건 |
 | **감사** | [적대적 감사 원장 JSON (catalog/adversarial-audit-ledger.json)](catalog/adversarial-audit-ledger.json) | 20개 저장소 42건 판정 결과·증거 경로·권고 조치 기계 가독 원장 (허위 식별자는 결함 기록 전용 격리) | 42건 판정 · 1차 증거 1:1 매핑 |
 | **색인** | [전체 문서 디렉터리 (docs/)](docs/) | 4편 핵심 연구 문서 및 오프라인 `docsync` 사실 원장(`docs/docsync/`) 전체 | `docsync check --strict` 검증 대상 |

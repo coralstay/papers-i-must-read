@@ -1,20 +1,20 @@
 ---
 title: 02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK
-description: 고전·현대 소프트웨어 공학 19대 개발 방법론의 코딩 에이전트 실증·연구 공백 총괄, 실무자 하네스(Affaan Mustafa ECC 포함) 비판 비교, 11개 글로벌 기업 프로덕션 적용 사례
+description: 고전·현대 소프트웨어 공학 19대 개발 방법론의 코딩 에이전트 실증·연구 공백 총괄, 실무자 하네스(Affaan Mustafa ECC · 로렌 탄 Lauren Tan @poteto 포함) 비판 비교, 11개 글로벌 기업 프로덕션 적용 사례
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-19'
-updated_date: '2026-12-19'
+updated_date: '2026-12-20'
 ---
 
 # 02. 소프트웨어 공학 개발 방법론 · 실무자 하네스 · 기업 프로덕션 사례 총람
 
 ## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
-- **[왜]**: 애자일(Agile)·스크럼(Scrum)·테스트 주도 개발(Test-Driven Development)만 단편적으로 보면 통합 프로세스(Unified Process), 익스트림 프로그래밍(Extreme Programming), 칸반(Kanban), V-모델(V-Model), 나선형 모델(Spiral Model), 클린룸 소프트웨어 공학(Cleanroom Software Engineering), 도메인 주도 설계(Domain-Driven Design), 계약에 의한 설계(Design by Contract), 플랫폼 공학(Platform Engineering), 팀 토폴로지(Team Topologies), 하네스 공학(Harness Engineering)까지 이어지는 전체 지형을 놓친다. 또한 실무 생태계의 대표 구성(아판 무스타파의 `affaan-m/ECC` 등)과 Stripe·OpenAI·Anthropic·Google·Meta·Spotify·Uber 등 실제 기업의 프로덕션 수치를 대조해야 `coralstay` 실험 1·2의 위치를 객관적으로 판정할 수 있다.
-- **[동작]**: 4개 장으로 구성한다. (1) 고전·현대 소프트웨어 공학 6대 계열·19개 방법론의 원전, 2023–2026년 코딩 에이전트 실증 수치, 학술 공백(Research Gap) 전수 비교표; (2) 2019–2026년 포스트-애자일(Post-Agile) 현대 실무 방법론 5축; (3) **아판 무스타파(Affaan Mustafa)의 `affaan-m/ECC`**를 포함한 실무자 하네스·명세 주도 도구 9종과 `coralstay` 대조; (4) 실제 기업 11곳의 프로덕션 에이전트 배포 수치·결정론적 가드레일·실패 사례 종합.
-- **[확인]**: 본 문서의 모든 학술 식별자(`arXiv`/`DOI`), 실무자 저장소 주소(`https://github.com/affaan-m/ECC` 등), 기업 엔지니어링 블로그 주소 및 프로덕션 수치는 2026-12-19 기준 1차 원문 웹 검색으로 교차 검증했으며, 직접 실증 논문이 부재한 5개 방법론(+1개 부분 공백)은 추측으로 메우지 않고 `직접 실증 부재(Research Gap)`로 명시했다.
+- **[왜]**: 애자일(Agile)·스크럼(Scrum)·테스트 주도 개발(Test-Driven Development)만 단편적으로 보면 통합 프로세스(Unified Process), 익스트림 프로그래밍(Extreme Programming), 칸반(Kanban), V-모델(V-Model), 나선형 모델(Spiral Model), 클린룸 소프트웨어 공학(Cleanroom Software Engineering), 도메인 주도 설계(Domain-Driven Design), 계약에 의한 설계(Design by Contract), 플랫폼 공학(Platform Engineering), 팀 토폴로지(Team Topologies), 하네스 공학(Harness Engineering)까지 이어지는 전체 지형을 놓친다. 또한 실무 생태계의 대표 구성(아판 무스타파의 `affaan-m/ECC`, 로렌 탄의 `pstack`·`poteto/noodle`·`poteto/brainmaxxing` 등)과 Stripe·OpenAI·Anthropic·Google·Meta·Spotify·Uber 등 실제 기업의 프로덕션 수치를 대조해야 `coralstay` 실험 1·2의 위치를 객관적으로 판정할 수 있다.
+- **[동작]**: 4개 장으로 구성한다. (1) 고전·현대 소프트웨어 공학 6대 계열·19개 방법론의 원전, 2023–2026년 코딩 에이전트 실증 수치, 학술 공백(Research Gap) 전수 비교표; (2) 2019–2026년 포스트-애자일(Post-Agile) 현대 실무 방법론 5축; (3) **아판 무스타파(Affaan Mustafa)의 `affaan-m/ECC`**와 **로렌 탄(Lauren Tan, `@poteto`)의 `pstack`·`noodle`·`brainmaxxing`**을 포함한 실무자 하네스·명세 주도 도구 10종과 `coralstay` 대조; (4) 실제 기업 11곳의 프로덕션 에이전트 배포 수치·결정론적 가드레일·실패 사례 종합.
+- **[확인]**: 본 문서의 모든 학술 식별자(`arXiv`/`DOI`), 실무자 저장소 주소(`https://github.com/affaan-m/ECC`, `https://github.com/cursor/plugins/tree/main/pstack`, `https://github.com/poteto/noodle`, `https://github.com/poteto/brainmaxxing` 등), 기업 엔지니어링 블로그 주소 및 프로덕션 수치는 2026-12-19~2026-12-20 기준 1차 원문과 GitHub API로 교차 검증했으며, 직접 실증 논문이 부재한 5개 방법론(+1개 부분 공백)은 추측으로 메우지 않고 `직접 실증 부재(Research Gap)`로 명시했다.
 - **[한계]**: 기업 엔지니어링 블로그 수치(예: 주간 병합 풀 리퀘스트 수, 시간 절감률)는 사내 비공개 코드베이스·전용 인프라 기준의 자기 보고(Self-Reported) 지표이며 동료 심사 통제 실험과 동일 선상에서 일반화할 수 없다.
 
 ---
@@ -65,7 +65,7 @@ updated_date: '2026-12-19'
 
 ---
 
-## 3. 실무자 방법론 심층 비교: Affaan Mustafa `ECC` 외 8대 하네스 대 `coralstay`
+## 3. 실무자 방법론 심층 비교: Affaan Mustafa `ECC` · 로렌 탄(`@poteto`) 외 8대 하네스 대 `coralstay`
 
 ### 3.1 집중 비교: Affaan Mustafa의 `Everything Claude Code` (`affaan-m/ECC`)
 
@@ -92,7 +92,35 @@ updated_date: '2026-12-19'
    - **`ECC`에서 선별 채택할 패턴**: (a) `<10 MCP / <80 tools` 예산 상한 경고, (b) 마일스톤 경계 문맥 압축(`strategic-compact`), (c) 훅·설정 정적 보안 감사기(`AgentShield`) 패턴.
    - **거부할 패턴**: 수백 개 스킬·규칙 팩·23~28개 Node.js 훅의 일괄 적용(토큰 팽창, 매 도구 호출 지연, `Θ(m²)` 규칙 충돌·교착, 로컬 임의 코드 실행 공급망 표면, 동일 세션 내 순환 검증).
 
-### 3.2 기타 8대 핵심 실무자 방법론 대 `coralstay` 요약 대조
+### 3.2 집중 비교: 로렌 탄(Lauren Tan, `@poteto`) — `pstack` · `noodle` · `brainmaxxing`
+
+- **공식 링크 (1차 원문 검증 완료)**:
+  - 프로필: **[`https://github.com/poteto`](https://github.com/poteto)**
+  - 엔지니어링 스킬·하네스: **[`https://github.com/cursor/plugins/tree/main/pstack`](https://github.com/cursor/plugins/tree/main/pstack)** *(MIT · Cursor 플러그인 정본 및 Claude Code 생성 어댑터 `harness/pstack/` 포함)*
+  - 스킬 기반 에이전트 오케스트레이터: **[`https://github.com/poteto/noodle`](https://github.com/poteto/noodle)** *(Go 구현 · 공식 문서 [`noodle-run.github.io/noodle`](https://noodle-run.github.io/noodle/))*
+  - 영속 메모리·스킬 개선: **[`https://github.com/poteto/brainmaxxing`](https://github.com/poteto/brainmaxxing)** *(MIT · Claude Code용 마크다운·Obsidian 볼트)*
+  - 공개 강연: **[`All Code Is Slop (Except Mine)` (AI Engineer Code Summit, 2026-11-14)](https://www.youtube.com/watch?v=O_zcc6Xl12g)**
+- **기원 및 구성**: Meta·Netflix·Cursor 엔지니어 및 React 코어 팀(React Compiler) 경력을 바탕으로 "코드량(LOC) 최대화가 아니라 검증 가능한 소량·고품질 코드와 신뢰 기반 병렬화"를 목표로 에이전트 스킬·하네스 3종을 공개했다. `pstack`은 `/poteto-mode`(22개 플레이북: `investigation`·`bug-fix`·`perf-issue`·`hillclimb`·`babysit` 등), 다중 모델 역할 위임·이종 모델 리뷰 패널, 검증·구조화 원칙 스킬(`prove-it-works`·`encode-lessons-in-structure`·`sequence-verifiable-units`·`explain-the-number`·`test-behavior-not-implementation`·`fix-root-causes`·`guard-the-context-window`·`never-block-on-the-human`)을 제공한다. `noodle`은 Go 기반 스킬 오케스트레이션을, `brainmaxxing`은 초기 16개 공학 원칙·6개 스킬(`/reflect`·`/ruminate`·`/meditate`·`/plan`·`/review` 등)·2개 훅(세션 시작 인덱스 주입 및 파일 변경 시 재구축)으로 사람이 Obsidian에서 직접 감사 가능한 영속 메모리 볼트(`brain/`)를 구성한다. AI Engineer 강연에서는 산문 규칙 대신 코드베이스 구조·타입·린트·런타임/형식 검증(`TLA+`·`Lean` 포함)을 우선하는 신뢰 피라미드와 사내 Grok Bot 팀 사례(자기 보고: 월간 대규모 병합 요청 처리량과 약 `0.5%` 되돌림률)를 제시했다.
+
+#### 설계 결정 프레임워크 비교 (`Why · How · Verify · Limit`): 로렌 탄(`@poteto`) 대 `coralstay`
+
+1. **왜 필요한가 (`Why`)**: 두 체계 모두 무분별한 병렬 프롬프팅이 양산하는 저품질 코드('AI slop')와 거짓 완료를 막고, 에이전트가 스스로 검증·준수할 수밖에 없는 결정론적 구조와 하네스를 만드는 데 목적을 둔다.
+2. **어떻게 동작하는가 (`How`)**:
+
+| 비교 차원 | 로렌 탄(Lauren Tan, `@poteto`) — [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) · [`noodle`](https://github.com/poteto/noodle) · [`brainmaxxing`](https://github.com/poteto/brainmaxxing) | `coralstay` (`Sigkill Foundry` · `doctree` · 실험 1·2) | 학술 문헌 대조 판정 |
+| :--- | :--- | :--- | :--- |
+| **구조화 규칙 대 산문 규칙** | `encode-lessons-in-structure` 원칙: 반복 실수 교훈을 텍스트 규칙으로 늘리지 않고 린트·타입·메타데이터 플래그·런타임 검사·스크립트로 강제 | `doctree` 10줄 `AGENTS.md`, `req-lint`, `source-header`, `arch-fitness`, `refactoring-mechanical`·`refactoring-domain` 결정론적 검사 도구 | **강력 수렴**: ETH Zurich `Evaluating AGENTS.md`(`EC-15`)와 OpenAI Harness Engineering 결론에 정확히 합치 |
+| **완료 증명 · 측정 규율** | `prove-it-works`(컴파일·자기 보고 배제, 실제 아티팩트 실행·diff·실측 검증), `explain-the-number`(수치 보고 전 측정 착시·병목 검증), `sequence-verifiable-units`(작은 검증 가능 단위로 커밋·PR 분할) | 거짓 완료 0건 치명 축, `enclave-ssh-queue` 1-depth 폭발 반경·3~5파일 슬라이싱, `PIT`/`mut-audit` 비순환 변이 오라클, `ebpf-wire-to-code-tracer` 실커널 계측 | **강력 수렴**: `Huang et al.`(`EC-17`)·`UTBoost`(`EC-19`)·`METR`(`EC-43`)의 검증 세금 및 거짓 통과 차단 문제의식과 일치 |
+| **상류 계획 · 사람 개입 지점** | `pstack` 원문에 *"personally, i don't believe in planning. the best spec is code"* 및 `never-block-on-the-human`(되돌릴 수 없는 작업만 확인하고 우선 진행 후 사후 교정) 명시 | 실험 1의 `Backlog.md` 태스크·수용 기준 + `Plan-Approved` Touch ID 사람 사전 서명 승인 + `enclave-ssh-queue` 푸시 전 하드웨어 승인 | **결정적 분기**: 높은 코드베이스 자동화·신뢰 기반 사후 교정 모델 대 사전 명세·암호화 서명 승인 게이트 모델 |
+| **지식 · 메모리 출처와 감사** | `brainmaxxing`: 세션 회고(`/reflect`)·과거 대화 채굴(`/ruminate`)·모순 감사 및 가지치기(`/meditate`)로 사람이 Obsidian에서 직접 감사 가능한 마크다운 볼트(`brain/`) 유지 | `doctree`·`freeride`: 보유 도서·공식 문서 원전을 문맥 분할해 사람이 실행 코드·테스트·`PITFALLS` 평가셋으로 검증·축적하고 검색 주입(`Apache Lucene` 연동 예정) | **상호 보완적 분기**: `ECC` SQLite 자동 본능 추출보다 감사 가능성은 높으나, 지식 원천이 세션 경험 회고 대 원전 실행 검증 코드(`CodeRAG-Bench` `EC-29`·`S-Code` `EC-30`)로 갈림 |
+| **다중 모델 대 프로세스 격리** | `pstack`의 다중 모델 역할 위임 및 이종 모델 리뷰 패널(서로 다른 모델 간 교차 검토) + `noodle` 스킬 오케스트레이션 | `Sigkill Foundry` 4역할 물리 프로세스 분리(`SIGTERM`/`SIGKILL` 문맥 초기화) + `agent-orchestrator` 격리 `git worktree` | **상호 보완**: 동일 모델 상관 오류(`Ladha` `EC-05`)는 이종 모델 패널로, 단일 세션 문맥 부패(`EC-38`)는 물리 프로세스 초기화로 각기 다른 오류원을 차단 |
+
+3. **무엇으로 확인하는가 (`Verify`)**: `pstack`의 사후 교정·이종 모델 패널 방식 대 `coralstay`의 사전 명세·훅·물리 프로세스 격리 방식을 동일 과제군에서 거짓 완료율, 회귀율, 변이 살상률, 사람 개입 횟수·검토 시간으로 대조 측정한다.
+4. **어디까지이고 대가·한계는 무엇인가 (`Limit`)**:
+   - **선별 채택할 패턴**: (a) `encode-lessons-in-structure`(교훈의 린트·스크립트 코드화), (b) `prove-it-works`·`explain-the-number` 완료·수치 검증 규율, (c) `sequence-verifiable-units` 소단위 전달, (d) 이종 모델 교차 리뷰 패널, (e) `brainmaxxing` `/meditate`식 오래된 지식 감사·가지치기.
+   - **경계 및 한계**: (a) 강연의 월간 병합 요청 수와 되돌림률은 사내 전용 인프라 기준 자기 보고 지표이며 동료 심사 통제 실험이 아니다; (b) `pstack`의 `benny` 자동화와 동반 `cursor-team-kit`(`control-cli`/`control-ui`/`deslop`) 일부는 Cursor 환경에 종속된다; (c) "계획 불신·코드가 최선의 명세" 전략은 기존 타입·테스트·관측 하네스가 성숙하지 않은 초기 저장소나 회계 원장·마이그레이션 같은 고위험 변경에는 그대로 적용하기 어렵다.
+
+### 3.3 기타 8대 핵심 실무자 방법론 대 `coralstay` 요약 대조
 
 | 실무자 / 프로젝트 | 검증된 1차 링크 | 핵심 패턴 | `coralstay`와 수렴 / 대립 지점 |
 | :--- | :--- | :--- | :--- |

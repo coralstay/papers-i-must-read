@@ -1,6 +1,6 @@
 ---
 title: papers-i-must-read
-description: 알아가는 즐거움 중심의 논문 읽기 전략, GoodNotes 5블록 필기 템플릿, 그리고 GitHub 공개 47개 저장소(비포크 44 · 포크 3)와 연결된 13대 기둥 72편 원문 링크 아카이브
+description: 알아가는 즐거움 중심의 논문 읽기 전략, GoodNotes 5블록 필기 템플릿, 그리고 coralstay 전체 49개 저장소(공개 47 · 비공개 2)와 연결된 13대 기둥 72편 원문 링크 아카이브
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
@@ -10,7 +10,7 @@ updated_date: '2026-12-21'
 
 # papers-i-must-read
 
-- **소개**: GitHub 공개 전체 **47개 저장소**(비포크 공개 44 · 포크 3)의 공학 질문을 **알아가는 즐거움** 중심으로 탐구하는 72편 논문 아카이브.
+- **소개**: `coralstay` 계정 전체 **49개 저장소**(공개 47[비포크 44 · 포크 3] · 비공개 2)의 공학 질문을 **알아가는 즐거움** 중심으로 탐구하는 72편 논문 아카이브.
 - **실측 · 특징**: **13대 기둥 72편**(동료 심사 56 · 프리프린트 16 · 공개 `PDF` 직통 56 · 공식 `DOI` 16), 72편 전수 `origin/main` 코드 대조(187개 링크), 자작 GoodNotes 벡터 `PDF` 템플릿 2종.
 - **핵심 정본 · 읽기 순서**: [대립쌍 5선 · 72편 바로가기](#3-빠른-시작) · [알아가는 즐거움 읽기 전략 (05)](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) · [GoodNotes 기록 서재 (journal/)](journal/INDEX.md)
 - **체계 · 문서 지도**: [72편 상세 · 코드 대조 (01)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론 · 기업 사례 (02)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [이론 · 가설 (04)](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [전체 문서 (docs/)](docs/)
@@ -41,7 +41,7 @@ papers-i-must-read/
 ├── README.md                              # 읽기 전략 · GoodNotes 템플릿 · 72편 링크 지도
 ├── journal/                               # GoodNotes PDF 템플릿 2종 · 5블록 기록 서재 (private/ 제외)
 ├── docs/                                  # 01(72편·코드) · 02(방법론) · 03(감사) · 04(이론) · 05(읽기 전략)
-├── catalog/                               # essential-canon.json (72편 · 공개 47개 저장소) · 감사 원장 JSON
+├── catalog/                               # essential-canon.json (72편 · 전체 49개 저장소) · 감사 원장 JSON
 └── scripts/build_goodnotes_templates.py   # GoodNotes 벡터 PDF 재생성기
 ```
 
@@ -61,7 +61,7 @@ papers-i-must-read/
 
 ### 전체 72편 원문 바로가기 (`PDF` 직통 56 · `DOI` 16)
 
-번호를 누르면 논문 원문(`PDF` 우선)으로 바로 이동한다. 상세 요약과 공개 47개 저장소 매핑·`origin/main` 코드 대조 링크는 [01 문서](docs/01-ESSENTIAL_CANON_TOP_TIER.md)에 있다.
+번호를 누르면 논문 원문(`PDF` 우선)으로 바로 이동한다. 상세 요약과 전체 49개 저장소 매핑·`origin/main` 코드 대조 링크는 [01 문서](docs/01-ESSENTIAL_CANON_TOP_TIER.md)에 있다.
 
 | 기둥 | 주제 (편수) | 논문 원문 바로가기 |
 | :---: | :--- | :--- |
@@ -87,9 +87,9 @@ papers-i-must-read/
 | :---: | :--- | :--- |
 | **전략** | [05-READING_STRATEGY_AND_NOTES_GUIDE.md](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) | 알아가는 즐거움 읽기 루프 · 대립쌍 5선 · GoodNotes 운영 가이드 |
 | **서재** | [journal/INDEX.md](journal/INDEX.md) | GoodNotes `PDF` 템플릿 2종 · 5블록 마크다운 템플릿 · 누적 읽기 노트 |
-| **01** | [01-ESSENTIAL_CANON_TOP_TIER.md](docs/01-ESSENTIAL_CANON_TOP_TIER.md) | 13대 기둥 72편 상세 요약 · 187개 `origin/main` 코드 대조 · 공개 47개 저장소 매핑 |
+| **01** | [01-ESSENTIAL_CANON_TOP_TIER.md](docs/01-ESSENTIAL_CANON_TOP_TIER.md) | 13대 기둥 72편 상세 요약 · 187개 `origin/main` 코드 대조 · 전체 49개 저장소 매핑 |
 | **02** | [02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) | 19대 개발 방법론 · 실무 하네스 · 11개 기업 사례 |
-| **03** | [03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) | 20개 핵심 저장소 42건 적대적 감사 원장 · 공개 47개 저장소 정화 색인 |
+| **03** | [03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) | 20개 핵심 저장소 42건 적대적 감사 원장 · 전체 49개 저장소 정화 색인 |
 | **04** | [04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) | 건전 수식 5종 · 반증 가능 가설 `H1~H4` · 미해결 연구 과제 6선 |
 | **정본** | [essential-canon.json](catalog/essential-canon.json) · [adversarial-audit-ledger.json](catalog/adversarial-audit-ledger.json) · [docs/](docs/) | 72편 서지·코드 대조 단일 정본 `JSON` 및 감사 원장 데이터 |
 
@@ -97,6 +97,6 @@ papers-i-must-read/
 
 ## 5. 적용 경계 및 라이선스
 
-- **저장소 숫자 기준**: GitHub 공개 전체(`public_repos`) **47개 저장소**(비포크 공개 44개 + 포크 3개 `Backlog.md`·`langgraph`·`llama_index`). 비공개 저장소 2개는 공개 집계에서 제외한다.
+- **저장소 숫자 기준**: `coralstay` GitHub 계정 전체 **49개 저장소**(공개 47개[비포크 44 + 포크 3 `Backlog.md`·`langgraph`·`llama_index`] + 비공개 2개 `infra-cost-radar`·`upkeep`). 코드 링크는 공개 `origin/main` 기준이며 비공개 2개는 링크에서 제외한다.
 - **저작권 및 PDF 경계**: 외부 논문 원문 `PDF`는 포함하지 않으며(`.gitignore` 전역 `*.pdf` 차단), 자작 GoodNotes 필기 템플릿(`journal/templates/goodnotes-*.pdf`)만 `AGPL-3.0-only`로 포함한다.
 - **무결성 검증 · 라이선스**: `docsync check . --strict` · `source-header lint --strict .` · `AGPL-3.0-only`([LICENSE](LICENSE)).

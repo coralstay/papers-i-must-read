@@ -1,6 +1,6 @@
 ---
 title: 01-ESSENTIAL_CANON_TOP_TIER
-description: coralstay GitHub 공개 전체 47개 저장소(비포크 공개 44 · 포크 3) 실험 의도를 포괄하는 13대 기둥 72편 무중복 읽어야 할 문서 목록 (동료 심사 대 프리프린트 명시 구분 · 공개 PDF 직통 56편 · origin/main 실제 코드 대조 72편 전수 링크 연결)
+description: coralstay GitHub 계정 전체 49개 저장소(공개 47[비포크 44 · 포크 3] · 비공개 2) 실험 의도를 포괄하는 13대 기둥 72편 무중복 읽어야 할 문서 목록 (동료 심사 대 프리프린트 명시 구분 · 공개 PDF 직통 56편 · origin/main 실제 코드 대조 72편 전수 링크 연결)
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
@@ -12,8 +12,8 @@ updated_date: '2026-12-21'
 
 ## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
-- **[왜]**: v1 카탈로그(123편)의 중복과 허위 식별자를 걷어내 세운 v2(8대 기둥 48편)에서 `coralstay` GitHub 공개 전체 **47개 저장소**(비포크 공개 44 · 포크 3, 비공개 2 제외)의 실험 의도(`P9`~`P13`)를 포괄하도록 **13대 기둥 72편**으로 확장했고, 문헌 인용이 구호에 그치지 않도록 **72편 전원**(`P1`~`P13` 전수)을 공개 `origin/main` 실제 소스 코드와 대조해 구현 여부와 정확한 파일·줄 링크를 직접 연결했다.
-- **[동작]**: 단일 정본 `catalog/essential-canon.json`에서 13대 기둥 72편, 72편 전수 `origin/main` 실제 코드 판정·링크, GitHub 공개 47개 전체 저장소 매핑을 결정론적으로 렌더링한다. 모든 문헌은 공식 외부 랜딩으로 연결하고 공개 `Open Access (오픈 액세스)` 원문 `PDF`가 확인된 **56편**에 **`[PDF]`** 직통 링크를 병기한다.
+- **[왜]**: v1 카탈로그(123편)의 중복과 허위 식별자를 걷어내 세운 v2(8대 기둥 48편)에서 `coralstay` GitHub 계정 전체 **49개 저장소**(공개 47[비포크 44 · 포크 3] · 비공개 2)의 실험 의도(`P9`~`P13`)를 포괄하도록 **13대 기둥 72편**으로 확장했고, 문헌 인용이 구호에 그치지 않도록 **72편 전원**(`P1`~`P13` 전수)을 공개 `origin/main` 실제 소스 코드와 대조해 구현 여부와 정확한 파일·줄 링크를 직접 연결했다.
+- **[동작]**: 단일 정본 `catalog/essential-canon.json`에서 13대 기둥 72편, 72편 전수 `origin/main` 실제 코드 판정·링크, 전체 49개 저장소 매핑을 결정론적으로 렌더링한다. 모든 문헌은 공식 외부 랜딩으로 연결하고 공개 `Open Access (오픈 액세스)` 원문 `PDF`가 확인된 **56편**에 **`[PDF]`** 직통 링크를 병기한다.
 - **[확인]**: 총 **72편**(동료 심사·원전 **56편 `77.8%`**, 명시 태그 프리프린트 **16편 `22.2%`**) 전원 `DOI`/Handle/`arXiv`/USENIX 실존 확인, **56편 공개 `PDF` `HTTP 200`/`206` + `%PDF-` 헤더 실측**, **72편 전수 `origin/main` 실제 코드 대조**(직접 구현 `2` · 부분·변형 `36` · 설계·규격·테스트 `8` · 반증·대조 `26`) 및 모든 공개 GitHub 코드 링크 `git ls-tree origin/main`·라이브 `HTTP 200` 검증 완료.
 - **[한계]**: 공개 저장소 저작권 보호를 위해 논문 원문 `PDF` 파일은 포함하지 않는다(유료·전권보유 원전 **16편**은 공식 `DOI` 랜딩 전용). 코드 대조 링크는 공개 저장소 `origin/main` 파일만 연결하며 비공개 저장소(`infra-cost-radar`, `upkeep`)는 링크에서 제외한다. 72편 전원 외부 논문 원문 링크와 공개 `origin/main` 코드·설계 링크를 연결했으며 미연결 항목은 `0건`이다.
 
@@ -987,15 +987,15 @@ updated_date: '2026-12-21'
 
 ---
 
-## `coralstay` GitHub 공개 전체 47개 저장소 실험 의도 × 핵심 문헌 매핑 (`public_repos`: 비포크 44 + 포크 3)
+## `coralstay` 전체 49개 저장소 실험 의도 × 핵심 문헌 매핑 (공개 47[비포크 44 · 포크 3] + 비공개 2)
 
-GitHub 공개 전체(`public_repos`) 47개 저장소(비포크 공개 44 + 포크 3 `Backlog.md`·`langgraph`·`llama_index`; 비공개 저장소 2개는 공개 집계 제외) 각각의 실제 실험 의도와 합당한 정본 문헌([`EC-01`](https://arxiv.org/pdf/2512.08296)~[`EC-72`](https://arxiv.org/pdf/2104.06020))을 연결한다.
+GitHub 계정 전체 49개 저장소(공개 47[비포크 44 + 포크 3 `Backlog.md`·`langgraph`·`llama_index`] + 비공개 2 `upkeep`·`infra-cost-radar`) 각각의 실제 실험 의도와 합당한 정본 문헌([`EC-01`](https://arxiv.org/pdf/2512.08296)~[`EC-72`](https://arxiv.org/pdf/2104.06020))을 연결한다(공개 저장소는 GitHub 링크, 비공개 2개는 경로만 표기).
 
 | # | 저장소 (`~/githubs/...` 또는 원격 공개) | 영역 | 실험 의도 요약 | 연결 핵심 문헌 (공개 PDF 우선 · 외부 원문 바로가기) |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | [`.github-profile`](https://github.com/coralstay/coralstay) | 허브 · 감사 | 실험 1·2 출발 질문, GitHub 공개 47개 저장소(비포크 44 · 포크 3) 통합 검증 허브 및 강점·문제점 공개 대문 | [`EC-01`](https://arxiv.org/pdf/2512.08296) · [`EC-43`](https://arxiv.org/pdf/2507.09089) · [`EC-46`](https://arxiv.org/pdf/2506.12286) · [`EC-48`](https://doi.org/10.1016/0165-6074%2885%2990032-8) · [`EC-66`](https://doi.org/10.1109/ICSE.2019.00122) |
+| 1 | [`.github-profile`](https://github.com/coralstay/coralstay) | 허브 · 감사 | 실험 1·2 출발 질문, coralstay 전체 49개 저장소(공개 47 · 비공개 2) 통합 검증 허브 및 강점·문제점 공개 대문 | [`EC-01`](https://arxiv.org/pdf/2512.08296) · [`EC-43`](https://arxiv.org/pdf/2507.09089) · [`EC-46`](https://arxiv.org/pdf/2506.12286) · [`EC-48`](https://doi.org/10.1016/0165-6074%2885%2990032-8) · [`EC-66`](https://doi.org/10.1109/ICSE.2019.00122) |
 | 2 | [`papers-i-must-read`](https://github.com/coralstay/papers-i-must-read) | 허브 · 감사 | 전 워크스페이스 13대 기둥 72편 무중복 정본·19대 방법론·적대적 인용 감사 원장 | [`EC-01`](https://arxiv.org/pdf/2512.08296) · [`EC-21`](https://ieeexplore.ieee.org/ielx7/32/7106034/06963470.pdf) · [`EC-46`](https://arxiv.org/pdf/2506.12286) · [`EC-66`](https://doi.org/10.1109/ICSE.2019.00122) |
-| 3 | [`workspace-audit`](https://github.com/coralstay/workspace-audit) | 허브 · 감사 | 로컬 워크스페이스 저장소 전수 구조·중복·드리프트·AI 내구성 적대적 감사 (공개 47개 저장소 체계 기준) | [`EC-15`](https://arxiv.org/pdf/2602.11988) · [`EC-43`](https://arxiv.org/pdf/2507.09089) · [`EC-45`](https://arxiv.org/pdf/2603.28592) · [`EC-48`](https://doi.org/10.1016/0165-6074%2885%2990032-8) · [`EC-66`](https://doi.org/10.1109/ICSE.2019.00122) |
+| 3 | [`workspace-audit`](https://github.com/coralstay/workspace-audit) | 허브 · 감사 | 로컬 워크스페이스 저장소 전수 구조·중복·드리프트·AI 내구성 적대적 감사 (전체 49개 저장소 체계 기준) | [`EC-15`](https://arxiv.org/pdf/2602.11988) · [`EC-43`](https://arxiv.org/pdf/2507.09089) · [`EC-45`](https://arxiv.org/pdf/2603.28592) · [`EC-48`](https://doi.org/10.1016/0165-6074%2885%2990032-8) · [`EC-66`](https://doi.org/10.1109/ICSE.2019.00122) |
 | 4 | [`bin`](https://github.com/coralstay/bin) | 명령줄 제어 평면 (실험 2) | 워크스페이스 전역 60종 통합 명령줄 인터페이스 POSIX 상대 심볼릭 링크 단일 허브 | [`EC-31`](https://doi.org/10.1145/3009837.3009851) · [`EC-32`](https://arxiv.org/pdf/2405.15793) · [`EC-35`](https://aclanthology.org/2026.acl-long.1573.pdf) · [`EC-36`](https://arxiv.org/pdf/2605.24660) · [`EC-37`](https://arxiv.org/pdf/2610.30157) |
 | 5 | [`cli-showcase`](https://github.com/coralstay/cli-showcase) | 명령줄 제어 평면 (실험 2) | 36종 와이어 타입·비트마스크 동적 계획법 유닉스 파이프 조합 탐색 시제품 | [`EC-31`](https://doi.org/10.1145/3009837.3009851) · [`EC-32`](https://arxiv.org/pdf/2405.15793) · [`EC-33`](https://arxiv.org/pdf/2402.01030) · [`EC-34`](https://aclanthology.org/2024.emnlp-industry.91.pdf) · [`EC-36`](https://arxiv.org/pdf/2605.24660) |
 | 6 | [`dev-tools/engineering-baselines`](https://github.com/coralstay/engineering-baselines) | 명령줄 제어 평면 (실험 2) | CLI-01~09 계약 감사(`cli-audit`), 매 턴 스냅샷(`cli-matrix`), 변이(`mut-audit`)·아키텍처 적합성(`arch-fitness`) 게이트 | [`EC-14`](https://arxiv.org/pdf/2503.18666) · [`EC-18`](https://arxiv.org/pdf/2501.12862) · [`EC-19`](https://arxiv.org/pdf/2506.09289) · [`EC-34`](https://aclanthology.org/2024.emnlp-industry.91.pdf) · [`EC-35`](https://aclanthology.org/2026.acl-long.1573.pdf) · [`EC-37`](https://arxiv.org/pdf/2610.30157) |
@@ -1040,3 +1040,5 @@ GitHub 공개 전체(`public_repos`) 47개 저장소(비포크 공개 44 + 포�
 | 45 | [`Backlog.md`](https://github.com/coralstay/Backlog.md) *(포크)* | 공개 포크 · 협업 참조 | 사람과 AI 에이전트 간 Git 기반 태스크·드래프트 인계 백로그 도구 포크 | [`EC-04`](https://arxiv.org/pdf/2603.21489) · [`EC-14`](https://arxiv.org/pdf/2503.18666) |
 | 46 | [`langgraph`](https://github.com/coralstay/langgraph) *(포크)* | 공개 포크 · 에이전트 프레임워크 참조 | 상태 그래프 기반 내결함 에이전트 런타임(LangGraph) 비교·참조 포크 | [`EC-01`](https://arxiv.org/pdf/2512.08296) · [`EC-02`](https://arxiv.org/pdf/2503.13657) · [`EC-08`](https://arxiv.org/pdf/2502.13965) |
 | 47 | [`llama_index`](https://github.com/coralstay/llama_index) *(포크)* | 공개 포크 · 문서 검색 참조 | AI 문서 파싱·검색 증강 생성(LlamaIndex) 비교·참조 포크 | [`EC-29`](https://aclanthology.org/2025.findings-naacl.176.pdf) · [`EC-64`](https://arxiv.org/pdf/2412.07626) |
+| 48 | `upkeep` *(비공개)* | 거버넌스 · 승인 · 공급망 | 비공개 계정·키·서명·에이전트 규칙 동기화 및 운영 보안 기준선 관리 | [`EC-12`](https://doi.org/10.1145/362375.362389) · [`EC-16`](https://arxiv.org/pdf/2606.15549) · [`EC-71`](https://arxiv.org/pdf/2204.04008) |
+| 49 | `infra-cost-radar` *(비공개)* | 시스템 관측 · 배포 · 비용 | 16종 클라우드 플랫폼 배포 자원 자동 탐색 및 월별·12개월 비용 가드레일 감시 앱 | [`EC-40`](https://arxiv.org/pdf/2601.06007) · [`EC-57`](https://files.usenix.org/s3fs-public/cdn/nsdi20-paper-li.pdf) |

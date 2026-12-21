@@ -8,9 +8,9 @@
     "peer_reviewed_or_canonical": 56,
     "frontier_preprints_explicitly_labeled": 16,
     "duplicates": 0,
-    "workspace_repos_covered": 44,
+    "workspace_repos_covered": 47,
     "pruned_from_v1_count": 123,
-    "v1_to_v3_verification_history": "27 (v1) + 19 (v2 new pillars) + 3 (v2 playbook web) + 24 (v3 P9-P13 44-repo expansion, Crossref/Handle/arXiv/USENIX verified)",
+    "v1_to_v3_verification_history": "27 (v1) + 19 (v2 new pillars) + 3 (v2 playbook web) + 24 (v3 P9-P13 47 GitHub public_repos coverage: 44 non-fork public + 3 public forks, Crossref/Handle/arXiv/USENIX verified)",
     "direct_open_pdf_count": 56,
     "publisher_landing_only_count": 16,
     "code_audited_works_count": 72,
@@ -3332,7 +3332,7 @@
     {
       "repo": ".github-profile",
       "group": "허브 · 감사",
-      "intent_ko": "실험 1·2 출발 질문, 44개 저장소 통합 검증 허브 및 강점·문제점 공개 대문",
+      "intent_ko": "실험 1·2 출발 질문, GitHub 공개 47개 저장소(비포크 44 · 포크 3) 통합 검증 허브 및 강점·문제점 공개 대문",
       "ec_ids": [
         "EC-01",
         "EC-43",
@@ -3355,7 +3355,7 @@
     {
       "repo": "workspace-audit",
       "group": "허브 · 감사",
-      "intent_ko": "44개 저장소 전수 구조·중복·드리프트·AI 내구성 적대적 감사",
+      "intent_ko": "로컬 워크스페이스 저장소 전수 구조·중복·드리프트·AI 내구성 적대적 감사 (공개 47개 저장소 체계 기준)",
       "ec_ids": [
         "EC-15",
         "EC-43",
@@ -3601,16 +3601,6 @@
       ]
     },
     {
-      "repo": "upkeep",
-      "group": "거버넌스 · 승인 · 공급망",
-      "intent_ko": "비공개 계정·키·서명·에이전트 규칙 동기화 및 운영 보안 기준선 관리",
-      "ec_ids": [
-        "EC-12",
-        "EC-16",
-        "EC-71"
-      ]
-    },
-    {
       "repo": "dev-tools/ebpf-wire-to-code-tracer",
       "group": "시스템 관측 · 배포 · 비용",
       "intent_ko": "`kray`: 리눅스 커널 `L2 XDP~L7 Uprobe` 단일 `req_id` 나노초 지연 추적·상시 히스토그램·Zero-Drop SLA",
@@ -3631,15 +3621,6 @@
         "EC-57",
         "EC-58",
         "EC-62"
-      ]
-    },
-    {
-      "repo": "infra-cost-radar",
-      "group": "시스템 관측 · 배포 · 비용",
-      "intent_ko": "16종 클라우드 플랫폼 배포 자원 자동 탐색 및 월별·12개월 비용 가드레일 감시 앱",
-      "ec_ids": [
-        "EC-40",
-        "EC-57"
       ]
     },
     {
@@ -3829,6 +3810,56 @@
       "ec_ids": [
         "EC-28",
         "EC-48"
+      ]
+    },
+    {
+      "repo": "central-docs",
+      "group": "허브 · 감사 (원격 공개 아카이브)",
+      "intent_ko": "실험 프롬프트 시계열(5,217건 · 63세션), 소프트웨어 공학 의사결정 기록(995건), 보유 도서 234권 서지 검증 중앙 아카이브",
+      "ec_ids": [
+        "EC-15",
+        "EC-41",
+        "EC-43",
+        "EC-66"
+      ]
+    },
+    {
+      "repo": "github-gardenning",
+      "group": "허브 · 감사 (원격 공개 아카이브)",
+      "intent_ko": "다중 저장소 읽기 전용 관측, 3x3 운영 매트릭스, 프롬프트-코드 인과 분석 및 회귀 추적 관측 저장소",
+      "ec_ids": [
+        "EC-43",
+        "EC-44",
+        "EC-45",
+        "EC-66"
+      ]
+    },
+    {
+      "repo": "Backlog.md",
+      "group": "공개 포크 · 협업 참조 (fork)",
+      "intent_ko": "사람과 AI 에이전트 간 Git 기반 태스크·드래프트 인계 백로그 도구 포크",
+      "ec_ids": [
+        "EC-04",
+        "EC-14"
+      ]
+    },
+    {
+      "repo": "langgraph",
+      "group": "공개 포크 · 에이전트 프레임워크 참조 (fork)",
+      "intent_ko": "상태 그래프 기반 내결함 에이전트 런타임(LangGraph) 비교·참조 포크",
+      "ec_ids": [
+        "EC-01",
+        "EC-02",
+        "EC-08"
+      ]
+    },
+    {
+      "repo": "llama_index",
+      "group": "공개 포크 · 문서 검색 참조 (fork)",
+      "intent_ko": "AI 문서 파싱·검색 증강 생성(LlamaIndex) 비교·참조 포크",
+      "ec_ids": [
+        "EC-29",
+        "EC-64"
       ]
     }
   ]

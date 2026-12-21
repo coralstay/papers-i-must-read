@@ -74,13 +74,16 @@ updated_date: '2026-12-21'
 | [`goodnotes-clash-pair-a4-landscape.pdf`](../journal/templates/goodnotes-clash-pair-a4-landscape.pdf) | 자작 벡터 `PDF` · A4 가로 (`297x210mm`) | 대립쌍 2편(`논문 A` vs `논문 B`) 나란히 배치 · 교차 원리 스케치 · 감상 비교 필기 | [`scripts/build_goodnotes_templates.py`](../scripts/build_goodnotes_templates.py) |
 | [`journal/_TEMPLATE.md`](../journal/_TEMPLATE.md) | `Markdown` (5블록 동일 구조) | GoodNotes 필기 핵심을 텍스트로 아카이브하거나 추후 `Related Work (관련 연구)`로 취합할 때 사용 | [`journal/INDEX.md`](../journal/INDEX.md) |
 
-### 4.2 GoodNotes 가져오기 및 운영 흐름
+### 4.2 GoodNotes 가져오기 및 실전 운영 흐름 (이중 필기 방지)
 
 1. **iPad GoodNotes 등록 (최초 1회)**: GitHub 또는 로컬에서 [`goodnotes-single-note-a4.pdf`](../journal/templates/goodnotes-single-note-a4.pdf)와 [`goodnotes-clash-pair-a4-landscape.pdf`](../journal/templates/goodnotes-clash-pair-a4-landscape.pdf)를 받아 GoodNotes `노트북 템플릿 -> 가져오기 (Import)`로 등록한다.
-2. **읽기 중 필기**: 5mm 도트 그리드 영역에 손글씨로 1~5번 블록을 채운다. 핵심은 2번 블록(감상과 걸린 지점)에 원문 요약이 아니라 내 의문·반전·과거 코딩 경험을 1인칭으로 남기는 것이다.
-3. **아카이브 선택 (공개 대 비공개)**:
-   - 외부 공개가 무방하고 논문·설계 재료로 축적할 기록은 [`journal/_TEMPLATE.md`](../journal/_TEMPLATE.md)에 핵심만 옮겨 `journal/YYYY-MM-DD-<slug>.md`로 저장하고 [`journal/INDEX.md`](../journal/INDEX.md)에 1줄 추가한다.
-   - 미완성 거친 메모나 GoodNotes 원시 `PDF` 내보내기는 `.gitignore`로 제외된 `journal/private/`에 로컬 전용으로 보관한다.
+2. **화면 분할 3구간 축약 읽기 (40~45분)**:
+   - 읽기 전 3분: 논문 `PDF`를 열기 전에 `01` 칸에 내 예상과 이유를 1~2줄 먼저 적는다.
+   - 읽는 중 30분: 아이패드 화면 분할(`Split View`)로 왼쪽에 논문 `PDF`, 오른쪽에 GoodNotes 시트를 두고 **초록·결론 5분 -> 핵심 도표·실험 그림 15분 -> 내 예측이 틀린 원인 절 10분**만 집중해 읽으며 5mm 도트 그리드에 1인칭 감상·반전·작은 곡선을 적는다.
+   - 마무리 5분: `04`(저장소 연결), `05`(30분 반증 질문), 하단 인지 갱신 체크박스를 표시하고 마친다.
+3. **이중 타이핑 없는 `journal/` 반영**:
+   - **에이전트 전사 방식**: GoodNotes 1쪽을 이미지나 `PDF`로 내보내 에이전트에게 넘기거나 `.gitignore` 경로 `journal/private/`에 넣어두면, 에이전트가 `journal/YYYY-MM-DD-<slug>.md` 초안과 [`journal/INDEX.md`](../journal/INDEX.md) 1줄을 대신 정리한다. 본인은 감상 문장만 확인한다.
+   - **선별 승격 방식**: 평소에는 [`journal/INDEX.md`](../journal/INDEX.md) 표에 한 줄 반전만 남기고, 논문 재료나 큰 반전이 나온 3~4편 중 1편만 [`journal/_TEMPLATE.md`](../journal/_TEMPLATE.md)로 옮긴다.
 4. **템플릿 수정 및 재생성**: 레이아웃이나 문구를 바꾸고 싶으면 [`scripts/build_goodnotes_templates.py`](../scripts/build_goodnotes_templates.py)를 수정해 다시 실행한다.
 
 ```bash

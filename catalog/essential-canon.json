@@ -1064,9 +1064,9 @@
           "repo": "coralstay/refactoring-domain",
           "slug": "refactoring-domain",
           "path": "refactoring_domain/oracle.py",
-          "lines": "L498-L534",
+          "lines": "L548-L580",
           "symbol": "_run_differential_oracle (차분 오라클)",
-          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L498-L534"
+          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L548-L580"
         }
       ],
       "code_evidence_ko": "오라클 문제 분류 체계에 대응해 변이 오라클(mut-audit.py)과 시드 차분 오라클(oracle.py)을 구현했으나, 비결정적 산문·UI 영역의 범용 자동 오라클은 미구현."
@@ -2352,9 +2352,9 @@
           "repo": "coralstay/refactoring-domain",
           "slug": "refactoring-domain",
           "path": "refactoring_domain/oracle.py",
-          "lines": "L498-L534",
+          "lines": "L548-L580",
           "symbol": "_run_differential_oracle / generate_seeded_value(L63)",
-          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L498-L534"
+          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L548-L580"
         },
         {
           "repo": "coralstay/refactoring-domain",
@@ -2392,9 +2392,9 @@
           "repo": "coralstay/refactoring-domain",
           "slug": "refactoring-domain",
           "path": "refactoring_domain/oracle.py",
-          "lines": "L306-L360",
+          "lines": "L313-L360",
           "symbol": "_run_external_verifier",
-          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L306-L360"
+          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L313-L360"
         },
         {
           "repo": "coralstay/refactoring-domain",
@@ -2448,17 +2448,17 @@
           "repo": "coralstay/refactoring-domain",
           "slug": "refactoring-domain",
           "path": "refactoring_domain/probe.py",
-          "lines": "L472-L500",
+          "lines": "L464-L492",
           "symbol": "scan_python_impurities / scan_multilang_impurities (NONDET-01~05)",
-          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/probe.py#L472-L500"
+          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/probe.py#L464-L492"
         },
         {
           "repo": "coralstay/refactoring-domain",
           "slug": "refactoring-domain",
           "path": "refactoring_domain/oracle.py",
-          "lines": "L419-L474",
+          "lines": "L443-L474",
           "symbol": "_replay_pinned_seeds / _build_oracle_requests",
-          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L419-L474"
+          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L443-L474"
         },
         {
           "repo": "coralstay/troubleshooting",
@@ -2904,9 +2904,9 @@
           "repo": "coralstay/pdf-flow-markdown",
           "slug": "pdf-flow-markdown",
           "path": "spec/flow.ir.v1.schema.json",
-          "lines": "L414-L429",
+          "lines": "L392-L408",
           "symbol": "layout_class (DocLayNet 11종 + code)",
-          "url": "https://github.com/coralstay/pdf-flow-markdown/blob/main/spec/flow.ir.v1.schema.json#L414-L429"
+          "url": "https://github.com/coralstay/pdf-flow-markdown/blob/main/spec/flow.ir.v1.schema.json#L392-L408"
         },
         {
           "repo": "coralstay/pdf-flow-markdown",
@@ -3120,9 +3120,9 @@
           "repo": "coralstay/enclave-ssh-queue",
           "slug": "enclave-ssh-queue",
           "path": "Sources/EnclaveSSHQueueCore/BlastRadiusAnalyzer.swift",
-          "lines": "L392-L472",
-          "symbol": "analyze / extractModifiedSymbols(L476) / computeReferencesFromBlobs(L632)",
-          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/BlastRadiusAnalyzer.swift#L392-L472"
+          "lines": "L377-L450",
+          "symbol": "analyze / extractModifiedSymbols(L472) / computeReferencesFromBlobs(L632)",
+          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/BlastRadiusAnalyzer.swift#L377-L450"
         },
         {
           "repo": "coralstay/enclave-ssh-queue",

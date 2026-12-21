@@ -114,7 +114,7 @@ v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기하고, 
 | # | 저장소 경로 (`~/githubs/...`) | 실험 축 | 핵심 역할 · 출발 질문 |
 | :---: | :--- | :---: | :--- |
 | 1 | `.github-profile` | 공통 | GitHub 대문 및 실험 1·2 공통 질문·57개 원시 아티팩트 검증 허브 정본 |
-| 2 | `bin` | 공통 | 워크스페이스 전역 77종 통합 명령줄 인터페이스 진입점 (실험 2 골든 패스 표면) |
+| 2 | `bin` | 공통 | 워크스페이스 전역 60종 심볼릭 링크(카탈로그 80종) 통합 명령줄 인터페이스 진입점 (실험 2 골든 패스 표면) |
 | 3 | `dev-tools/dev-toolchain` | 공통 | `asdf` 8종 런타임 + `# @oss` 46종 오프라인 번들 고정 · 저장소별 단일 담당자 관리 |
 | 4 | `upkeep` | 공통 | 비공개 운영·보안 거버넌스, 주기 정비 및 Apple Secure Enclave 정책 관리 |
 | 5 | `coralstay-software-factory` | 공통 | `Sigkill Foundry`: 태스크 단위 독립 프로세스 + `kill -9` 회수 기반 4역할 소프트웨어 공장 |
@@ -130,7 +130,7 @@ v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기하고, 
 | 15 | `enclave-ssh-queue` | 공통 | Apple Secure Enclave(Touch ID) 비추출 하드웨어 키 기반 사람·에이전트 역할별 암호 승인 경계 |
 | 16 | `homebrew-tap` | 결과물 | 자체 제작 macOS 앱·명령줄 도구(`enclave-ssh-queue`) Homebrew Cask 배포 명세 |
 | 17 | `freeride` | 공통 | 기술 원서 234권 + 법령·표준 649건(총 883건)을 17개 학습 트랙으로 코드화한 지식 코퍼스 허브 |
-| 18 | `freeride/doctree` | 공통 | `freeride` 단일 정본 컨트롤러 CLI(`Apache Lucene BM25` 색인, `@snippet` 검증, 10줄 `AGENTS.md`) |
+| 18 | `freeride/doctree` | 공통 | `freeride` 단일 정본 컨트롤러 CLI(고정 문자열 `grep -rnFI` 검색 · `@snippet` 검증 · 10줄 `AGENTS.md`; `Lucene BM25` 미구현) |
 | 19 | `dev-tools/omnivim` | 공통 | 《Practical Vim》 123개 팁 + 모던 플러그인 11종 실무 시나리오 지식 코드화 |
 | 20 | `freeride/coding-style-refactoring-principles` | 결과물 | 클린 코드·리팩토링·설계 원서 35권 기반 다국어(C++·TS·Python·Java) 실행 가능 카타 |
 | 21 | `freeride/handcrafted-python` | 공통 | 파이썬·AI 손코딩 카타 및 Apple Vision OCR·2단 VLM 전사 실험 저장소 *(감사 정리 최우선 대상)* |
@@ -140,8 +140,8 @@ v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기하고, 
 | 25 | `freeride/cloud-devops` | 결과물 | `doctree` 표준 규격 기반 클라우드·데브옵스 도메인 지식 코드화 트랙 |
 | 26 | `freeride/software-architecture` | 결과물 | `doctree` 표준 규격 기반 소프트웨어 아키텍처 도메인 지식 코드화 트랙 |
 | 27 | `freeride/networking` | 결과물 | `doctree` 표준 규격 기반 네트워킹 도메인 지식 코드화 트랙 |
-| 28 | `settlebook` | 결과물 | Java 25·Spring Boot·PostgreSQL 18 불변 복식부기 배달 정산 실운영 서비스(변이 91.14%) |
-| 29 | `media-orchestrator` | 결과물 | Python 순수 코어 기반 악성 PDF 방어·포터블 마크다운 변환 실운영 서비스(변이 86.07%) |
+| 28 | `settlebook` | 결과물 | Java 25·Spring Boot·PostgreSQL 18 불변 복식부기 배달 정산 실운영 서비스(`origin/main` PIT 변이 84.20%) |
+| 29 | `pdf-flow-server` | 결과물 | Python 순수 코어 기반 악성 PDF 방어·포터블 마크다운 변환 실운영 서비스(`mut-audit.py` 변이 86.07%) |
 | 30 | `toy-project/react-next-spring-postgresql-terraform-aws` | 결과물 | 다중 인증·게시판 풀스택 + Terraform AWS 실증 워크로드 *(담당: `claude-other`)* |
 | 31 | `dev-tools/central-docs-collector` | 공통 | 워크스페이스 문서·커밋·4대 AI 도구 프롬프트 5,000+건 시계열 수집·계보 정리 도구 |
 | 32 | `dev-tools/ebpf-wire-to-code-tracer` | 공통 | L2 XDP~소켓·시스템 콜~코드 지연 추적 eBPF 도구 + 116건 1차 커널 원천 원장 |

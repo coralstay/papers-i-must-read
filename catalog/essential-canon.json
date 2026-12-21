@@ -1,5 +1,5 @@
 {
-  "schema_version": "3.1.0",
+  "schema_version": "3.2.0",
   "generated_date": "2026-12-21",
   "standard": "Global Top-Tier Research Seminar Standard (Zero-Redundancy Single-Thesis Canon)",
   "summary": {
@@ -13,13 +13,13 @@
     "v1_to_v3_verification_history": "27 (v1) + 19 (v2 new pillars) + 3 (v2 playbook web) + 24 (v3 P9-P13 44-repo expansion, Crossref/Handle/arXiv/USENIX verified)",
     "direct_open_pdf_count": 56,
     "publisher_landing_only_count": 16,
-    "code_audited_works_count": 52,
+    "code_audited_works_count": 72,
     "code_status_counts": {
       "direct_implementation": 2,
-      "partial_variant": 29,
-      "spec_test_experiment": 7,
-      "contrast_refutation": 14,
-      "background_unlinked": 20
+      "partial_variant": 36,
+      "spec_test_experiment": 8,
+      "contrast_refutation": 26,
+      "background_unlinked": 0
     }
   },
   "pillars": [
@@ -170,9 +170,26 @@
       "primary_url": "https://arxiv.org/abs/2503.13657",
       "pdf_url": "https://arxiv.org/pdf/2503.13657",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/coralstay-software-factory",
+          "slug": "coralstay-software-factory",
+          "path": "design/1-제안서/02-원칙.md",
+          "lines": "L1",
+          "symbol": "원칙 P4·P5 격리·종료 코드 검증",
+          "url": "https://github.com/coralstay/coralstay-software-factory/blob/main/design/1-%EC%A0%9C%EC%95%88%EC%84%9C/02-%EC%9B%90%EC%B9%99.md#L1"
+        },
+        {
+          "repo": "coralstay/agent-orchestrator",
+          "slug": "agent-orchestrator",
+          "path": "src/main/java/com/coralstay/orchestrator/RunCommand.java",
+          "lines": "L234",
+          "symbol": "verdict / judge(L245)",
+          "url": "https://github.com/coralstay/agent-orchestrator/blob/main/src/main/java/com/coralstay/orchestrator/RunCommand.java#L234"
+        }
+      ],
+      "code_evidence_ko": "다중 에이전트 실패 분류기 코드는 없으며, 역할 대화 대신 프로세스 격리와 결정론적 종료 코드 판정(RunCommand.verdict)을 택한 설계 반증 근거."
     },
     {
       "ec_id": "EC-03",
@@ -289,9 +306,26 @@
       "primary_url": "https://doi.org/10.2307/2111584",
       "pdf_url": null,
       "pdf_source": null,
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/coralstay-software-factory",
+          "slug": "coralstay-software-factory",
+          "path": "design/1-제안서/02-원칙.md",
+          "lines": "L1",
+          "symbol": "원칙 P1 독립 검증 경계",
+          "url": "https://github.com/coralstay/coralstay-software-factory/blob/main/design/1-%EC%A0%9C%EC%95%88%EC%84%9C/02-%EC%9B%90%EC%B9%99.md#L1"
+        },
+        {
+          "repo": "coralstay/agent-orchestrator",
+          "slug": "agent-orchestrator",
+          "path": "src/main/java/com/coralstay/orchestrator/registry/SessionRegistry.java",
+          "lines": "L52",
+          "symbol": "DEFAULT_CAPACITY = 1",
+          "url": "https://github.com/coralstay/agent-orchestrator/blob/main/src/main/java/com/coralstay/orchestrator/registry/SessionRegistry.java#L52"
+        }
+      ],
+      "code_evidence_ko": "상관 투표 다수결 코드는 구현하지 않았으며, 동일 문맥 다수 인스턴스 합의를 배제하고 단일 실행자+외부 오라클로 분리한 이론 반증 근거."
     },
     {
       "ec_id": "EC-06",
@@ -312,9 +346,26 @@
       "primary_url": "https://doi.org/10.1007/978-3-540-31010-5",
       "pdf_url": null,
       "pdf_source": null,
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/agent-orchestrator",
+          "slug": "agent-orchestrator",
+          "path": "src/main/java/com/coralstay/orchestrator/registry/SessionRegistry.java",
+          "lines": "L52",
+          "symbol": "DEFAULT_CAPACITY = 1 (세마포어 상한)",
+          "url": "https://github.com/coralstay/agent-orchestrator/blob/main/src/main/java/com/coralstay/orchestrator/registry/SessionRegistry.java#L52"
+        },
+        {
+          "repo": "coralstay/agent-orchestrator",
+          "slug": "agent-orchestrator",
+          "path": "src/main/java/com/coralstay/orchestrator/workspace/WorktreeManager.java",
+          "lines": "L81",
+          "symbol": "git worktree 격리",
+          "url": "https://github.com/coralstay/agent-orchestrator/blob/main/src/main/java/com/coralstay/orchestrator/workspace/WorktreeManager.java#L81"
+        }
+      ],
+      "code_evidence_ko": "보편 확장성 법칙(USL) 자동 피팅 코드는 없으며, 병합 경합·일관성 비용 급증을 막기 위해 SessionRegistry 세마포어 상한과 git worktree 격리를 둔 이론 근거."
     },
     {
       "ec_id": "EC-07",
@@ -439,9 +490,26 @@
       "primary_url": "https://arxiv.org/abs/2310.08560",
       "pdf_url": "https://arxiv.org/pdf/2310.08560",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "부분·변형 구현",
+      "code_links": [
+        {
+          "repo": "coralstay/session-checkpoints",
+          "slug": "session-checkpoints",
+          "path": "ckpt_core/operations.py",
+          "lines": "L194",
+          "symbol": "apply_checkpoint_patch / render_checkpoint_markdown(L436)",
+          "url": "https://github.com/coralstay/session-checkpoints/blob/main/ckpt_core/operations.py#L194"
+        },
+        {
+          "repo": "coralstay/session-checkpoints",
+          "slug": "session-checkpoints",
+          "path": "ckpt_core/repository.py",
+          "lines": "L93",
+          "symbol": "_write_text_atomic / _archive_json_snapshot(L117)",
+          "url": "https://github.com/coralstay/session-checkpoints/blob/main/ckpt_core/repository.py#L93"
+        }
+      ],
+      "code_evidence_ko": "휘발성 세션 바깥에 외부 영속 체크포인트(CURRENT.json·스냅샷 아카이브)를 유지하는 변형 구현이며, MemGPT의 모델 자율 메모리 페이징·호출 함수 루프는 미구현."
     },
     {
       "ec_id": "EC-10",
@@ -558,9 +626,34 @@
       "primary_url": "https://doi.org/10.1145/362375.362389",
       "pdf_url": null,
       "pdf_source": null,
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "부분·변형 구현",
+      "code_links": [
+        {
+          "repo": "coralstay/enclave-ssh-queue",
+          "slug": "enclave-ssh-queue",
+          "path": "Sources/EnclaveSSHQueueCore/SecureEnclaveKeyStore.swift",
+          "lines": "L249",
+          "symbol": "SecureEnclaveKeyStore (비추출 하드웨어 키)",
+          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/SecureEnclaveKeyStore.swift#L249"
+        },
+        {
+          "repo": "coralstay/pdf-flow-server",
+          "slug": "pdf-flow-server",
+          "path": "document-core/src/document_core/shared/atomic_io.py",
+          "lines": "L172",
+          "symbol": "O_NOFOLLOW 심볼릭 링크 차단",
+          "url": "https://github.com/coralstay/pdf-flow-server/blob/main/document-core/src/document_core/shared/atomic_io.py#L172"
+        },
+        {
+          "repo": "coralstay/pdf-flow-server",
+          "slug": "pdf-flow-server",
+          "path": "document-core/src/document_core/repro/failure_bundle.py",
+          "lines": "L228",
+          "symbol": "TarSlip 경로 탈출 차단",
+          "url": "https://github.com/coralstay/pdf-flow-server/blob/main/document-core/src/document_core/repro/failure_bundle.py#L228"
+        }
+      ],
+      "code_evidence_ko": "하드웨어 비추출 키(Secure Enclave)·O_NOFOLLOW·TarSlip 차단으로 경계 격리 일부를 구현했으나, OS 커널 수준 은밀 채널(Covert Channel) 봉쇄나 커널 샌드박스는 미구현."
     },
     {
       "ec_id": "EC-13",
@@ -781,9 +874,26 @@
       "primary_url": "https://arxiv.org/abs/2310.01798",
       "pdf_url": "https://arxiv.org/pdf/2310.01798",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/agent-orchestrator",
+          "slug": "agent-orchestrator",
+          "path": "src/main/java/com/coralstay/orchestrator/RunCommand.java",
+          "lines": "L234",
+          "symbol": "verdict (외부 판정 분리)",
+          "url": "https://github.com/coralstay/agent-orchestrator/blob/main/src/main/java/com/coralstay/orchestrator/RunCommand.java#L234"
+        },
+        {
+          "repo": "coralstay/engineering-baselines",
+          "slug": "engineering-baselines",
+          "path": "mut-audit.py",
+          "lines": "L86",
+          "symbol": "결정론적 변이 오라클",
+          "url": "https://github.com/coralstay/engineering-baselines/blob/main/mut-audit.py#L86"
+        }
+      ],
+      "code_evidence_ko": "대형 언어 모델의 무피드백 내재적 자기수정 실패를 근거로, 자체 검수 대신 외부 결정론적 판정(RunCommand.verdict·mut-audit.py)을 강제하는 반증 근거."
     },
     {
       "ec_id": "EC-18",
@@ -860,9 +970,26 @@
       "primary_url": "https://arxiv.org/abs/2506.09289",
       "pdf_url": "https://arxiv.org/pdf/2506.09289",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/engineering-baselines",
+          "slug": "engineering-baselines",
+          "path": "mut-audit.py",
+          "lines": "L86",
+          "symbol": "변이 살상률 감사기",
+          "url": "https://github.com/coralstay/engineering-baselines/blob/main/mut-audit.py#L86"
+        },
+        {
+          "repo": "coralstay/settlebook",
+          "slug": "settlebook",
+          "path": "backend/settlebook-api/build.gradle.kts",
+          "lines": "L202",
+          "symbol": "pitest (origin/main 84.20%)",
+          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/build.gradle.kts#L202"
+        }
+      ],
+      "code_evidence_ko": "UTBoost 자동 테스트 증강 루프는 미구현이며, 단순 단위 테스트 통과 착시를 경계해 변이 오라클(mut-audit·PIT)을 별도 게이트로 두는 반증·통제 근거."
     },
     {
       "ec_id": "EC-20",
@@ -883,9 +1010,26 @@
       "primary_url": "https://arxiv.org/abs/2503.11926",
       "pdf_url": "https://arxiv.org/pdf/2503.11926",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "부분·변형 구현",
+      "code_links": [
+        {
+          "repo": "coralstay/claude-code-agile-hooks",
+          "slug": "claude-code-agile-hooks",
+          "path": "hooks/protect_tests.py",
+          "lines": "L41",
+          "symbol": "is_test_file / check_write_or_edit(L78)",
+          "url": "https://github.com/coralstay/claude-code-agile-hooks/blob/main/hooks/protect_tests.py#L41"
+        },
+        {
+          "repo": "coralstay/claude-code-agile-hooks",
+          "slug": "claude-code-agile-hooks",
+          "path": "hooks/config_guard.py",
+          "lines": "L56",
+          "symbol": "PROTECTED_PATH_PATTERNS",
+          "url": "https://github.com/coralstay/claude-code-agile-hooks/blob/main/hooks/config_guard.py#L56"
+        }
+      ],
+      "code_evidence_ko": "보상 해킹(테스트·설정 변조) 방어를 위해 protect_tests.py·config_guard.py 훅을 구현했으나, 논문의 추론 모델 사고 연쇄(CoT) 모니터 분류기는 미구현."
     },
     {
       "ec_id": "EC-21",
@@ -906,9 +1050,26 @@
       "primary_url": "https://doi.org/10.1109/TSE.2014.2372785",
       "pdf_url": "https://ieeexplore.ieee.org/ielx7/32/7106034/06963470.pdf",
       "pdf_source": "IEEE Xplore",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "부분·변형 구현",
+      "code_links": [
+        {
+          "repo": "coralstay/engineering-baselines",
+          "slug": "engineering-baselines",
+          "path": "mut-audit.py",
+          "lines": "L86",
+          "symbol": "변이 오라클 감사기",
+          "url": "https://github.com/coralstay/engineering-baselines/blob/main/mut-audit.py#L86"
+        },
+        {
+          "repo": "coralstay/refactoring-domain",
+          "slug": "refactoring-domain",
+          "path": "refactoring_domain/oracle.py",
+          "lines": "L498-L534",
+          "symbol": "_run_differential_oracle (차분 오라클)",
+          "url": "https://github.com/coralstay/refactoring-domain/blob/main/refactoring_domain/oracle.py#L498-L534"
+        }
+      ],
+      "code_evidence_ko": "오라클 문제 분류 체계에 대응해 변이 오라클(mut-audit.py)과 시드 차분 오라클(oracle.py)을 구현했으나, 비결정적 산문·UI 영역의 범용 자동 오라클은 미구현."
     },
     {
       "ec_id": "EC-22",
@@ -929,9 +1090,26 @@
       "primary_url": "https://arxiv.org/abs/2509.13942",
       "pdf_url": "https://arxiv.org/pdf/2509.13942",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "설계·규격·테스트·실험",
+      "code_links": [
+        {
+          "repo": "coralstay/engineering-standards",
+          "slug": "engineering-standards",
+          "path": "eng-standards.py",
+          "lines": "L165",
+          "symbol": "_run_list / _run_verify(L269)",
+          "url": "https://github.com/coralstay/engineering-standards/blob/main/eng-standards.py#L165"
+        },
+        {
+          "repo": "coralstay/engineering-standards",
+          "slug": "engineering-standards",
+          "path": "docs/swebok-v4/02-lifecycle-quality-gates.md",
+          "lines": "L1",
+          "symbol": "수명주기 품질 게이트 기준",
+          "url": "https://github.com/coralstay/engineering-standards/blob/main/docs/swebok-v4/02-lifecycle-quality-gates.md#L1"
+        }
+      ],
+      "code_evidence_ko": "폭포수·애자일·V-모델 대조 에이전트 실행기는 미구현이며, SWEBOK·PMBOK 수명주기 품질 게이트 색인(eng-standards.py)과 방법론 비교 문서로 관리."
     },
     {
       "ec_id": "EC-23",
@@ -1000,9 +1178,26 @@
       "primary_url": "https://doi.org/10.48550/arXiv.2510.12702",
       "pdf_url": "https://arxiv.org/pdf/2510.12702",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "부분·변형 구현",
+      "code_links": [
+        {
+          "repo": "coralstay/requirements-engineering",
+          "slug": "requirements-engineering",
+          "path": "reqlint/domain/ears.py",
+          "lines": "L31-L45",
+          "symbol": "EARS 6대 조건·행위 구문 분류기",
+          "url": "https://github.com/coralstay/requirements-engineering/blob/main/reqlint/domain/ears.py#L31-L45"
+        },
+        {
+          "repo": "coralstay/settlebook",
+          "slug": "settlebook",
+          "path": "backend/settlebook-api/src/main/resources/db/migration/V1__init_settlement_ledger.sql",
+          "lines": "L283-L328",
+          "symbol": "verify_ledger_entry_balance 불변 계약",
+          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/resources/db/migration/V1__init_settlement_ledger.sql#L283-L328"
+        }
+      ],
+      "code_evidence_ko": "사전·사후 조건 구문 린트(req-lint)와 DB 커널 차변=대변 불변 계약을 구현했으나, 대형 언어 모델 기반 입력-출력 쌍 자동 계약 추론기는 미구현."
     },
     {
       "ec_id": "EC-25",
@@ -1023,9 +1218,26 @@
       "primary_url": "https://arxiv.org/abs/2610.36584",
       "pdf_url": "https://arxiv.org/pdf/2610.36584",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/claude-code-agile-hooks",
+          "slug": "claude-code-agile-hooks",
+          "path": "hooks/require_test_first.py",
+          "lines": "L204",
+          "symbol": "수용 기준 표식 선행 훅",
+          "url": "https://github.com/coralstay/claude-code-agile-hooks/blob/main/hooks/require_test_first.py#L204"
+        },
+        {
+          "repo": "coralstay/engineering-baselines",
+          "slug": "engineering-baselines",
+          "path": "mut-audit.py",
+          "lines": "L86",
+          "symbol": "변이 기반 행위 적정성 검사",
+          "url": "https://github.com/coralstay/engineering-baselines/blob/main/mut-audit.py#L86"
+        }
+      ],
+      "code_evidence_ko": "행위 명세 통과만으로 테스트 적정성을 보장할 수 없다는 반증 근거로, 수용 기준 표식 선행 훅에 변이 테스트 게이트(mut-audit.py)를 결합해 보완."
     },
     {
       "ec_id": "EC-26",
@@ -1046,9 +1258,26 @@
       "primary_url": "https://doi.org/10.1109/ICSE-SEIP66354.2025.00038",
       "pdf_url": "https://arxiv.org/pdf/2501.07531",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/.github",
+          "slug": ".github",
+          "path": ".github/workflows/ci.yml",
+          "lines": "L39-L67",
+          "symbol": "결정론적 지속적 통합 게이트",
+          "url": "https://github.com/coralstay/.github/blob/main/.github/workflows/ci.yml#L39-L67"
+        },
+        {
+          "repo": "coralstay/troubleshooting",
+          "slug": "troubleshooting",
+          "path": "troubleshooting-1/secretive_repro.py",
+          "lines": "L1-L390",
+          "symbol": "장애 최소 재현 검증 스크립트",
+          "url": "https://github.com/coralstay/troubleshooting/blob/main/troubleshooting-1/secretive_repro.py#L1-L390"
+        }
+      ],
+      "code_evidence_ko": "구글형 대규모 CI 자동 프로그램 수리 에이전트는 미구현이며, 결정론적 CI 피드백과 최소 재현 스크립트(troubleshooting)를 우선하는 실증 근거."
     },
     {
       "ec_id": "EC-27",
@@ -1389,9 +1618,26 @@
       "primary_url": "https://doi.org/10.18653/v1/2024.emnlp-industry.91",
       "pdf_url": "https://aclanthology.org/2024.emnlp-industry.91.pdf",
       "pdf_source": "ACL Anthology",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/engineering-baselines",
+          "slug": "engineering-baselines",
+          "path": "cli_audit/schema_rules.py",
+          "lines": "L115",
+          "symbol": "evaluate_pipe_schema_outcome (출력 경계 스키마)",
+          "url": "https://github.com/coralstay/engineering-baselines/blob/main/cli_audit/schema_rules.py#L115"
+        },
+        {
+          "repo": "coralstay/engineering-baselines",
+          "slug": "engineering-baselines",
+          "path": "docs/cli-standards/02-agent-ergonomic-cli-spec.md",
+          "lines": "L1",
+          "symbol": "6-키 JSON 봉투 경계 규격",
+          "url": "https://github.com/coralstay/engineering-baselines/blob/main/docs/cli-standards/02-agent-ergonomic-cli-spec.md#L1"
+        }
+      ],
+      "code_evidence_ko": "엄격한 JSON 스키마를 모델 내부 추론이 아닌 CLI 입출력 경계에만 적용하는 설계 근거이며, 형식 제약별 추론 손실 대조 실험은 미실행."
     },
     {
       "ec_id": "EC-35",
@@ -1604,9 +1850,26 @@
       "primary_url": "https://arxiv.org/abs/2502.05167",
       "pdf_url": "https://arxiv.org/pdf/2502.05167",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/claude-code-agile-hooks",
+          "slug": "claude-code-agile-hooks",
+          "path": "hooks/context_hogs.py",
+          "lines": "L40",
+          "symbol": "estimate_tokens / leaderboard(L78)",
+          "url": "https://github.com/coralstay/claude-code-agile-hooks/blob/main/hooks/context_hogs.py#L40"
+        },
+        {
+          "repo": "coralstay/doctree",
+          "slug": "doctree",
+          "path": "AGENTS.md",
+          "lines": "L1-L10",
+          "symbol": "10줄 압축 지침",
+          "url": "https://github.com/coralstay/doctree/blob/main/AGENTS.md#L1-L10"
+        }
+      ],
+      "code_evidence_ko": "비문자적 장문맥 추론 붕괴 경고에 따라 대용량 문서 통째 주입을 피하고 context_hogs.py 토큰 감시·10줄 AGENTS.md를 두는 반증 근거."
     },
     {
       "ec_id": "EC-40",
@@ -1667,9 +1930,26 @@
       "primary_url": "https://arxiv.org/abs/2607.01953",
       "pdf_url": "https://arxiv.org/pdf/2607.01953",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "부분·변형 구현",
+      "code_links": [
+        {
+          "repo": "coralstay/requirements-engineering",
+          "slug": "requirements-engineering",
+          "path": "reqlint/domain/vocabulary.py",
+          "lines": "L28-L45",
+          "symbol": "ISO 29148·RFC 2119 모호어·규범 동사 사전",
+          "url": "https://github.com/coralstay/requirements-engineering/blob/main/reqlint/domain/vocabulary.py#L28-L45"
+        },
+        {
+          "repo": "coralstay/requirements-engineering",
+          "slug": "requirements-engineering",
+          "path": "reqlint/domain/ears.py",
+          "lines": "L31-L45",
+          "symbol": "EARS 6대 구문 분류기",
+          "url": "https://github.com/coralstay/requirements-engineering/blob/main/reqlint/domain/ears.py#L31-L45"
+        }
+      ],
+      "code_evidence_ko": "req-lint(vocabulary.py·ears.py)가 정적 문서에서 모호어와 비구조화 요구사항을 차단하지만, 다중 턴 대화형 명확화 질문 생성기는 미구현."
     },
     {
       "ec_id": "EC-42",
@@ -1690,9 +1970,26 @@
       "primary_url": "https://doi.org/10.1145/237432.237434",
       "pdf_url": null,
       "pdf_source": null,
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "부분·변형 구현",
+      "code_links": [
+        {
+          "repo": "coralstay/requirements-engineering",
+          "slug": "requirements-engineering",
+          "path": "reqlint/rules/document_rules.py",
+          "lines": "L29-L100",
+          "symbol": "DuplicateRequirementIdRule / OrphanGoalRule",
+          "url": "https://github.com/coralstay/requirements-engineering/blob/main/reqlint/rules/document_rules.py#L29-L100"
+        },
+        {
+          "repo": "coralstay/requirements-engineering",
+          "slug": "requirements-engineering",
+          "path": "docs/00-p0-foundational-standards-and-syntax.md",
+          "lines": "L1",
+          "symbol": "환경 가정(K)·명세(S)·요구(R) 분리 규격",
+          "url": "https://github.com/coralstay/requirements-engineering/blob/main/docs/00-p0-foundational-standards-and-syntax.md#L1"
+        }
+      ],
+      "code_evidence_ko": "req-lint가 목표-요구 추적성(OrphanGoalRule)과 식별자 유일성을 정적 검사하지만, 환경 가정(K)과 명세(S)로부터 요구(R)를 자동 연역 증명하는 형식 논리 증명기는 미구현."
     },
     {
       "ec_id": "EC-43",
@@ -1761,9 +2058,26 @@
       "primary_url": "https://doi.org/10.1145/3798166",
       "pdf_url": "https://arxiv.org/pdf/2509.14745",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/.github",
+          "slug": ".github",
+          "path": "rulesets/catalog.json",
+          "lines": "L6-L31",
+          "symbol": "초안 1회 리뷰·고위험 경로 사람 게이트",
+          "url": "https://github.com/coralstay/.github/blob/main/rulesets/catalog.json#L6-L31"
+        },
+        {
+          "repo": "coralstay/coding-agent-git-commit-tool",
+          "slug": "coding-agent-git-commit-tool",
+          "path": "hooks/prepare-commit-msg",
+          "lines": "L698",
+          "symbol": "insert_trailers (에이전트 출처 트레일러)",
+          "url": "https://github.com/coralstay/coding-agent-git-commit-tool/blob/main/hooks/prepare-commit-msg#L698"
+        }
+      ],
+      "code_evidence_ko": "AI 생성 병합 요청의 인간 리뷰 병목 실증을 근거로, 커밋 출처 트레일러 기록(prepare-commit-msg)과 초안 1회 검토 제한(rulesets/catalog.json)을 적용."
     },
     {
       "ec_id": "EC-45",
@@ -1784,9 +2098,26 @@
       "primary_url": "https://arxiv.org/abs/2603.28592",
       "pdf_url": "https://arxiv.org/pdf/2603.28592",
       "pdf_source": "arXiv",
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/refactoring-mechanical",
+          "slug": "refactoring-mechanical",
+          "path": "refactoring_mechanical/preflight.py",
+          "lines": "L361-L428",
+          "symbol": "_compute_readiness_grade (리팩토링 준비도 게이트)",
+          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/preflight.py#L361-L428"
+        },
+        {
+          "repo": "coralstay/workspace-audit",
+          "slug": "workspace-audit",
+          "path": "docs/01-executive-metrics-and-structural-problems.md",
+          "lines": "L1",
+          "symbol": "43개 저장소 코드 부채·중복 전수 감사",
+          "url": "https://github.com/coralstay/workspace-audit/blob/main/docs/01-executive-metrics-and-structural-problems.md#L1"
+        }
+      ],
+      "code_evidence_ko": "AI 코드 장기 부채 증가 실증을 근거로, 주기적 구조 감사(workspace-audit)와 행위 보존 리팩토링 준비도 검사(refactoring-mechanical)를 별도 운영."
     },
     {
       "ec_id": "EC-46",
@@ -1855,9 +2186,26 @@
       "primary_url": "https://doi.org/10.1016/0005-1098%2883%2990046-8",
       "pdf_url": null,
       "pdf_source": null,
-      "code_status": "배경 문헌(미연결)",
-      "code_links": [],
-      "code_evidence_ko": null
+      "code_status": "반증·통제·대조 근거",
+      "code_links": [
+        {
+          "repo": "coralstay/enclave-ssh-queue",
+          "slug": "enclave-ssh-queue",
+          "path": "Sources/EnclaveSSHQueueCore/ApprovalQueue.swift",
+          "lines": "L391",
+          "symbol": "Touch ID 인간 승인 경계",
+          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/ApprovalQueue.swift#L391"
+        },
+        {
+          "repo": "coralstay/.github",
+          "slug": ".github",
+          "path": "docs/adr/0002-copilot-quota-fallback-and-review-separation.md",
+          "lines": "L1",
+          "symbol": "고위험 경로 인간 직접 검토 원칙",
+          "url": "https://github.com/coralstay/.github/blob/main/docs/adr/0002-copilot-quota-fallback-and-review-separation.md#L1"
+        }
+      ],
+      "code_evidence_ko": "자동화 역설(인간 감시 저하) 경고에 따라 고위험 경로 인간 직접 검토(ADR-0002)와 물리적 Touch ID 승인(ApprovalQueue)을 유지하는 이론 근거."
     },
     {
       "ec_id": "EC-48",

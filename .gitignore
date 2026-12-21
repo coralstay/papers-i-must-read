@@ -1,7 +1,9 @@
-# Copyright & quarantined artifacts
+# Copyright & quarantined artifacts (third-party paper PDFs are never tracked)
 *.bak
 *.bak/
 raw/
 *.pdf
+!journal/templates/goodnotes-*.pdf
+journal/private/
 .DS_Store
 __pycache__/

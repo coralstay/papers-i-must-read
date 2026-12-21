@@ -1,11 +1,11 @@
 ---
 title: 03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER
-description: 20개 저장소 대상 42건 적대적 인용·방법론·자가 감사 판정 원장, must-read-papers 즉시 정리 내역, 타 저장소 외과적 정리 목록 및 36개 저장소 정화 색인
+description: 20개 핵심 저장소 대상 42건 적대적 인용·방법론·자가 감사 판정 원장, 구 must-read-papers 즉시 정리 내역, 타 저장소 외과적 정리 목록 및 44개 저장소 정화 색인
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-19'
-updated_date: '2026-12-19'
+updated_date: '2026-12-21'
 ---
 
 # 03. 적대적 인용 · 방법론 검증 및 문서 정리 원장 (20개 저장소 · 42건)
@@ -13,7 +13,7 @@ updated_date: '2026-12-19'
 ## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
 - **[왜]**: 과거에 대형 언어 모델(Large Language Model)과 함께 논문을 참고해 작성한 설계 문서·참고 문헌·실험 보고서, 그리고 본 저장소(`must-read-papers`) v1 초판 자체에 **허위·환각 식별자, 학회 게재처 부풀리기, 시대착오 인용, 범위 과장, 수학·통계 오류, 2.35MB 중복 덤프**가 섞여 있는지를 적대적으로 판별하고, 불필요하거나 틀린 문서를 과감히 정리해야 했다.
-- **[동작]**: `*.bak` 격리 파일을 완전 배제한 상태에서 20개 핵심 저장소의 인용·코드·체크섬·원문 PDF·공식 웹 색인을 교차 검증한 42건의 판정 결과를 `catalog/adversarial-audit-ledger.json`에 고정하고, (1) `must-read-papers` 내부 즉시 삭제·정화 완료 내역, (2) 타 저장소별 외과적 정리(`DELETE` / `FIX_CITATION` / `NARROW_CLAIM` / `PRUNE` / `KEEP`) 목록, (3) 허위 인용을 배제한 36개 저장소 정화 색인으로 정리한다.
+- **[동작]**: `*.bak` 격리 파일을 완전 배제한 상태에서 20개 핵심 저장소의 인용·코드·체크섬·원문 PDF·공식 웹 색인을 교차 검증한 42건의 판정 결과를 `catalog/adversarial-audit-ledger.json`에 고정하고, (1) `papers-i-must-read`(구 `must-read-papers`) 내부 즉시 삭제·정화 완료 내역, (2) 타 저장소별 외과적 정리(`DELETE` / `FIX_CITATION` / `NARROW_CLAIM` / `PRUNE` / `KEEP`) 목록, (3) 허위 인용을 배제한 44개 저장소(`repos.tsv` 정본) 정화 색인으로 정리한다.
 - **[확인]**: 모든 42건의 판정(`INVALID_CITATION 10`, `OVERCLAIMED_SCOPE 11`, `METHODOLOGICAL_FLAW 5`, `REDUNDANT_OR_STALE_DOC 4`, `REDUNDANT_OR_BLOAT 3`, `VALID_AND_RIGOROUS 9`)은 파일 경로·줄 번호·`shasum -a 256 -c`·`pdftotext`·공식 `arXiv`/`DOI`/표준 규격 웹 검색 증거에 1:1로 묶여 있다.
 - **[한계]**: 본 저장소(`must-read-papers`) 내부 결함(`MRP-01`~`MRP-04`)은 즉시 삭제·재구축을 완료했으나, **타 저장소(10여 곳)의 파일 삭제 및 문서 수정은 소유자 확인 없이 임의 파기하지 않고 정확한 파일·줄 번호 목록으로 제시해 확정 후 실행**한다. 본 문서에 기록된 허위 `arXiv`/`DOI` 번호는 오직 **격리·삭제 대상 감사 기록**으로만 기재되며, 유효 인용 정본(`docs/01`, `catalog/essential-canon.json`)에는 단 1건도 포함되지 않는다.
 
@@ -107,9 +107,9 @@ updated_date: '2026-12-19'
 
 ---
 
-## 3. 정화된 36개 로컬 저장소 역할 · 출발 질문 색인 (Sanitized Provenance Index)
+## 3. 정화된 44개 로컬 저장소 역할 · 출발 질문 색인 (Sanitized Provenance Index)
 
-v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기하고, `~/githubs` 아래 **36개 로컬 저장소 전체**의 실험 역할과 핵심 출발 질문을 간결하게 정화해 기록한다.
+v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기하고, `~/githubs` 아래 **44개 로컬 저장소 전체**(`repos.tsv` 정본 · 공개 42 · 비공개 2)의 실험 역할과 핵심 출발 질문을 간결하게 정화해 기록한다.
 
 | # | 저장소 경로 (`~/githubs/...`) | 실험 축 | 핵심 역할 · 출발 질문 |
 | :---: | :--- | :---: | :--- |
@@ -149,3 +149,11 @@ v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기하고, 
 | 34 | [`canary-rollout-lab`](https://github.com/coralstay/canary-rollout-lab) | 공통 | Google Cloud Run v2 무과금 점진적 카나리 배포·자동 롤백 엔진 및 14대 시나리오(`S01~S14`) |
 | 35 | `infra-cost-radar` | 결과물 | 16종 클라우드 플랫폼 배포 현황 및 누적·12개월 비용 감시 CLI |
 | 36 | [`pg-orm-boundary-lab`](https://github.com/coralstay/pg-orm-boundary-lab) | 결과물 | PostgreSQL 18 대 Hibernate 7 6축 직교 경계 설계(비용 중단·100% 미검증 정직 아카이브) |
+| 37 | [`papers-i-must-read`](https://github.com/coralstay/papers-i-must-read) | 공통 | 44개 저장소와 연결된 13대 기둥 72편 무중복 필독 문헌 · 읽기 전략 · GoodNotes 기록 서재 |
+| 38 | [`workspace-audit`](https://github.com/coralstay/workspace-audit) | 공통 | 44개 저장소 전수 구조·중복·드리프트·인공지능 내구성 적대적 감사 도구 |
+| 39 | [`docsync`](https://github.com/coralstay/docsync) | 공통 | 오프라인 결정론적 문서 매트릭스·원시 산출물 기반 사실 원장 동기화 엔진 |
+| 40 | [`dev-tools/github-governance`](https://github.com/coralstay/.github) | 공통 | `coralstay/.github` 3단계 규칙 집합, 작성-검토 분리, Actions 40자리 해시 고정 |
+| 41 | [`dev-tools/refactoring-mechanical`](https://github.com/coralstay/refactoring-mechanical) | 공통 | 행위 100% 보존 기계적 리팩토링 순서 강제·PostgreSQL 3-릴리스 락 안전 마이그레이션 |
+| 42 | [`dev-tools/refactoring-domain`](https://github.com/coralstay/refactoring-domain) | 공통 | 반례 주도 이중 진화 루프, 비결정성 5요소 정적 검사, 시드 차분 오라클 |
+| 43 | [`toy-project/pdf-flow-markdown`](https://github.com/coralstay/pdf-flow-markdown) | 결과물 | PDF 사람 기준 읽기 흐름(`Reading Flow`) 보존 중간 표현(`flow.ir.v1`) 및 `OmniDocBench` 평가 |
+| 44 | [`toy-project/erp-toy`](https://github.com/coralstay/erp-toy) | 결과물 | `C# .NET 8`·`Oracle 23ai`·`Blazor`·`CoreWCF` 전사적 자원 관리 설계 문서 14종(구현 코드 0줄) |

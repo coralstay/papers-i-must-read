@@ -1,0 +1,26 @@
+# 알아가는 즐거움 — 논문 읽기 기록 서재 (`journal/`)
+
+GoodNotes 손글씨 필기와 5블록 반전·감상 노트를 축적하는 공간이다. 전체 전략과 운영 원칙은 [05-READING_STRATEGY_AND_NOTES_GUIDE.md](../docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md)를 따른다.
+
+## 1. 템플릿 바로 열기
+
+| 용도 | 파일 | 설명 |
+| :--- | :--- | :--- |
+| **GoodNotes 단편 노트 (A4 세로)** | [`templates/goodnotes-single-note-a4.pdf`](templates/goodnotes-single-note-a4.pdf) | 단일 논문 1편용 5블록 손글씨 시트 (5mm 도트 그리드 · 벡터 `PDF`) |
+| **GoodNotes 대립쌍 시트 (A4 가로)** | [`templates/goodnotes-clash-pair-a4-landscape.pdf`](templates/goodnotes-clash-pair-a4-landscape.pdf) | 상충하는 2편(`논문 A` vs `논문 B`) 나란히 비교 · 교차 원리 스케치 시트 |
+| **마크다운 아카이브 템플릿** | [`_TEMPLATE.md`](_TEMPLATE.md) | GoodNotes 필기 핵심을 텍스트로 옮겨 `journal/YYYY-MM-DD-<slug>.md`로 축적할 때 사용 |
+| **비공개 로컬 보관 경로** | `journal/private/` *(Git 제외)* | 미완성 메모·GoodNotes 원시 내보내기 `PDF`를 로컬에만 보관하는 `.gitignore` 경로 |
+
+## 2. 우선 대립쌍 진행 체크리스트
+
+- [ ] **쌍 1 (산문 지침 대 구조 그래프)**: [`EC-15` AGENTS.md](https://arxiv.org/pdf/2602.11988) + [`EC-23` TDAD](https://arxiv.org/pdf/2603.17973) — `H1`
+- [ ] **쌍 2 (문맥 초기화 대 프리픽스 캐시)**: [`EC-38` Multi-Turn](https://arxiv.org/pdf/2505.06120) 대 [`EC-40` Prefix Cache](https://arxiv.org/pdf/2601.06007) — `H2`
+- [ ] **쌍 3 (추론 위축 제약 대 공간 압축 제약)**: [`EC-34` Let Me Speak Freely?](https://aclanthology.org/2024.emnlp-industry.91.pdf) 대 [`EC-36` How Many Tools](https://arxiv.org/pdf/2605.24660) — `H3`
+- [ ] **쌍 4 (40년 전 고전 대 2025 실증)**: [`EC-47` Bainbridge](https://doi.org/10.1016/0005-1098%2883%2990046-8) + [`EC-48` Naur](https://doi.org/10.1016/0165-6074%2885%2990032-8) 대 [`EC-43` METR](https://arxiv.org/pdf/2507.09089) + [`EC-18` Meta ACH](https://arxiv.org/pdf/2501.12862) — `H4`
+- [ ] **고전 쌍 (충돌 전용 대 불변 원장)**: [`EC-13` Crash-Only](https://www.usenix.org/legacy/events/hotos03/tech/full_papers/candea/candea.pdf) + [`EC-61` Immutability](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf) — 탐구
+
+## 3. 누적 읽기 노트 목록
+
+| 날짜 | 파일 | 대상 문헌 | 깊이 | 관련 축 | 인지 갱신 · 한 줄 반전 |
+| :---: | :--- | :--- | :---: | :---: | :--- |
+| *(대기)* | *(첫 회차 기록 예정)* | — | — | — | GoodNotes 첫 대립쌍 필기 후 등록 |

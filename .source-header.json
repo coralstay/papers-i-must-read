@@ -1,13 +1,15 @@
 {
   "include": [
     "README.md",
-    "docs/**/*.md"
+    "docs/**/*.md",
+    "scripts/**/*.py"
   ],
   "exclude": [
     "**/*.bak",
     "**/*.bak/**",
     "raw/**",
     "catalog/**",
+    "journal/**",
     "docs/docsync/facts.v1.json",
     "docs/docsync/evidence.v1.json",
     "docs/.legacy/**",

@@ -1,6 +1,8 @@
 # 알아가는 즐거움 — 논문 읽기 기록 서재 (`journal/`)
 
-GoodNotes 손글씨 필기와 5블록 반전·감상 노트를 축적하는 공간이다. 전체 전략과 운영 원칙은 [05-READING_STRATEGY_AND_NOTES_GUIDE.md](../docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md)를 따른다.
+GoodNotes 손글씨 필기와 5블록 반전·감상 노트를 축적하는 공간이다.
+
+전체 전략과 운영 원칙은 [05-READING_STRATEGY_AND_NOTES_GUIDE.md](../docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md)를 따르며, 72편 원문 링크 지도는 [README.md](../README.md)와 [01-ESSENTIAL_CANON_TOP_TIER.md](../docs/01-ESSENTIAL_CANON_TOP_TIER.md)에 있다.
 
 ## 1. 템플릿 바로 열기
 
@@ -13,11 +15,15 @@ GoodNotes 손글씨 필기와 5블록 반전·감상 노트를 축적하는 공�
 
 ## 2. 우선 대립쌍 진행 체크리스트
 
-- [ ] **쌍 1 (산문 지침 대 구조 그래프)**: [`EC-15` AGENTS.md](https://arxiv.org/pdf/2602.11988) + [`EC-23` TDAD](https://arxiv.org/pdf/2603.17973) — `H1`
-- [ ] **쌍 2 (문맥 초기화 대 프리픽스 캐시)**: [`EC-38` Multi-Turn](https://arxiv.org/pdf/2505.06120) 대 [`EC-40` Prefix Cache](https://arxiv.org/pdf/2601.06007) — `H2`
-- [ ] **쌍 3 (추론 위축 제약 대 공간 압축 제약)**: [`EC-34` Let Me Speak Freely?](https://aclanthology.org/2024.emnlp-industry.91.pdf) 대 [`EC-36` How Many Tools](https://arxiv.org/pdf/2605.24660) — `H3`
-- [ ] **쌍 4 (40년 전 고전 대 2025 실증)**: [`EC-47` Bainbridge](https://doi.org/10.1016/0005-1098%2883%2990046-8) + [`EC-48` Naur](https://doi.org/10.1016/0165-6074%2885%2990032-8) 대 [`EC-43` METR](https://arxiv.org/pdf/2507.09089) + [`EC-18` Meta ACH](https://arxiv.org/pdf/2501.12862) — `H4`
-- [ ] **고전 쌍 (충돌 전용 대 불변 원장)**: [`EC-13` Crash-Only](https://www.usenix.org/legacy/events/hotos03/tech/full_papers/candea/candea.pdf) + [`EC-61` Immutability](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf) — 탐구
+- [ ] **쌍 1 (산문 지침 대 구조 그래프)**: [`EC-15` AGENTS.md](https://arxiv.org/pdf/2602.11988) + [`EC-23` TDAD 영향 그래프](https://arxiv.org/pdf/2603.17973) — `H1`
+
+- [ ] **쌍 2 (문맥 초기화 대 프리픽스 캐시)**: [`EC-38` 다중 턴 붕괴](https://arxiv.org/pdf/2505.06120) 대 [`EC-40` 프리픽스 캐시](https://arxiv.org/pdf/2601.06007) — `H2`
+
+- [ ] **쌍 3 (추론 위축 제약 대 공간 압축 제약)**: [`EC-34` 자유 추론 손실](https://aclanthology.org/2024.emnlp-industry.91.pdf) 대 [`EC-36` 적정 도구 수](https://arxiv.org/pdf/2605.24660) — `H3`
+
+- [ ] **쌍 4 (40년 전 고전 대 2025 실증)**: [`EC-47` Bainbridge 자동화 역설](https://doi.org/10.1016/0005-1098%2883%2990046-8) + [`EC-48` Naur 프로그램 이론](https://doi.org/10.1016/0165-6074%2885%2990032-8) 대 [`EC-43` METR 숙련자 실험](https://arxiv.org/pdf/2507.09089) + [`EC-18` Meta ACH 변이 오라클](https://arxiv.org/pdf/2501.12862) — `H4`
+
+- [ ] **고전 쌍 (충돌 전용 대 불변 원장)**: [`EC-13` 충돌 전용 소프트웨어](https://www.usenix.org/legacy/events/hotos03/tech/full_papers/candea/candea.pdf) + [`EC-61` 불변성 원전](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf) — 탐구
 
 ## 3. 누적 읽기 노트 목록
 

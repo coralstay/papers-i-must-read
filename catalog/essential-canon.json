@@ -2536,7 +2536,7 @@
       "coralstay_role_ko": "`dev-tools/ebpf-wire-to-code-tracer`(`kray`)의 `L2 XDP` 수신 진입점 나노초 타임스탬프 태깅 및 `freeride/networking` 커널 패킷 계층의 직접 원전",
       "lineage_note_ko": "계보: IETF `RFC 9669` BPF 명령어 집합 규격 및 리눅스 `eBPF` 커널 생태계 핵심 논문",
       "verification_source": "v3-workspace-44repo-audit (Crossref + Handle API verified)",
-      "pdf_url": "https://github.com/tohojo/xdp-paper/blob/master/xdp-the-express-data-path.pdf",
+      "pdf_url": "https://raw.githubusercontent.com/tohojo/xdp-paper/master/xdp-the-express-data-path.pdf",
       "pdf_source": "Author GitHub",
       "code_status": "직접 구현",
       "code_links": [

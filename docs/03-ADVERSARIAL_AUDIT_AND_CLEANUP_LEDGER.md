@@ -1,11 +1,11 @@
 ---
 title: 03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER
-description: 20개 핵심 저장소 대상 42건 적대적 인용·방법론·자가 감사 판정 원장, papers-i-must-read(구 must-read-papers) 즉시 정리 내역, 타 저장소 외과적 정리 목록 및 전체 49개 저장소 정화 색인
+description: 20개 핵심 저장소 대상 42건 적대적 인용·방법론·자가 감사 판정 원장, papers-i-must-read(구 must-read-papers) 즉시 정리 내역, 타 저장소 외과적 정리 목록 및 전체 48개 저장소 정화 색인
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-19'
-updated_date: '2026-12-22'
+updated_date: '2026-12-24'
 ---
 
 # 03. 적대적 인용 · 방법론 검증 및 문서 정리 원장 (20개 저장소 · 42건)
@@ -13,7 +13,7 @@ updated_date: '2026-12-22'
 ## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
 - **[왜]**: 과거에 대형 언어 모델(Large Language Model)과 함께 논문을 참고해 작성한 설계 문서·참고 문헌·실험 보고서, 그리고 본 저장소(`papers-i-must-read`, 구 `must-read-papers`) v1 초판 자체에 **허위·환각 식별자, 학회 게재처 부풀리기, 시대착오 인용, 범위 과장, 수학·통계 오류, 2.35MB 중복 덤프**가 섞여 있는지를 적대적으로 판별하고, 불필요하거나 틀린 문서를 과감히 정리해야 했다.
-- **[동작]**: `*.bak` 격리 파일을 완전 배제한 상태에서 20개 핵심 저장소의 인용·코드·체크섬·원문 `PDF`·공식 웹 색인을 교차 검증한 42건의 판정 결과를 `catalog/adversarial-audit-ledger.json`에 고정하고, (1) `papers-i-must-read`(구 `must-read-papers`) 내부 즉시 삭제·정화 완료 내역, (2) 타 저장소별 외과적 정리(`DELETE` / `FIX_CITATION` / `NARROW_CLAIM` / `PRUNE` / `KEEP`) 목록, (3) 허위 인용을 배제한 전체 49개 저장소(공개 47 · 비공개 2) 정화 색인으로 정리한다.
+- **[동작]**: `*.bak` 격리 파일을 완전 배제한 상태에서 20개 핵심 저장소의 인용·코드·체크섬·원문 `PDF`·공식 웹 색인을 교차 검증한 42건의 판정 결과를 `catalog/adversarial-audit-ledger.json`에 고정하고, (1) `papers-i-must-read`(구 `must-read-papers`) 내부 즉시 삭제·정화 완료 내역, (2) 타 저장소별 외과적 정리(`DELETE` / `FIX_CITATION` / `NARROW_CLAIM` / `PRUNE` / `KEEP`) 목록, (3) 허위 인용을 배제한 전체 48개 저장소(공개 46 · 비공개 2) 정화 색인으로 정리한다.
 - **[확인]**: 모든 42건의 판정(`INVALID_CITATION 10`, `OVERCLAIMED_SCOPE 11`, `METHODOLOGICAL_FLAW 5`, `REDUNDANT_OR_STALE_DOC 4`, `REDUNDANT_OR_BLOAT 3`, `VALID_AND_RIGOROUS 9`)은 파일 경로·줄 번호·`shasum -a 256 -c`·`pdftotext`·공식 `arXiv`/`DOI`/표준 규격 웹 검색 증거에 1:1로 묶여 있다.
 - **[한계]**: 본 저장소(`papers-i-must-read`, 구 `must-read-papers`) 내부 결함(`MRP-01`~`MRP-04`)은 즉시 삭제·재구축을 완료했으나, **타 저장소(10여 곳)의 파일 삭제 및 문서 수정은 소유자 확인 없이 임의 파기하지 않고 정확한 파일·줄 번호 목록으로 제시해 확정 후 실행**한다. 본 문서에 기록된 허위 `arXiv`/`DOI` 번호는 오직 **격리·삭제 대상 감사 기록**으로만 기재되며, 유효 인용 정본(`docs/01`, `catalog/essential-canon.json`)에는 단 1건도 포함되지 않는다.
 
@@ -38,7 +38,7 @@ updated_date: '2026-12-22'
 | :---: | :---: | :--- | :--- |
 | **`MRP-01`** | 허위 인용 (`INVALID_CITATION`) | `catalog/repo-questions-to-papers.json`(539KB)과 v1 `docs/02`(426KB)가 원 저장소(`handcrafted-python`·`freeride`·`engineering-baselines`)의 허위·환각 식별자 10종을 무검증 복제해 오염시킴 | **정리 완료 (`CLEANED NOW`)**: 오염된 v1 `repo-questions-to-papers.json` 및 v1 `docs/02` 완전 삭제. 정본 `essential-canon.json` 및 `docs/01`·`02`·`04`에서 허위 식별자 0건 기계 검증 완료 |
 | **`MRP-02`** | 방법론 결함 (`METHODOLOGICAL_FLAW`) | 삭제된 v1 이론 초고(구 `docs/05`; 현행 [05 읽기 전략 가이드](05-READING_STRATEGY_AND_NOTES_GUIDE.md)와 별개)에 유사 수학주의(Mathiness) 결함 다수: 명제 1 따름정리 대수 오류(`(1-P(E_impl))` 누락·부호 반전), 명제 2 성립 불가 데이터 처리 부등식, 정리 3 동어반복 및 이산 $C(m,2)$ 연속 미분, 박사급 과대 자평 | **정리 완료 (`CLEANED NOW`)**: v1 이론 초고(구 `docs/05`) 삭제 후 [04 이론·가설 문서](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)로 전면 재작성. 수학적으로 건전한 항등식·원전 정리만 남기고 나머지는 반증 가능한 경험 가설로 분리, 정정 고지 명시 |
-| **`MRP-03`** | 비대화·중복 (`REDUNDANT_OR_BLOAT`) | 전체 2.35MB 비대화(`catalog/*.json` 1.35MB를 309KB·426KB·260KB 읽기 불가 마크다운으로 1:1 복제), `papers-3depth-verified.json` 중복 2건(`SWE-agent`·`Terminal-Bench`), 123편 주제 중복 및 전 항목 4~5점 점수 인플레이션 | **정리 완료 (`CLEANED NOW`)**: 9개 비대 파일 삭제, 중복 0건·단일 논지 1편 원칙의 v2 **8대 기둥 48편 정본**으로 축소(용량 ~85% 이상 절감) 후, v3에서 전체 49개 저장소를 포괄하는 **13대 기둥 72편**으로 확장 |
+| **`MRP-03`** | 비대화·중복 (`REDUNDANT_OR_BLOAT`) | 전체 2.35MB 비대화(`catalog/*.json` 1.35MB를 309KB·426KB·260KB 읽기 불가 마크다운으로 1:1 복제), `papers-3depth-verified.json` 중복 2건(`SWE-agent`·`Terminal-Bench`), 123편 주제 중복 및 전 항목 4~5점 점수 인플레이션 | **정리 완료 (`CLEANED NOW`)**: 9개 비대 파일 삭제, 중복 0건·단일 논지 1편 원칙의 v2 **8대 기둥 48편 정본**으로 축소(용량 ~85% 이상 절감) 후, v3에서 전체 48개 저장소를 포괄하는 **13대 기둥 72편**으로 확장 |
 | **`MRP-04`** | 주제 이탈 (`REDUNDANT_OR_BLOAT`) | `docs/06-ANTIGRAVITY_CAPABILITIES_FOR_RESEARCH.md`(11.2KB)는 특정 벤더 제품 기능·요금제·슬래시 명령 안내서로 학술 문헌 저장소 주제 이탈 | **영구 삭제 (`DELETED NOW`)**: `docs/06-ANTIGRAVITY_CAPABILITIES_FOR_RESEARCH.md` 영구 삭제 및 `.github-profile/README.md` 링크 동기화 대상 반영 |
 | **`MRP-05`** | 엄격함 검증 (`VALID_AND_RIGOROUS`) | v1 `README.md` 최우선 핵심 12선과 독립 메타데이터 감사 27건 교정 규율은 웹 재검증을 통과한 핵심 자산 | **보존·확장 (`KEPT & UPGRADED`)**: v2·v3 정본의 뼈대로 보존하고 신규 기둥·방법론 독립 감사 정정을 합산 |
 
@@ -127,11 +127,11 @@ updated_date: '2026-12-22'
 
 ---
 
-## 3. 정화된 전체 49개 저장소 역할 · 출발 질문 색인 (Sanitized Provenance Index)
+## 3. 정화된 전체 48개 저장소 역할 · 출발 질문 색인 (Sanitized Provenance Index)
 
 v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기했다.
 
-아래 표는 `coralstay` GitHub 계정 전체 **49개 저장소**(공개 47[비포크 44 + 포크 3 `Backlog.md`·`langgraph`·`llama_index`] + 비공개 2 `upkeep`·`infra-cost-radar`)의 역할과 핵심 출발 질문을 정화해 기록한 색인이다.
+아래 표는 `coralstay` GitHub 계정 전체 **48개 저장소**(공개 46[비포크 43 + 포크 3 `Backlog.md`·`langgraph`·`llama_index`] + 비공개 2 `upkeep`·`infra-cost-radar`)의 역할과 핵심 출발 질문을 정화해 기록한 색인이다.
 
 | # | 저장소 경로 (`~/githubs/...`) | 실험 축 | 핵심 역할 · 출발 질문 |
 | :---: | :--- | :---: | :--- |
@@ -169,21 +169,20 @@ v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기했다.
 | 32 | [`troubleshooting`](https://github.com/coralstay/troubleshooting) | 공통 | 개발·테스트 장애를 1차 소스코드 증거로 끝까지 추적한 근본 원인 분석(Root Cause Analysis) 아카이브 |
 | 33 | [`canary-rollout-lab`](https://github.com/coralstay/canary-rollout-lab) | 공통 | Google Cloud Run v2 무과금 점진적 카나리 배포·자동 롤백 엔진 및 14대 시나리오(`S01~S14`) |
 | 34 | [`pg-orm-boundary-lab`](https://github.com/coralstay/pg-orm-boundary-lab) | 결과물 | PostgreSQL 18 대 Hibernate 7 6축 직교 경계 설계(비용 중단·100% 미검증 정직 아카이브) |
-| 35 | [`papers-i-must-read`](https://github.com/coralstay/papers-i-must-read) | 공통 | 전체 49개 저장소와 연결된 13대 기둥 72편 무중복 필독 문헌 · 읽기 전략 · GoodNotes 기록 서재 |
-| 36 | [`workspace-audit`](https://github.com/coralstay/workspace-audit) | 공통 | 로컬 워크스페이스 저장소 전수 구조·중복·드리프트·인공지능 내구성 적대적 감사 도구 (전체 49개 저장소 체계 기준) |
+| 35 | [`papers-i-must-read`](https://github.com/coralstay/papers-i-must-read) | 공통 | 전체 48개 저장소와 연결된 13대 기둥 72편 무중복 필독 문헌 · 읽기 전략 · GoodNotes 기록 서재 |
+| 36 | [`workspace-audit`](https://github.com/coralstay/workspace-audit) | 공통 | 로컬 워크스페이스 저장소 전수 구조·중복·드리프트·인공지능 내구성 적대적 감사 도구 (전체 48개 저장소 체계 기준) |
 | 37 | [`docsync`](https://github.com/coralstay/docsync) | 공통 | 오프라인 결정론적 문서 매트릭스·원시 산출물 기반 사실 원장 동기화 엔진 |
 | 38 | [`dev-tools/github-governance`](https://github.com/coralstay/.github) | 공통 | `coralstay/.github` 3단계 규칙 집합, 작성-검토 분리, GitHub Actions 40자리 해시 고정 |
 | 39 | [`dev-tools/refactoring-mechanical`](https://github.com/coralstay/refactoring-mechanical) | 공통 | 행위 100% 보존 기계적 리팩토링 순서 강제·PostgreSQL 3-릴리스 락 안전 마이그레이션 |
 | 40 | [`dev-tools/refactoring-domain`](https://github.com/coralstay/refactoring-domain) | 공통 | 반례 주도 이중 진화 루프, 비결정성 5요소 정적 검사, 시드 차분 오라클 |
 | 41 | [`toy-project/pdf-flow-markdown`](https://github.com/coralstay/pdf-flow-markdown) | 결과물 | `PDF` 사람 기준 읽기 흐름(`Reading Flow`) 보존 중간 표현(`flow.ir.v1`) 및 `OmniDocBench` 평가 |
-| 42 | [`toy-project/erp-toy`](https://github.com/coralstay/erp-toy) | 결과물 | `C# .NET 8`·`Oracle 23ai`·`Blazor`·`CoreWCF` 전사적 자원 관리 설계 문서 14종(구현 코드 0줄) |
-| 43 | [`central-docs`](https://github.com/coralstay/central-docs) | 공통 | 실험 프롬프트 시계열(5,217건 · 63세션), 소프트웨어 공학 의사결정 기록(995건), 보유 도서 234권 서지 검증 중앙 아카이브 *(원격 공개)* |
-| 44 | [`github-gardenning`](https://github.com/coralstay/github-gardenning) | 공통 | 다중 저장소 읽기 전용 관측, 3x3 운영 매트릭스, 프롬프트-코드 인과 분석 및 회귀 추적 관측 저장소 *(원격 공개)* |
-| 45 | [`Backlog.md`](https://github.com/coralstay/Backlog.md) *(포크)* | 공통 | 사람과 인공지능 에이전트 간 Git 기반 태스크·드래프트 인계 백로그 도구 포크 |
-| 46 | [`langgraph`](https://github.com/coralstay/langgraph) *(포크)* | 참조 | 상태 그래프 기반 내결함 에이전트 런타임(LangGraph) 비교·참조 포크 |
-| 47 | [`llama_index`](https://github.com/coralstay/llama_index) *(포크)* | 참조 | 인공지능 문서 파싱·검색 증강 생성(LlamaIndex) 비교·참조 포크 |
-| 48 | `upkeep` *(비공개)* | 공통 | 비공개 운영·보안 거버넌스, 주기 정비 및 Apple Secure Enclave 정책 관리 |
-| 49 | `infra-cost-radar` *(비공개)* | 결과물 | 16종 클라우드 플랫폼 배포 현황 및 누적·12개월 비용 감시 명령줄 도구 |
+| 42 | [`central-docs`](https://github.com/coralstay/central-docs) | 공통 | 실험 프롬프트 시계열(5,217건 · 63세션), 소프트웨어 공학 의사결정 기록(995건), 보유 도서 234권 서지 검증 중앙 아카이브 *(원격 공개)* |
+| 43 | [`github-gardenning`](https://github.com/coralstay/github-gardenning) | 공통 | 다중 저장소 읽기 전용 관측, 3x3 운영 매트릭스, 프롬프트-코드 인과 분석 및 회귀 추적 관측 저장소 *(원격 공개)* |
+| 44 | [`Backlog.md`](https://github.com/coralstay/Backlog.md) *(포크)* | 공통 | 사람과 인공지능 에이전트 간 Git 기반 태스크·드래프트 인계 백로그 도구 포크 |
+| 45 | [`langgraph`](https://github.com/coralstay/langgraph) *(포크)* | 참조 | 상태 그래프 기반 내결함 에이전트 런타임(LangGraph) 비교·참조 포크 |
+| 46 | [`llama_index`](https://github.com/coralstay/llama_index) *(포크)* | 참조 | 인공지능 문서 파싱·검색 증강 생성(LlamaIndex) 비교·참조 포크 |
+| 47 | `upkeep` *(비공개)* | 공통 | 비공개 운영·보안 거버넌스, 주기 정비 및 Apple Secure Enclave 정책 관리 |
+| 48 | `infra-cost-radar` *(비공개)* | 결과물 | 16종 클라우드 플랫폼 배포 현황 및 누적·12개월 비용 감시 명령줄 도구 |
 
 ---
 

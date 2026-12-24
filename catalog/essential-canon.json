@@ -1,6 +1,6 @@
 {
   "schema_version": "3.2.0",
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-24",
   "standard": "Global Top-Tier Research Seminar Standard (Zero-Redundancy Single-Thesis Canon)",
   "summary": {
     "total_works": 72,
@@ -8,9 +8,9 @@
     "peer_reviewed_or_canonical": 56,
     "frontier_preprints_explicitly_labeled": 16,
     "duplicates": 0,
-    "workspace_repos_covered": 49,
+    "workspace_repos_covered": 48,
     "pruned_from_v1_count": 123,
-    "v1_to_v3_verification_history": "27 (v1) + 19 (v2 new pillars) + 3 (v2 playbook web) + 24 (v3 P9-P13 49 total GitHub repos coverage: 47 public [44 non-fork + 3 forks] + 2 private, Crossref/Handle/arXiv/USENIX verified)",
+    "v1_to_v3_verification_history": "27 (v1) + 19 (v2 new pillars) + 3 (v2 playbook web) + 24 (v3 P9-P13 48 total GitHub repos coverage: 46 public [43 non-fork + 3 forks] + 2 private, Crossref/Handle/arXiv/USENIX verified)",
     "direct_open_pdf_count": 56,
     "publisher_landing_only_count": 16,
     "code_audited_works_count": 72,
@@ -87,7 +87,7 @@
       "pillar_id": "P11",
       "title_ko": "기둥 11. 영속성 경계 · 트랜잭션 격리 · 불변 복식부기 원장 · 스키마 진화",
       "title_en": "Persistence Boundaries, Transaction Isolation, Immutable Ledgers & Schema Co-Evolution",
-      "scope_ko": "`settlebook`의 불변 복식부기 원장·정산 대사, `pg-orm-boundary-lab`의 `PostgreSQL 18 × Hibernate 7` 6축 영속성 경계, `erp-toy`·`freeride/databases`·`refactoring-mechanical`의 락 안전 스키마 공진화를 뒷받침하는 데이터베이스·소프트웨어 공학 원전을 모은다."
+      "scope_ko": "`settlebook`의 불변 복식부기 원장·정산 대사, `pg-orm-boundary-lab`의 `PostgreSQL 18 × Hibernate 7` 6축 영속성 경계, `freeride/databases`·`refactoring-mechanical`의 락 안전 스키마 공진화를 뒷받침하는 데이터베이스·소프트웨어 공학 원전을 모은다."
     },
     {
       "pillar_id": "P12",
@@ -2693,7 +2693,7 @@
       "one_distinct_thesis_ko": "다중 버전 스냅샷 격리(`SI`)의 쓰기 편향(Write Skew) 이상을 읽기-쓰기 반의존성(`rw-antidependency`) 순환 탐지로 차단해 잠금 블로킹 없이 진정한 직렬화 가능성을 달성하는 `SSI` 알고리즘을 확립",
       "key_numbers_or_formulas": "PostgreSQL 9.1+ `SERIALIZABLE` 격리 수준(`SSI`)의 직접 구현 원전; 스냅샷 격리 특유의 쓰기 편향·읽기 전용 이상 제거; 2단계 잠금(`2PL`) 대비 읽기가 쓰기를 차단하지 않으면서 직렬화 가능성 보장.",
       "core_finding_ko": "전통적 스냅샷 격리(`Snapshot Isolation`)는 높은 동시성을 제공하지만 두 트랜잭션이 서로의 읽기 집합에 겹치는 쓰기를 수행하는 쓰기 편향(Write Skew) 이상을 허용해 회계·재고·정산 불변식을 깨뜨릴 수 있다. 저자들은 직렬화 그래프에서 연속된 두 읽기-쓰기 반의존성 간선(위험 구조)을 온라인으로 탐지·중단하는 직렬화 가능 스냅샷 격리(`Serializable Snapshot Isolation`)를 고안했고, 이는 이후 PostgreSQL의 핵심 격리 엔진으로 채택되었다.",
-      "coralstay_role_ko": "`toy-project/settlebook` 동시 정산·대사 무결성, `pg-orm-boundary-lab`(`PostgreSQL 18`), `toy-project/erp-toy`, `freeride/databases` 트랜잭션 격리 수련의 직접 원전",
+      "coralstay_role_ko": "`toy-project/settlebook` 동시 정산·대사 무결성, `pg-orm-boundary-lab`(`PostgreSQL 18`), `freeride/databases` 트랜잭션 격리 수련의 직접 원전",
       "lineage_note_ko": "계보: Berenson et al.(ACM SIGMOD 1995, *A Critique of ANSI SQL Isolation Levels*, `DOI:10.1145/223784.223785`)의 스냅샷 격리 이상 분석을 완성",
       "verification_source": "v3-workspace-44repo-audit (Crossref + Handle API verified)",
       "pdf_url": null,
@@ -2733,7 +2733,7 @@
           "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/resources/db/migration/V5__security_rls_child_partitions_and_immutability.sql#L84"
         }
       ],
-      "code_evidence_ko": "settlebook·pg-orm-boundary-lab·erp-toy·databases 전 저장소에서 PostgreSQL SERIALIZABLE 격리(SSI)는 0줄로 미사용이며, settlebook은 기본 READ COMMITTED + 비관적 행·권고 잠금 + 대사 전용 REPEATABLE READ(단순 스냅샷 격리) + FORCE RLS로 동시성 이상을 방어."
+      "code_evidence_ko": "settlebook·pg-orm-boundary-lab·databases 전 저장소에서 PostgreSQL SERIALIZABLE 격리(SSI)는 0줄로 미사용이며, settlebook은 기본 READ COMMITTED + 비관적 행·권고 잠금 + 대사 전용 REPEATABLE READ(단순 스냅샷 격리) + FORCE RLS로 동시성 이상을 방어."
     },
     {
       "ec_id": "EC-60",
@@ -2797,7 +2797,7 @@
       "one_distinct_thesis_ko": "제자리 덮어쓰기 대신 회계 원장처럼 불변 사실만 추가 기록(Append-Only)하고 상태를 파생 계산하면 분산 조율·잠금·장애 복구·멱등 재처리가 근본적으로 단순해짐을 논증",
       "key_numbers_or_formulas": "회계사의 제1원칙('회계사는 지우개를 쓰지 않는다 — 역분개로 정정한다')을 분산 저장소·데이터셋 아키텍처로 정식화; 의미적 불변성(Semantic Immutability) 대 물리적 재배치·인덱싱 분리.",
       "core_finding_ko": "저장 공간은 저렴해진 반면 분산 노드 간 상태 변경 조율 비용은 지배적이 되었다. 저자는 제자리 갱신(`UPDATE`/`DELETE`) 대신 고유 식별자가 붙은 불변 관찰 사실을 추가 전용 원장에 기록함으로써, 재실행 멱등성, 감사 추적성, 시점 복원, 무잠금 읽기를 구조적으로 확보하는 원리를 제시했다.",
-      "coralstay_role_ko": "`toy-project/settlebook`의 불변 복식부기 원장·역분개 전표·4자 정산 대사 및 `toy-project/erp-toy` 회계·자원 원장 아키텍처의 직접 설계 원전",
+      "coralstay_role_ko": "`toy-project/settlebook`의 불변 복식부기 원장·역분개 전표·4자 정산 대사 아키텍처의 직접 설계 원전",
       "lineage_note_ko": "계보: David Ellerman(`arXiv:1407.1898`, *On Double-Entry Bookkeeping: The Mathematical Treatment*, Pacioli 군 대수 정식화)과 쌍을 이루는 원장 원전",
       "verification_source": "v3-workspace-44repo-audit (Crossref + Handle API verified)",
       "pdf_url": "https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf",
@@ -2829,7 +2829,7 @@
           "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/settlement/engine/SettlementCalculationResult.java#L104-L120"
         }
       ],
-      "code_evidence_ko": "settlebook이 PostgreSQL BEFORE UPDATE/DELETE 불변 트리거·커밋 시점 차변=대변 지연 제약·LedgerDraft.reverse() 역분개로 추가 전용 불변 복식부기 원장을 프로덕션과 DB 커널에 직접 구현(erp-toy는 설계 문서만 존재, 구현 코드 0줄)."
+      "code_evidence_ko": "settlebook이 PostgreSQL BEFORE UPDATE/DELETE 불변 트리거·커밋 시점 차변=대변 지연 제약·LedgerDraft.reverse() 역분개로 추가 전용 불변 복식부기 원장을 프로덕션과 DB 커널에 직접 구현."
     },
     {
       "ec_id": "EC-62",
@@ -3332,7 +3332,7 @@
     {
       "repo": ".github-profile",
       "group": "허브 · 감사",
-      "intent_ko": "실험 1·2 출발 질문, coralstay 전체 49개 저장소(공개 47 · 비공개 2) 통합 검증 허브 및 강점·문제점 공개 대문",
+      "intent_ko": "실험 1·2 출발 질문, coralstay 전체 48개 저장소(공개 46 · 비공개 2) 통합 검증 허브 및 강점·문제점 공개 대문",
       "ec_ids": [
         "EC-01",
         "EC-43",
@@ -3355,7 +3355,7 @@
     {
       "repo": "workspace-audit",
       "group": "허브 · 감사",
-      "intent_ko": "로컬 워크스페이스 저장소 전수 구조·중복·드리프트·AI 내구성 적대적 감사 (전체 49개 저장소 체계 기준)",
+      "intent_ko": "로컬 워크스페이스 저장소 전수 구조·중복·드리프트·AI 내구성 적대적 감사 (전체 48개 저장소 체계 기준)",
       "ec_ids": [
         "EC-15",
         "EC-43",
@@ -3641,17 +3641,6 @@
         "EC-18",
         "EC-24",
         "EC-46",
-        "EC-59",
-        "EC-61",
-        "EC-62"
-      ]
-    },
-    {
-      "repo": "toy-project/erp-toy",
-      "group": "영속성 · 실전 서비스",
-      "intent_ko": "`C# .NET 8`·`Oracle 23ai`·`Blazor`·`CoreWCF` 전사적 자원 관리(ERP) 설계·규격 저장소(`origin/main` 설계 문서 14종, 구현 코드 0줄)",
-      "ec_ids": [
-        "EC-24",
         "EC-59",
         "EC-61",
         "EC-62"

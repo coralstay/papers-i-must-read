@@ -60,7 +60,7 @@ updated_date: '2026-12-24'
 papers-i-must-read/
 ├── README.md                              # 출발점 · 읽기 전략 · GoodNotes 템플릿 · 72편 링크 지도
 ├── journal/                               # GoodNotes PDF 템플릿 2종 · 5블록 기록 서재 (private/ 제외)
-├── docs/                                  # 01(72편·코드) · 02(방법론) · 03(감사) · 04(이론) · 05(읽기 전략) · 06(업무 방식 근거 63건)
+├── docs/                                  # 01(72편·코드) · 02(방법론) · 03(감사) · 04(이론) · 05(읽기 전략) · 06(업무 방식 근거 63건) · 07(연구 분야 지도)
 ├── catalog/                               # essential-canon.json (72편 · 전체 48개 저장소) · 감사 원장 JSON
 └── scripts/build_goodnotes_templates.py   # GoodNotes 벡터 PDF 재생성기
 ```
@@ -114,6 +114,7 @@ papers-i-must-read/
 | **03** | [03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) | 20개 핵심 저장소 42건 적대적 감사 원장 · 전체 48개 저장소 정화 색인 |
 | **04** | [04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) | 건전 수식 5종(직관 해설 포함) · 반증 가능 가설 `H1~H4` · 미해결 연구 과제 6선 |
 | **06** | [06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md](docs/06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md) | 1972 고전 원전~2026 Anthropic·글로벌 기업 11곳 이해·검증 중심 개발 근거 원장 63건 |
+| **07** | [07-RESEARCH_DOMAINS_AND_SUBJECT_MAP.md](docs/07-RESEARCH_DOMAINS_AND_SUBJECT_MAP.md) | 신뢰 가능한 AI 시스템 엔지니어링 지적 계보 · 4대 핵심 연구 영토 · 커리어 포지셔닝 지도 |
 | **정본** | [essential-canon.json](catalog/essential-canon.json) · [adversarial-audit-ledger.json](catalog/adversarial-audit-ledger.json) · [docs/](docs/) | 72편 서지·코드 대조 단일 정본 `JSON` 및 감사 원장 데이터 |
 
 ---

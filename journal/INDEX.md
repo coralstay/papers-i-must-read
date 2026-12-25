@@ -30,3 +30,10 @@ GoodNotes 손글씨 필기와 5블록 반전·감상 노트를 축적하는 공�
 | 날짜 | 파일 | 대상 문헌 | 깊이 | 관련 축 | 인지 갱신 · 한 줄 반전 |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | *(대기)* | *(첫 회차 기록 예정)* | — | — | — | GoodNotes 첫 대립쌍 필기 후 등록 |
+
+## 4. 참고 · 발췌독 요약 노트 (`reference-notes/`, `central-docs` 통합 이전)
+
+`coralstay/central-docs/references/papers/`에서 통합 이전한 프롬프트·컨텍스트 계층 참고 요약 9편과 BibTeX 서지 정본이다. GoodNotes 1인칭 완독 기록(위 3절)과 구분해 관리한다.
+
+- **목차 및 서지 정본**: [`reference-notes/README.md`](reference-notes/README.md) · [`reference-notes/BIBLIOGRAPHY.bib`](reference-notes/BIBLIOGRAPHY.bib)
+- **수록 파일 (9편)**: [`01` Chip Huyen](reference-notes/01-chip-huyen-2025-ai-engineering-ch5-ch6.md) · [`02` Instruction Hierarchy](reference-notes/02-wallace-2024-instruction-hierarchy.md) · [`03` Lost in the Middle](reference-notes/03-liu-2023-lost-in-the-middle.md) · [`04` MemGPT](reference-notes/04-packer-2023-memgpt.md) · [`05` Prompt Report](reference-notes/05-schulhoff-2024-the-prompt-report.md) · [`06` Promptware](reference-notes/06-chen-2025-promptware-engineering.md) · [`07` SWE Agent Trajectories](reference-notes/07-bouzenia-pradel-2025-swe-agent-trajectories.md) · [`08` Context Engineering Survey](reference-notes/08-mei-2025-context-engineering-survey.md) · [`09` Anthropic Context Engineering](reference-notes/09-anthropic-2025-effective-context-engineering.md)

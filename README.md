@@ -5,7 +5,7 @@ authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-19'
-updated_date: '2026-12-24'
+updated_date: '2026-12-25'
 ---
 
 # papers-i-must-read
@@ -59,7 +59,7 @@ updated_date: '2026-12-24'
 ```text
 papers-i-must-read/
 ├── README.md                              # 출발점 · 읽기 전략 · GoodNotes 템플릿 · 72편 링크 지도
-├── journal/                               # GoodNotes PDF 템플릿 2종 · 5블록 기록 서재 (private/ 제외)
+├── journal/                               # GoodNotes PDF 템플릿 2종 · 5블록 기록 서재 · reference-notes/ (9편·BibTeX 통합)
 ├── docs/                                  # 01(72편·코드) · 02(방법론) · 03(감사) · 04(이론) · 05(읽기 전략) · 06(업무 방식 근거 63건) · 07(연구 분야 지도)
 ├── catalog/                               # essential-canon.json (72편 · 전체 48개 저장소) · 감사 원장 JSON
 └── scripts/build_goodnotes_templates.py   # GoodNotes 벡터 PDF 재생성기
@@ -108,7 +108,7 @@ papers-i-must-read/
 | 구분 | 파일 | 핵심 내용 |
 | :---: | :--- | :--- |
 | **전략** | [05-READING_STRATEGY_AND_NOTES_GUIDE.md](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) | 알아가는 즐거움 읽기 루프 · 대립쌍 5선 · GoodNotes 운영 가이드 |
-| **서재** | [journal/INDEX.md](journal/INDEX.md) | GoodNotes `PDF` 템플릿 2종 · 5블록 마크다운 템플릿 · 누적 읽기 노트 |
+| **서재** | [journal/INDEX.md](journal/INDEX.md) · [reference-notes/](journal/reference-notes/README.md) | GoodNotes `PDF` 템플릿 2종 · 5블록 마크다운 템플릿 · `central-docs` 이전 발췌독 참고 노트 9편·BibTeX |
 | **01** | [01-ESSENTIAL_CANON_TOP_TIER.md](docs/01-ESSENTIAL_CANON_TOP_TIER.md) | 13대 기둥 72편 상세 요약 · 187개 `origin/main` 코드 대조 · 전체 48개 저장소 매핑 |
 | **02** | [02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) | 19대 개발 방법론 · 실무 하네스 · 11개 글로벌 기업 프로덕션 사례 |
 | **03** | [03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) | 20개 핵심 저장소 42건 적대적 감사 원장 · 전체 48개 저장소 정화 색인 |

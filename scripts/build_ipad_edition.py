@@ -389,7 +389,7 @@ def build_stage_workbook_html(
               <div class="block block-2">
                 <div class="block-head">
                   <span class="block-num">02</span>
-                  <span class="block-title">깨진 지점과 반전 감상 (대가리 깨지기 기록)</span>
+                  <span class="block-title">깨진 지점과 반전 감상 (직관 반증 기록)</span>
                   <span class="block-hint">원문 요약 금지 · 어디서 내 가정이 깨졌는지 1인칭으로 기록</span>
                 </div>
                 <div class="dot-zone"></div>
@@ -787,7 +787,7 @@ def build_master_roadmap_html(
   <div class="cover-box">
     <div class="cover-eyebrow">PAPERS-I-MUST-READ IPAD EDITION V4 · COMPLETE ~/GITHUBS CITATIONS ({total_papers} + {ext_doi_total})</div>
     <h1>00. 통합 학습 · 재반증 로드맵 — ~/githubs 전체 인용 {total_papers}편 가이드</h1>
-    <p class="cover-sub">대가리 깨지기 훈련의 원리, 4개 공학 층위 연결, 45분 읽기 흐름, 01_Stage0~07_Stage4 전체 지도, 인공지능 투입용 양측 근거와 전수 대조표</p>
+    <p class="cover-sub">직관 반증 훈련(Intuition Falsification Training)의 원리, 4개 공학 층위 연결, 45분 읽기 흐름, 01_Stage0~07_Stage4 전체 지도, 인공지능 투입용 양측 근거와 전수 대조표</p>
     <div class="stat-row">
       <span class="stat-chip">고유 논문·카드 {total_papers}편 (공개 PDF {oa_count} + DOI 카드 {card_count})</span>
       <span class="stat-chip">7권 GoodNotes 워크북 ({total_papers}쪽 개별 시트)</span>
@@ -800,10 +800,10 @@ def build_master_roadmap_html(
     <strong>30초 시작 안내:</strong> 이 문서는 {total_papers}편을 1쪽부터 외우는 암기 시간표가 아닙니다. 아이패드 화면 분할로 왼쪽에 <code>{html.escape(stage0_folder)}</code>의 <code>001</code>번 논문 PDF, 오른쪽에 같은 폴더의 <code>{html.escape(stage0_wb)}</code> 3쪽을 띄우면 45분 안에 첫 회차를 끝낼 수 있습니다.
   </div>
 
-  <h1>제1장. 제작 의도와 4개 공학 층위 — 왜 '대가리 깨지기 훈련'인가</h1>
+  <h1>제1장. 제작 의도와 4개 공학 층위 — 왜 '직관 반증 훈련'인가</h1>
 
   <h2>1.1 입문 학습을 넘어선 다중 해상도 재반증 작업대</h2>
-  <p>이 {total_papers}편 아카이브는 ~/githubs 전체 자체 저장소에서 인용한 학술 논문을 중복 없이 묶은 전수 기준선입니다. 핵심 원리를 이미 익힌 실무자라도 시간이 지나고 언어·런타임·인공지능 모델이 바뀌면 기억이 감쇠하고 직관이 낡으므로, 운영 장애 전에 안전한 환경에서 자기 가정을 먼저 깨뜨리는 '대가리 깨지기 훈련'이 필요합니다.</p>
+  <p>이 {total_papers}편 아카이브는 ~/githubs 전체 자체 저장소에서 인용한 학술 논문을 중복 없이 묶은 전수 기준선입니다. 핵심 원리를 이미 익힌 실무자라도 시간이 지나고 언어·런타임·인공지능 모델이 바뀌면 기억이 감쇠하고 직관이 낡으므로, 운영 장애 전에 안전한 환경에서 자기 가정을 먼저 깨뜨리는 '직관 반증 훈련'이 필요합니다.</p>
   <p>이 체계는 서로 다른 4개 공학 층위 가운데 첫 번째 층위(논문 원전)를 맡습니다. 각 층위는 다루는 해상도가 다르므로 중복이 아니라 서로의 빈틈을 검증하는 구조로 연결됩니다.</p>
 
   <table>

@@ -1,6 +1,6 @@
 ---
 title: papers-i-must-read
-description: 대가리 깨지기 훈련과 연결된 45분 논문 읽기 전략, GoodNotes 5블록 템플릿, 4개 층위 공학 지도, 그리고 coralstay 전체 48개 저장소와 연결된 13대 기둥 72편 정본 아카이브
+description: 직관 반증 훈련과 연결된 45분 논문 읽기 전략, GoodNotes 5블록 템플릿, 4개 층위 공학 지도, 그리고 coralstay 전체 48개 저장소와 연결된 13대 기둥 72편 정본 아카이브
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
@@ -26,7 +26,7 @@ updated_date: '2027-01-01'
 - **4개 공학 층위 연결 확인**: 이 저장소(1층위 논문 원전)는 `~/learning`(2층위 프로그래밍·반례 판별), `runtime-journey`(3층위 단일 프로세스 런타임), `settlebook`·`kray`(4층위 배포 서비스)와 한 축으로 연결된다.
 - **인공지능 에이전트 저잡음 조회 (`Map, Not a Manual`)**: 장문 문서를 통째로 넣지 않고 [72편 정본 JSON](catalog/essential-canon.json)과 [254편 전체 정본 JSON](catalog/ipad-full-catalog.json)에서 필요한 식별자·코드 포인터만 선별 조회한다([양측 근거 원장 08](docs/08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md)).
 
-### 대가리 깨지기 훈련 — 45분 발견 중심 논문 읽기
+### 직관 반증 훈련 — 45분 발견 중심 논문 읽기
 
 밑줄 요약 대신 **예측 오차(과교정 효과) · 대립쌍 경계 분리 · 1인칭 인출 · 30분 반증 프로브**로 읽는다. 반증 습관이 이미 몸에 배어 있다면 해설·결론을 보며 각 단계의 전제와 반례를 캐묻는 방식도 유효하다([상세 전략 05](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md)).
 
@@ -91,7 +91,7 @@ papers-i-must-read/
 
 | 구분 | 파일 | 핵심 내용 |
 | :---: | :--- | :--- |
-| **전략** | [05-READING_STRATEGY_AND_NOTES_GUIDE.md](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) | 대가리 깨지기 훈련 45분 읽기 루프 · 4개 층위 연결 · 해설 활용 조건 · GoodNotes 운영 |
+| **전략** | [05-READING_STRATEGY_AND_NOTES_GUIDE.md](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) | 직관 반증 훈련 45분 읽기 루프 · 4개 층위 연결 · 해설 활용 조건 · GoodNotes 운영 |
 | **서재** | [journal/INDEX.md](journal/INDEX.md) · [reference-notes/](journal/reference-notes/README.md) | GoodNotes `PDF` 템플릿 2종 · 5블록 템플릿 · 발췌독 참고 노트 9편·BibTeX |
 | **01** | [01-ESSENTIAL_CANON_TOP_TIER.md](docs/01-ESSENTIAL_CANON_TOP_TIER.md) | 13대 기둥 72편 상세 요약 · 187개 `origin/main` 코드 대조 · 전체 48개 저장소 매핑 |
 | **02** | [02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) | 19대 개발 방법론 · 실무 하네스 · 11개 글로벌 기업 프로덕션 사례 |

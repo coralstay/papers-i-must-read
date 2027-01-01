@@ -1,137 +1,97 @@
 ---
 title: 05-READING_STRATEGY_AND_NOTES_GUIDE
-description: 알아가는 즐거움(예측 오차 · 개념 통합 · 즉각 피드백) 중심의 전략적 논문 읽기 루프, 대립쌍 5선, GoodNotes 벡터 PDF 템플릿 2종 및 5블록 감상·학습 기록 프레임워크
+description: 대가리 깨지기 훈련과 연결된 45분 발견 중심 논문 읽기 전략, 반증 습관 전제하의 해설 활용 근거, 4개 층위 연결 지도, GoodNotes 템플릿 및 인공지능 투입 원칙
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-21'
-updated_date: '2026-12-22'
+updated_date: '2027-01-01'
 ---
 
-# 05. 알아가는 즐거움 중심의 전략적 논문 읽기 및 기록 가이드
+# 05. 대가리 깨지기 훈련과 연결된 전략적 논문 읽기 및 기록 가이드
 
 ## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
-- **[왜]**: [핵심 문헌 72편 (01)](01-ESSENTIAL_CANON_TOP_TIER.md)과 [이론·가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)을 논문 투고용 `Related Work (관련 연구)` 비교표 채우기 방식으로 읽으면 보상이 원고 마감까지 지연되고 기존 사고 구조(`Mental Model`, 멘탈 모델)가 갱신되지 않아 독서가 중단된다. 읽는 과정 자체에서 알아가는 즐거움을 유지하면서, 감상과 배운 원리를 학술 논문 재료로 승격할 수 있는 읽기 전략과 손글씨 기록 도구가 필요하다.
-- **[동작]**: (1) 예측 오차·개념 통합·즉각 피드백 중심의 4단계 발견 루프(직관 걸기 -> 대립쌍 읽기 -> GoodNotes 손글씨 5블록 기록 -> 30분 미니 프로브); (2) 공개 `PDF`로 바로 시작하는 대립쌍 4선과 짧은 시스템 고전 쌍 1선; (3) 자작 GoodNotes 벡터 `PDF` 템플릿 2종([단편 세로 A4](../journal/templates/goodnotes-single-note-a4.pdf), [대립쌍 가로 A4](../journal/templates/goodnotes-clash-pair-a4-landscape.pdf)) 및 마크다운 아카이브 템플릿([`_TEMPLATE.md`](../journal/_TEMPLATE.md)) 운영 절차; (4) 탐구 서재 70% 대 논문 원고 30% 시간 배분과 매몰 비용 차단 기준을 정의한다.
-- **[확인]**: 자작 GoodNotes `PDF` 템플릿 2종의 `%PDF-` 헤더·시각 렌더링 검증, [생성 스크립트](../scripts/build_goodnotes_templates.py) 재현성 확인, `docsync check . --strict` 및 `source-header lint --strict .` 통과로 확인한다.
-- **[한계]**: 이 전략은 72편 전수 완독이나 단기 투고 압축 공정이 아니다. 30분 미니 프로브는 직관 검증과 가설 발굴용이며 학회 게재용 통계 증거는 [이론·가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) 3.2절의 교정된 루브릭으로 별도 실행해야 한다.
+- **[왜]**: 논문 `72`편(`~/githubs` 전체 인용 아이패드 확장판 `254`편 + 외부 `DOI` 원장 `91`건)을 앞에서부터 밑줄 그으며 요약하면 보상이 늦고 기존 직관이 깨지지 않아 독서가 중단된다. 읽는 과정 자체에서 예측 오차와 반증을 일으켜 기억을 갱신하고, 이 자산을 인간과 인공지능 에이전트 모두가 저잡음으로 활용하게 만드는 운영 가이드가 필요하다.
+- **[동작]**: (1) 예측 오차·과교정 효과·대립쌍 대조·`30`분 반증 프로브로 구성된 `45`분 발견 루프; (2) 반증 습관이 있을 때 해설·결론을 열어 보며 진행해도 유효한 조건과 1차 근거; (3) 논문 · 프로그래밍 · 런타임 · 배포 서비스 `4`개 층위 연결 지도; (4) GoodNotes 벡터 `PDF` 템플릿과 인공지능 투입용 `Map, Not a Manual` 규칙을 정의한다.
+- **[확인]**: 자작 GoodNotes `PDF` 템플릿 생성 스크립트([`build_goodnotes_templates.py`](../scripts/build_goodnotes_templates.py))와 아이패드 전체 배포본 빌드 스크립트([`build_ipad_edition.py`](../scripts/build_ipad_edition.py)) 재현 실행, `docsync check . --strict`, `source-header lint --strict .` 통과로 확인한다.
+- **[한계]**: 이 전략은 `254`편 전수 통독 시간표가 아니다. `30`분 미니 프로브는 직관 점검과 반증 가설 발굴까지를 다루며, 학회 게재나 서비스 최종 도입용 통계 검증은 [이론·가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)의 통제 실험 절차로 분리한다.
 
 ---
 
-## 1. 왜 표 채우기 대신 발견 중심 읽기를 택하는가
+## 1. 왜 밑줄 요약 대신 '대가리 깨지기 훈련'으로 읽는가
 
-72편을 앞에서부터 차례로 요약하거나 `Related Work (관련 연구)` 5열 비교표를 먼저 채우는 방식은 두 가지 구조적 결함을 만든다.
+논문 초록과 결론에 형광펜을 긋고 문장을 옮겨 적으면 글이 매끄럽게 읽힌다. 그러나 처리 유창성을 숙달로 오인하는 유능감의 착각(Illusion of Competence) 때문에 기존 사고 모형은 충돌 없이 그대로 남고 일주일 안에 빠르게 잊힌다.
 
-1. **보상 지연**: 15~20편의 칸을 채우기 전까지 산출물이 생기지 않아 회차별 학습 보상이 없다.
+반대로 논문을 열기 전에 내 예상을 먼저 적어 두고 실패를 겪으면 후속 학습이 강화된다. 특히 "나는 이미 안다"고 확신한 가정이 논문의 실험 수치나 반례에 정면으로 깨질 때 강한 예측 오차가 발생해 기억이 더 깊게 수정되는 과교정 효과(Hypercorrection Effect)가 작동한다.
 
-2. **수동 요약 함정**: 저자 초록을 정리하는 행위는 내 기존 공학 직관과 충돌하지 않으므로 인지 갱신이 일어나지 않는다.
-
-반대로 실전 코드를 직접 작성한 공학자가 논문 읽기에서 알아가는 즐거움을 얻는 지점은 다음 세 메커니즘에서 나온다.
-
-- **예측 오차 (`Prediction Error`)**: 내 공학 직관이 실제 대조 실험 수치나 수학 증명으로 뒤집히는 순간.
-
-- **개념 통합 (`Conceptual Unification`)**: 40년 전 시스템·제어 원전과 2026년 대형 언어 모델(`Large Language Model`) 실패 사례가 하나의 구조로 설명되는 순간.
-
-- **즉각 피드백 (`Immediate Probe`)**: 읽은 직후 30분 안에 내 저장소 코드나 작은 실험으로 주장을 직접 확인·반박하는 순간.
+단, 결론이나 해설을 먼저 보는 행동 자체가 금기는 아니다. 각 단계의 전제와 경계 조건을 스스로 캐묻고 "어디서 깨지는가" 반례를 대입하는 반증 습관이 이미 몸에 배어 있다면 해설을 열어 두고 진행해도 원거리 전이 효과가 유지된다(Chi et al. 1989 자기설명 효과; Chi & Wylie 2014 구성적 참여; Kalyuga et al. 2003 숙련도 역전 경계). 읽기 전 예측 베팅은 수동 고개 끄덕임을 막는 구조적 안전장치다.
 
 ---
 
-## 2. 4단계 발견 읽기 루프 (`Prediction -> Clash -> Reflection -> Probe`)
+## 2. 4개 층위 연결 지도 (논문 · 프로그래밍 · 런타임 · 배포 서비스)
 
-1. **읽기 전 내 직관 걸기 (3분)**
+이 저장소의 논문 읽기는 고립된 이론 공부가 아니라 서로 다른 4개 공학 층위의 맨 위 기준선이다. 같은 개념이라도 층위마다 잡히는 결함이 다르므로 네 층위를 함께 오가며 교차 반증한다.
 
-   결과 절을 열기 전에 논문의 핵심 질문에 대해 내가 맞을 것이라고 예상하는 답과 이유를 GoodNotes 1번 블록에 1~2문장으로 먼저 적는다.
-
-   이후 본문 읽기는 요약 노동이 아니라 내 예측이 어디서 맞고 어디서 틀렸는지 메커니즘을 추적하는 검증 과정으로 바뀐다.
-
-2. **1편 순차 독파 대신 대립쌍 (`Clash Pairs`) 묶어 읽기**
-
-   서로 반대 방향의 힘(예: 문맥 초기화 대 프리픽스 캐시, 추론 자유도 대 도구 공간 압축)이나 40년 시차가 부딪히는 2편을 나란히 읽는다.
-
-   논문 전체 완독을 강제하지 않는다. 핵심 도표·정리·반례에서 인지 갱신이 발생하면 `읽기 깊이 (훑기 · 대립쌍 · 정독 · 실험)`만 표시하고 기록으로 넘어간다.
-
-3. **GoodNotes 손글씨 5블록 감상·반전 기록 (10~15분)**
-
-   `docs/01~04`는 객관적 사실 아카이브로 두고, GoodNotes와 [`journal/`](../journal/INDEX.md) 기록은 `나는 원래 ~라고 생각했는데 ~에서 틀렸다` 같은 1인칭 감상·의문·비판을 그대로 적는다.
-
-4. **30분 미니 프로브 및 사후 논문 승격 분리**
-
-   읽은 직후 떠오른 반증 질문 1개를 내 저장소(`coralstay`)에서 작게 시험한다.
-
-   학술 논문용 `Related Work (관련 연구)` 비교표와 인용 정리는 기록이 8~10장 쌓였을 때 에이전트가 노트들을 읽어 일괄 취합하게 분리하여 행정 부담을 없앤다.
+| 층위 | 대표 작업대 | 다루는 해상도와 질문 | 논문 읽기와 연결되는 방식 |
+| :---: | :--- | :--- | :--- |
+| **1층위 · 논문 원전** | `papers-i-must-read` (`72`편 정본 · 전체 인용 `254`편) | 원리 · 수학 경계 · 산업 실증 · 반증 가설 | 대립쌍 읽기로 성립 경계와 `30`분 반증 질문을 도출 |
+| **2층위 · 프로그래밍 훈련** | `~/learning` (알고리즘 · `SQL` · `Make` · 장애 판별) | 제한 시간 백지 구현 · `50:50` 블라인드 판별 · 최소 반례 역설계 | 논문에서 배운 변이·오라클·꼬리 지연 원리를 코드 반례로 즉시 시험 |
+| **3층위 · 런타임 실험** | `runtime-journey` (단일 프로세스 · 언어 명세) | 프레임워크를 벗긴 단일 변인 인과 개입(`do(x)`) | 명세 보장과 특정 구현체의 우연한 동작을 실행 코드로 분리 |
+| **4층위 · 배포 서비스** | `settlebook` · `kray` (다중 계층 운영 시스템) | 동시성 잠금 · 피트니스 함수 · 커널 관측 · 카오스 · 비용 상한 | 논문 가설과 `1~3`층위 실험 결과를 실제 운영 제약 아래 최종 검증 |
 
 ---
 
-## 3. 바로 시작하는 추천 대립쌍 4선 + 짧은 시스템 고전 쌍 1선
+## 3. 45분 발견 읽기 루프 (`Prediction -> Clash -> Reflection -> Probe`)
 
-대립쌍 1~3과 시스템 고전 쌍은 전원 무료 공개 `PDF` 직통으로 즉시 열 수 있다.
+1. **읽기 전 직관 걸기 (`0~3`분)**
 
-| 대립쌍 | 묶어 읽는 문헌 (원문 · 공개 `PDF`) | 부딪히는 구조와 확인 포인트 | 직결 `coralstay` 저장소 · 가설 |
+   논문 `PDF`를 열기 전에 워크북 `01` 칸에 내 예상 방향과 이유를 1~2문장으로 먼저 적는다. "좋아질 것이다"처럼 모호한 말 대신 "비용이 늘고 정확도는 하락할 것이다"처럼 틀릴 수 있는 문장을 건다.
+
+2. **화면 분할 3구간 집중 탐색 (`3~33`분 · 완독 의무 없음)**
+
+   아이패드 화면 분할(`Split View`)로 왼쪽에 논문, 오른쪽에 워크북을 둔다. **초록·결론 `5`분 -> 핵심 그림·표 `15`분 -> 내 예측이 틀린 원인 절 `10`분**만 먼저 해독하고, `50`쪽 넘는 표준서·서베이는 사전처럼 필요한 절만 발췌한다.
+
+3. **요약 금지 1인칭 인출과 코넬 잠금 (`33~43`분)**
+
+   원문 문장을 베끼지 않는다. `02`~`04` 칸에 "나는 원래 ~라고 생각했는데 그림 3 수치에서 틀렸다"는 반전 감상, 내 언어로 다시 쓴 핵심 원리 1개, 내 코드나 다른 층위와의 연결을 적고 하단 코넬 키워드 3개를 가린 채 자력 설명을 확인한다.
+
+4. **30분 반증 프로브와 이중 필기 차단 (`43~45`분 + 선택 `30`분)**
+
+   `05` 칸에 "조건 X에서도 성립할까"라는 반증 질문 `1`줄을 적고 인지 갱신 체크박스(예측 수정 · 두 원리 합류 · 실험 의욕)를 표시한다. GoodNotes 필기를 다시 타이핑하지 말고, 평소에는 손글씨 1쪽으로 끝낸 뒤 큰 반전이 나온 `3~4`편 중 `1`편만 [`journal/`](../journal/INDEX.md)로 승격한다.
+
+---
+
+## 4. 바로 시작하는 추천 대립쌍 5선 + 확장 3선
+
+단일 논문만 읽으면 성립 조건과 우연한 배경이 섞인다. 상반된 결론이나 `40`년 시차가 부딪히는 두 편을 나란히 읽을 때 경계 조건이 선명하게 분리된다.
+
+| 대립쌍 | 묶어 읽는 문헌 (공개 `PDF` · 원문) | 확인하는 핵심 반전 | 연결 층위 · 가설 |
 | :--- | :--- | :--- | :--- |
-| **쌍 1. 산문 지침 대 구조 그래프** | [`EC-15` Evaluating AGENTS.md (2026)](https://arxiv.org/pdf/2602.11988) + [`EC-23` TDAD 영향 그래프 (2026)](https://arxiv.org/pdf/2603.17973) | 산문 문맥 파일은 추론 비용 `20%` 초과 증가·자동 생성 성공률 약 `-3%`. 절차적 테스트 주도 개발 프롬프트 단독은 회귀율 `6.08% -> 9.94%` 악화, 반면 추상 구문 트리(`Abstract Syntax Tree`) 영향 그래프 도구는 `1.82%`(약 `70%` 감소) | `claude-code-agile-hooks`, `doctree` 306건 오탐·교착, 가설 `H1` |
-| **쌍 2. 문맥 초기화 대 프리픽스 캐시** | [`EC-38` LLMs Get Lost in Multi-Turn (2026)](https://arxiv.org/pdf/2505.06120) 대 [`EC-40` Don't Break the Cache (2026)](https://arxiv.org/pdf/2601.06007) | 다중 턴 누적 시 단일 턴 대비 평균 `39%` 하락·불안정성 `112%` 증가. 반면 프리픽스 캐시 유지 시 비용 `41~80%` 절감·최초 토큰 응답 시간 `13~31%` 단축 | `agent-orchestrator` (`Sigkill Foundry`), 가설 `H2` |
-| **쌍 3. 추론 위축 제약 대 공간 압축 제약** | [`EC-34` Let Me Speak Freely? (2024)](https://aclanthology.org/2024.emnlp-industry.91.pdf) 대 [`EC-36` How Many Tools (2026)](https://arxiv.org/pdf/2605.24660) | 추론 과정 `JSON` 형식 강제 시 `20~60%p` 이상 하락(`answer` 선출력으로 사고 생략). 반면 정적 50개 대신 평균 7개 적응형 후보 선별 시 `Claude Sonnet 4.6` 정확도 `87.1% -> 93.1%`(중난도 `60.9% -> 76.8%`) | `engineering-baselines` 80종 도구 카탈로그, 가설 `H3` |
-| **쌍 4. 40년 전 고전 대 2025 실증** | [`EC-47` Bainbridge 자동화 역설 (1983)](https://doi.org/10.1016/0005-1098%2883%2990046-8) + [`EC-48` Naur 프로그램 이론 (1985)](https://doi.org/10.1016/0165-6074%2885%2990032-8) 대 [`EC-43` METR 숙련자 실험 (2025)](https://arxiv.org/pdf/2507.09089) + [`EC-18` Meta ACH 변이 오라클 (2025)](https://arxiv.org/pdf/2501.12862) | 1983~1985년 고전이 예고한 숙련 감퇴·프로그램 이론 단절이 2025년 숙련 개발자 무작위 대조 시험(실제 `+19%` 지연 대 체감 `-20%` 착각)과 변이 유도 테스트(개발자 수용률 `73%`)로 재현 | `enclave-ssh-queue` 3~5파일 분할, `settlebook` 변이 점수, 가설 `H4` |
-| **고전 쌍. 충돌 전용 대 불변 원장** | [`EC-13` Crash-Only Software (2003)](https://www.usenix.org/legacy/events/hotos03/tech/full_papers/candea/candea.pdf) + [`EC-61` Immutability Changes Everything (2016)](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf) | 6쪽·7쪽 짧은 원전 2편으로 강제 종료 복구(`agent-orchestrator`)와 불변 복식부기 원장(`settlebook`)이 같은 외부 상태·불변성 원리에 놓여 있음을 통합 이해 | `agent-orchestrator`, `settlebook` |
+| **쌍 1. 산문 지침 대 구조 그래프** | [`EC-15` Evaluating AGENTS.md](https://arxiv.org/pdf/2602.11988) + [`EC-23` TDAD 영향 그래프](https://arxiv.org/pdf/2603.17973) | 산문 문맥 파일 비용 `+20%` 초과·프롬프트 테스트 주도 개발 회귀 악화(`9.94%`) vs 영향 그래프 `-70%` 감소 | `H1` · 4층위 하네스 |
+| **쌍 2. 문맥 초기화 대 프리픽스 캐시** | [`EC-38` 다중 턴 붕괴](https://arxiv.org/pdf/2505.06120) 대 [`EC-40` 프리픽스 캐시](https://arxiv.org/pdf/2601.06007) | 다중 턴 누적 평균 `-39%` 하락 vs 프리픽스 캐시 비용 `41~80%` 절감 | `H2` · 에이전트 문맥 |
+| **쌍 3. 추론 형식 위축 대 도구 압축** | [`EC-34` 자유 추론 손실](https://aclanthology.org/2024.emnlp-industry.91.pdf) 대 [`EC-36` 적정 도구 수](https://arxiv.org/pdf/2605.24660) | 추론 중 `JSON` 강제 시 큰 폭 하락 vs 평균 `~7`개 적응형 도구 선별 상승 | `H3` · 도구 설계 |
+| **쌍 4. 40년 고전 대 2025 실증** | [`EC-47` 자동화 역설](https://doi.org/10.1016/0005-1098%2883%2990046-8)·[`EC-48` 프로그램 이론](https://doi.org/10.1016/0165-6074%2885%2990032-8) 대 [`EC-43` METR](https://arxiv.org/pdf/2507.09089)·[`EC-18` Meta 변이](https://arxiv.org/pdf/2501.12862) | 1983~85 자동화 역설·이론 단절이 2025 숙련자 `+19%` 지연(체감 `-20%`)과 변이 수용 `73%`로 재현 | `H4` · 2층위·4층위 |
+| **쌍 5. 충돌 전용 대 불변 원장** | [`EC-13` 충돌 전용 소프트웨어](https://www.usenix.org/legacy/events/hotos03/tech/full_papers/candea/candea.pdf) + [`EC-61` 불변성 원전](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf) | `6~7`쪽 짧은 원전 2편으로 강제 재기동과 불변 복식부기 원장의 공통 원리 통합 | Stage 0 워밍업 |
 
 ---
 
-## 4. GoodNotes 템플릿 및 5블록 글쓰기 프레임워크
+## 5. GoodNotes 템플릿과 인공지능 투입 원칙 (`Map, Not a Manual`)
 
-### 4.1 파일 템플릿 3종 (GoodNotes 벡터 `PDF` 2종 + 마크다운 미러 1종)
+이 아카이브는 인간이 아이패드에서 편하게 읽는 문서인 동시에, 인공지능 코딩 에이전트와 기계 학습(Machine Learning) 파이프라인에 공급하는 정제 지식 자산이다. 양측 학술 근거와 빅테크 사례는 [08 근거 원장](08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md)에 정리되어 있다.
 
-| 템플릿 파일 | 형식 · 판형 | 용도 | 생성·원본 위치 |
-| :--- | :--- | :--- | :--- |
-| [`goodnotes-single-note-a4.pdf`](../journal/templates/goodnotes-single-note-a4.pdf) | 자작 벡터 `PDF` · A4 세로 (`210x297mm`) | 단일 논문 1편의 직관 베팅 · 1인칭 감상 · 핵심 메커니즘 1개 · 코드 연결 · 미니 프로브 필기 | [`scripts/build_goodnotes_templates.py`](../scripts/build_goodnotes_templates.py) |
-| [`goodnotes-clash-pair-a4-landscape.pdf`](../journal/templates/goodnotes-clash-pair-a4-landscape.pdf) | 자작 벡터 `PDF` · A4 가로 (`297x210mm`) | 대립쌍 2편(`논문 A` vs `논문 B`) 나란히 배치 · 교차 원리 스케치 · 감상 비교 필기 | [`scripts/build_goodnotes_templates.py`](../scripts/build_goodnotes_templates.py) |
-| [`journal/_TEMPLATE.md`](../journal/_TEMPLATE.md) | `Markdown` (5블록 동일 구조) | GoodNotes 필기 핵심을 텍스트로 아카이브하거나 추후 `Related Work (관련 연구)`로 취합할 때 사용 | [`journal/INDEX.md`](../journal/INDEX.md) |
+인간 독자에게는 쉬운 단문단과 GoodNotes 필기 시트([단편 세로 A4](../journal/templates/goodnotes-single-note-a4.pdf), [대립쌍 가로 A4](../journal/templates/goodnotes-clash-pair-a4-landscape.pdf), [마크다운 5블록](../journal/_TEMPLATE.md))를 제공한다. 반대로 인공지능 에이전트에는 수백 쪽 `PDF`를 한꺼번에 밀어 넣지 않고, 경량 지도(`README.md`)와 구조화 정본 `JSON`(`catalog/essential-canon.json`, `catalog/ipad-full-catalog.json`)을 통해 필요한 논문·코드·테스트 포인터만 저잡음으로 조회하게 분리한다.
 
-### 4.2 GoodNotes 가져오기 및 실전 운영 흐름 (이중 필기 방지)
-
-1. **iPad GoodNotes 등록 (최초 1회)**
-
-   GitHub 또는 로컬에서 [`goodnotes-single-note-a4.pdf`](../journal/templates/goodnotes-single-note-a4.pdf)와 [`goodnotes-clash-pair-a4-landscape.pdf`](../journal/templates/goodnotes-clash-pair-a4-landscape.pdf)를 받아 GoodNotes `노트북 템플릿 -> 가져오기 (Import)`로 등록한다.
-
-2. **화면 분할 3구간 축약 읽기 (40~45분)**
-
-   - 읽기 전 3분: 논문 `PDF`를 열기 전에 `01` 칸에 내 예상과 이유를 1~2줄 먼저 적는다.
-
-   - 읽는 중 30분: 아이패드 화면 분할(`Split View`)로 왼쪽에 논문 `PDF`, 오른쪽에 GoodNotes 시트를 두고 **초록·결론 5분 -> 핵심 도표·실험 그림 15분 -> 내 예측이 틀린 원인 절 10분**만 집중해 읽으며 5mm 도트 그리드에 1인칭 감상·반전·작은 곡선을 적는다.
-
-   - 마무리 5분: `04`(저장소 연결), `05`(30분 반증 질문), 하단 인지 갱신 체크박스를 표시하고 마친다.
-
-3. **이중 타이핑 없는 `journal/` 반영**
-
-   - **에이전트 전사 방식**: GoodNotes 1쪽을 이미지나 `PDF`로 내보내 에이전트에게 넘기거나 `.gitignore` 경로 `journal/private/`에 넣어두면, 에이전트가 `journal/YYYY-MM-DD-<slug>.md` 초안과 [`journal/INDEX.md`](../journal/INDEX.md) 1줄을 대신 정리한다. 본인은 감상 문장만 확인한다.
-
-   - **선별 승격 방식**: 평소에는 [`journal/INDEX.md`](../journal/INDEX.md) 표에 한 줄 반전만 남기고, 논문 재료나 큰 반전이 나온 3~4편 중 1편만 [`journal/_TEMPLATE.md`](../journal/_TEMPLATE.md)로 옮긴다.
-
-4. **템플릿 수정 및 재생성**
-
-   레이아웃이나 문구를 바꾸고 싶으면 [`scripts/build_goodnotes_templates.py`](../scripts/build_goodnotes_templates.py)를 수정해 다시 실행한다.
+- **운영 배분과 전환 기준**: 호기심 탐구 `70%` 대 고정 연구 질문 원고 선별 `30%`. `2`회 연속 인지 갱신 `3`항목(예측 수정 · 원리 합류 · 실험 의욕)이 모두 `0`건이면 해당 하위 주제는 즉시 건너뛰고 다른 대립쌍으로 전환한다.
+- **템플릿 · 아이패드 배포본 재생성**:
 
 ```bash
 python3 scripts/build_goodnotes_templates.py
+python3 scripts/build_ipad_edition.py --check
 ```
-
----
-
-## 5. 시간 배분 · 판정 기준 · 경계
-
-- **70 / 30 배분**: 읽기 시간의 **70%**는 호기심 순으로 대립쌍과 고전 원전을 읽고 미니 프로브를 돌리는 **탐구 서재**에 쓰고, **30%**만 고정된 단일 `Research Question (연구 질문)` 논문 원고(예: 과잉 통제 비단조성 `H1` + 비순환 변이 오라클 `H4`)에 직접 증거가 되는 노트만 선별 편입한다.
-
-- **인지 갱신 판정 (템플릿 하단 체크박스)**: 대립쌍 또는 단편 1회차를 마쳤을 때 아래 3가지 중 최소 1가지가 발생해야 유효한 읽기로 본다.
-  1. 읽기 전 적은 내 예측이 뒤집히거나 정밀한 조건부 명제로 수정되었다.
-  2. 서로 무관해 보였던 두 저장소 또는 두 문헌이 하나의 원리로 합류했다.
-  3. 30분 안에 직접 돌려보고 싶은 반증 실험 질문이 생겼다.
-
-- **매몰 비용 차단**: 2회 연속 위 3가지가 하나도 없이 의무감으로만 읽고 있다면 해당 하위 주제는 즉시 건너뛰고 다른 대립쌍으로 전환한다.
-
-- **대필 경계**: 에이전트는 읽기 전 예측 질문 제시, 원문·코드 대조, 사후 [`journal/INDEX.md`](../journal/INDEX.md)·`Related Work (관련 연구)` 표 취합만 맡는다. 1번(예측), 2번(감상), 3번(내 언어로 다시 쓴 원리)은 반드시 본인이 직접 적는다.
 
 ---
 
 ## 관련 문서 바로가기
 
-- [대문 · 대립쌍 5선 · 72편 링크 지도](../README.md) · [GoodNotes 기록 서재 (`journal/`)](../journal/INDEX.md) · [72편 상세 · 코드 대조 (01)](01-ESSENTIAL_CANON_TOP_TIER.md) · [이론 · 가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)
+- [대문 · 72편 링크 지도](../README.md) · [교안 AI 투입 양측 근거 (08)](08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md) · [GoodNotes 기록 서재 (`journal/`)](../journal/INDEX.md) · [72편 상세 · 코드 대조 (01)](01-ESSENTIAL_CANON_TOP_TIER.md) · [이론 · 가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)

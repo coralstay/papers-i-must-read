@@ -1,56 +1,42 @@
 ---
 title: papers-i-must-read
-description: 알아가는 즐거움 중심의 논문 읽기 전략, GoodNotes 5블록 필기 템플릿, 그리고 coralstay 전체 48개 저장소(공개 46 · 비공개 2)와 연결된 13대 기둥 72편 원문 링크 아카이브
+description: 대가리 깨지기 훈련과 연결된 45분 논문 읽기 전략, GoodNotes 5블록 템플릿, 4개 층위 공학 지도, 그리고 coralstay 전체 48개 저장소와 연결된 13대 기둥 72편 정본 아카이브
 authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-19'
-updated_date: '2026-12-25'
+updated_date: '2027-01-01'
 ---
 
 # papers-i-must-read
 
-- **소개**: `coralstay` 계정 전체 **48개 저장소**(공개 46[비포크 43 · 포크 3] · 비공개 2)의 공학 질문을 **알아가는 즐거움** 중심으로 탐구하는 72편 학술 문헌 아카이브.
-- **실측 · 특징**: **13대 기둥 72편**(동료 심사 56 · 프리프린트 16 · 공개 `PDF` 직통 56 · 공식 디지털 객체 식별자(`DOI`) 랜딩 16), 72편 전수 `origin/main` 코드 대조(187개 링크), 자작 GoodNotes 벡터 `PDF` 템플릿 2종.
-- **핵심 정본 · 읽기 순서**: [대립쌍 5선 · 72편 바로가기](#3-빠른-시작) · [알아가는 즐거움 읽기 전략 (05)](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) · [GoodNotes 기록 서재 (journal/)](journal/INDEX.md)
-- **체계 · 문서 지도**: [72편 상세 · 코드 대조 (01)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론 · 기업 사례 (02)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [이론 · 가설 (04)](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [전체 문서 (docs/)](docs/)
-- **감사 · 출처**: [적대적 감사 원장 (03)](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) · [72편 정본 JSON](catalog/essential-canon.json) · [감사 원장 JSON](catalog/adversarial-audit-ledger.json)
+- **소개**: `coralstay` 전체 **48개 저장소**(공개 46[비포크 43 · 포크 3] · 비공개 2)의 공학 질문을 검증하는 72편 핵심 정본이자, `~/githubs` 전체 인용 `254`편(+외부 `DOI` 원장 `91`건) 아이패드 워크북·인공지능 투입용 압축 지도(`Map, Not a Manual`)의 단일 정본(Single Source of Truth).
+- **실측 · 특징**: **13대 기둥 72편**(동료 심사 56 · 프리프린트 16 · 공개 `PDF` 직통 56 · 공식 `DOI` 랜딩 16), 72편 전수 `origin/main` 코드 대조(187개 링크), 전체 인용 `254`편 정본 `JSON` 카탈로그, 자작 GoodNotes 벡터 `PDF` 템플릿 2종.
+- **핵심 정본 · 읽기 순서**: [대립쌍 5선 · 72편 바로가기](#3-빠른-시작) · [읽기 전략 · 4층위 연결 (05)](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) · [교안 AI 투입 양측 근거 (08)](docs/08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md) · [GoodNotes 기록 서재 (journal/)](journal/INDEX.md)
+- **체계 · 문서 지도**: [72편 상세 · 코드 대조 (01)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론 · 기업 사례 (02)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [이론 · 가설 (04)](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [이해·검증 근거 63건 (06)](docs/06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md) · [연구 지도 (07)](docs/07-RESEARCH_DOMAINS_AND_SUBJECT_MAP.md) · [전체 문서 (docs/)](docs/)
+- **감사 · 출처**: [적대적 감사 원장 (03)](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) · [72편 정본 JSON](catalog/essential-canon.json) · [254편 전체 정본 JSON](catalog/ipad-full-catalog.json) · [감사 원장 JSON](catalog/adversarial-audit-ledger.json)
 
 ---
 
 ## 1. 핵심 구조
 
-### 처음 열었을 때 목적별 출발점
+### 목적별 출발점 (인간 독자 · 인공지능 에이전트 공통 지도)
 
-- **오늘 40분 안에 논문 1쌍 바로 읽기**: 아래 [대립쌍 5선](#바로-꺼내-읽는-대립쌍-5선) 중 하나를 골라 [읽기 전략 가이드 (05)](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) 순서로 읽는다.
+- **오늘 45분 안에 대립쌍 1쌍 바로 읽기**: 아래 [대립쌍 5선](#바로-꺼내-읽는-대립쌍-5선) 중 하나를 골라 [읽기 전략 가이드 (05)](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) 순서로 읽는다.
+- **4개 공학 층위 연결 확인**: 이 저장소(1층위 논문 원전)는 `~/learning`(2층위 프로그래밍·반례 판별), `runtime-journey`(3층위 단일 프로세스 런타임), `settlebook`·`kray`(4층위 배포 서비스)와 한 축으로 연결된다.
+- **인공지능 에이전트 저잡음 조회 (`Map, Not a Manual`)**: 장문 문서를 통째로 넣지 않고 [72편 정본 JSON](catalog/essential-canon.json)과 [254편 전체 정본 JSON](catalog/ipad-full-catalog.json)에서 필요한 식별자·코드 포인터만 선별 조회한다([양측 근거 원장 08](docs/08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md)).
 
-- **특정 저장소와 연결된 논문·코드 근거 찾기**: [72편 상세 · 코드 대조 (01)](docs/01-ESSENTIAL_CANON_TOP_TIER.md) 하단의 **48개 저장소 매핑표**에서 저장소 이름으로 역추적한다.
+### 대가리 깨지기 훈련 — 45분 발견 중심 논문 읽기
 
-- **업계 사례·방법론·실험 가설부터 파악하기**: [방법론 · 기업 사례 (02)](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) 또는 [이론 · 가설 (04)](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)로 바로 이동한다.
+밑줄 요약 대신 **예측 오차(과교정 효과) · 대립쌍 경계 분리 · 1인칭 인출 · 30분 반증 프로브**로 읽는다. 반증 습관이 이미 몸에 배어 있다면 해설·결론을 보며 각 단계의 전제와 반례를 캐묻는 방식도 유효하다([상세 전략 05](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md)).
 
-### 나는 이렇게 공부한다 — 알아가는 즐거움 중심 읽기 (1회차 40~45분)
+1. **읽기 전 직관 걸기 (`0~3`분)**: 논문 `PDF`를 열기 전 `01` 칸에 내 예상 방향과 이유를 1~2줄 먼저 적는다.
+2. **화면 분할 3구간 집중 탐색 (`3~33`분)**: 왼쪽에 논문, 오른쪽에 GoodNotes 시트를 두고 **초록·결론 5분 -> 핵심 그림·표 15분 -> 예측이 틀린 원인 절 10분**만 먼저 해독한다(완독 의무 없음).
+3. **1인칭 인출 · 반증 질문 (`33~45`분)**: 요약 대신 틀린 지점과 핵심 원리 1개, 저장소 연결(`04`), `30`분 반증 질문(`05`)을 적고 코넬 키워드 3개를 자력 설명한다.
+4. **이중 필기 차단**: GoodNotes 필기를 다시 타이핑하지 않는다. 평소에는 손글씨 1쪽으로 마치고 큰 반전(`3~4`편 중 `1`편)만 [journal/INDEX.md](journal/INDEX.md)로 승격한다.
 
-요약 표 채우기 대신 **예측 오차(직관이 깨지는 순간) · 개념 통합(40년 전 고전과 오늘 코드의 합류) · 30분 반증 실험**에 집중한다([상세 가이드](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md)).
-
-1. **읽기 전 직관 걸기 (3분 · GoodNotes 단독)**
-
-   논문 `PDF`를 열기 전에 `01` 칸에 내 예상과 이유를 1~2줄 먼저 적는다.
-
-2. **화면 분할 3구간 축약 읽기 (30분 · 완독 의무 없음)**
-
-   아이패드 화면 분할(`Split View`)로 왼쪽에 대립쌍 `PDF`, 오른쪽에 GoodNotes 시트를 두고 **초록·결론 5분 -> 핵심 그림·표 15분 -> 내 예측이 틀린 원인 절 10분**만 집중해 읽는다.
-
-3. **1인칭 손글씨 감상 · 마무리 (5~10분)**
-
-   요약 대신 "어디서 착각했는지, 내 예전 코드 어디서 겪은 일인지"를 손글씨와 작은 곡선으로 남기고, 저장소 연결(`04`)·30분 반증 질문(`05`)·하단 인지 갱신 체크박스로 마친다.
-
-4. **이중 필기 없이 `journal/` 축적**
-
-   GoodNotes 필기를 다시 타이핑하지 않는다. 필기 1쪽을 내보내 에이전트 전사로 초안을 만들거나, 평소에는 [journal/INDEX.md](journal/INDEX.md)에 한 줄 반전만 남기고 큰 발견(3~4편 중 1편)만 개별 파일로 승격한다.
-
-- **운영 원칙**: 호기심 탐구 `70%` · 단일 연구 질문 원고 선별 `30%`. 2회 연속 인지 갱신(예측 수정 · 원리 합류 · 실험 의욕)이 없으면 즉시 다른 대립쌍으로 전환한다.
-
-- **필기 · 기록 템플릿**: [**GoodNotes 단편 노트 PDF (A4 세로)**](journal/templates/goodnotes-single-note-a4.pdf) · [**GoodNotes 대립쌍 시트 PDF (A4 가로)**](journal/templates/goodnotes-clash-pair-a4-landscape.pdf) · [마크다운 5블록 템플릿](journal/_TEMPLATE.md) · [기록 서재](journal/INDEX.md)
+- **운영 기준**: 호기심 탐구 `70%` · 연구 원고 선별 `30%`. `2`회 연속 인지 갱신(예측 수정 · 원리 합류 · 실험 의욕)이 없으면 즉시 다른 대립쌍으로 전환한다.
+- **필기 템플릿**: [**GoodNotes 단편 A4 세로**](journal/templates/goodnotes-single-note-a4.pdf) · [**GoodNotes 대립쌍 A4 가로**](journal/templates/goodnotes-clash-pair-a4-landscape.pdf) · [마크다운 5블록](journal/_TEMPLATE.md)
 
 ---
 
@@ -58,11 +44,11 @@ updated_date: '2026-12-25'
 
 ```text
 papers-i-must-read/
-├── README.md                              # 출발점 · 읽기 전략 · GoodNotes 템플릿 · 72편 링크 지도
-├── journal/                               # GoodNotes PDF 템플릿 2종 · 5블록 기록 서재 · reference-notes/ (9편·BibTeX 통합)
-├── docs/                                  # 01(72편·코드) · 02(방법론) · 03(감사) · 04(이론) · 05(읽기 전략) · 06(업무 방식 근거 63건) · 07(연구 분야 지도)
-├── catalog/                               # essential-canon.json (72편 · 전체 48개 저장소) · 감사 원장 JSON
-└── scripts/build_goodnotes_templates.py   # GoodNotes 벡터 PDF 재생성기
+├── README.md                              # 경량 진입 지도 · 읽기 전략 · 72편 링크 표
+├── journal/                               # GoodNotes PDF 템플릿 2종 · 5블록 서재 · reference-notes/ (9편·BibTeX)
+├── docs/                                  # 01(72편) · 02(방법론) · 03(감사) · 04(이론) · 05(전략) · 06(근거63건) · 07(연구지도) · 08(AI투입근거)
+├── catalog/                               # essential-canon.json (72편) · ipad-full-catalog.json (254편) · adversarial-audit-ledger.json
+└── scripts/                               # build_goodnotes_templates.py · build_ipad_edition.py (아이패드 254편 재현 생성기)
 ```
 
 ---
@@ -81,9 +67,7 @@ papers-i-must-read/
 
 ### 전체 72편 원문 바로가기 (공개 `PDF` 직통 56 · 공식 `DOI` 랜딩 16)
 
-번호를 누르면 논문 원문(`PDF` 우선)으로 바로 이동한다.
-
-상세 요약, 전체 48개 저장소 매핑, 187개 `origin/main` 코드 대조 링크는 [01 문서](docs/01-ESSENTIAL_CANON_TOP_TIER.md)에 있다.
+번호를 누르면 논문 원문(`PDF` 우선)으로 바로 이동한다. 상세 요약, 전체 48개 저장소 매핑, 187개 `origin/main` 코드 대조 링크는 [01 문서](docs/01-ESSENTIAL_CANON_TOP_TIER.md)에 있다.
 
 | 기둥 | 주제 (편수) | 논문 원문 바로가기 |
 | :---: | :--- | :--- |
@@ -107,22 +91,21 @@ papers-i-must-read/
 
 | 구분 | 파일 | 핵심 내용 |
 | :---: | :--- | :--- |
-| **전략** | [05-READING_STRATEGY_AND_NOTES_GUIDE.md](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) | 알아가는 즐거움 읽기 루프 · 대립쌍 5선 · GoodNotes 운영 가이드 |
-| **서재** | [journal/INDEX.md](journal/INDEX.md) · [reference-notes/](journal/reference-notes/README.md) | GoodNotes `PDF` 템플릿 2종 · 5블록 마크다운 템플릿 · `central-docs` 이전 발췌독 참고 노트 9편·BibTeX |
+| **전략** | [05-READING_STRATEGY_AND_NOTES_GUIDE.md](docs/05-READING_STRATEGY_AND_NOTES_GUIDE.md) | 대가리 깨지기 훈련 45분 읽기 루프 · 4개 층위 연결 · 해설 활용 조건 · GoodNotes 운영 |
+| **서재** | [journal/INDEX.md](journal/INDEX.md) · [reference-notes/](journal/reference-notes/README.md) | GoodNotes `PDF` 템플릿 2종 · 5블록 템플릿 · 발췌독 참고 노트 9편·BibTeX |
 | **01** | [01-ESSENTIAL_CANON_TOP_TIER.md](docs/01-ESSENTIAL_CANON_TOP_TIER.md) | 13대 기둥 72편 상세 요약 · 187개 `origin/main` 코드 대조 · 전체 48개 저장소 매핑 |
 | **02** | [02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md](docs/02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) | 19대 개발 방법론 · 실무 하네스 · 11개 글로벌 기업 프로덕션 사례 |
 | **03** | [03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md](docs/03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) | 20개 핵심 저장소 42건 적대적 감사 원장 · 전체 48개 저장소 정화 색인 |
 | **04** | [04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md](docs/04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) | 건전 수식 5종(직관 해설 포함) · 반증 가능 가설 `H1~H4` · 미해결 연구 과제 6선 |
 | **06** | [06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md](docs/06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md) | 1972 고전 원전~2026 Anthropic·글로벌 기업 11곳 이해·검증 중심 개발 근거 원장 63건 |
 | **07** | [07-RESEARCH_DOMAINS_AND_SUBJECT_MAP.md](docs/07-RESEARCH_DOMAINS_AND_SUBJECT_MAP.md) | 신뢰 가능한 AI 시스템 엔지니어링 지적 계보 · 4대 핵심 연구 영토 · 커리어 포지셔닝 지도 |
-| **정본** | [essential-canon.json](catalog/essential-canon.json) · [adversarial-audit-ledger.json](catalog/adversarial-audit-ledger.json) · [docs/](docs/) | 72편 서지·코드 대조 단일 정본 `JSON` 및 감사 원장 데이터 |
+| **08** | [08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md](docs/08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md) | 정제된 교안·지식 자산을 인공지능에 투입할 때의 실패·성공 양측 논문 및 빅테크 사례 근거 |
+| **정본** | [essential-canon.json](catalog/essential-canon.json) · [ipad-full-catalog.json](catalog/ipad-full-catalog.json) · [adversarial-audit-ledger.json](catalog/adversarial-audit-ledger.json) | 72편·254편 서지·워크북·코드 대조 단일 정본 `JSON` 및 감사 원장 데이터 |
 
 ---
 
 ## 5. 적용 경계 및 라이선스
 
 - **저장소 숫자 기준**: `coralstay` GitHub 계정 전체 **48개 저장소**(공개 46개[비포크 43 + 포크 3 `Backlog.md`·`langgraph`·`llama_index`] + 비공개 2개 `infra-cost-radar`·`upkeep`). 코드 링크는 공개 `origin/main` 기준이며 비공개 2개는 링크에서 제외한다.
-
 - **저작권 및 `PDF` 경계**: 외부 논문 원문 `PDF`는 포함하지 않으며(`.gitignore` 전역 `*.pdf` 차단), 자작 GoodNotes 필기 템플릿(`journal/templates/goodnotes-*.pdf`)만 `AGPL-3.0-only`로 포함한다.
-
 - **무결성 검증 · 라이선스**: `docsync check . --strict` · `source-header lint --strict .` · `AGPL-3.0-only`([LICENSE](LICENSE)).

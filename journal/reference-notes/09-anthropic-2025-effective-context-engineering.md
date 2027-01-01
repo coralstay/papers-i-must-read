@@ -20,7 +20,7 @@
 - Claude Code 등 실제 프로덕션 코딩 에이전트 구축 경험에서 도출된 실전 아키텍처 가이드다.
 
 ## 4. 이 아카이브(`L0`~`L4`)와의 연결
-- [`INDEX.md`](https://github.com/coralstay/central-docs/blob/main/INDEX.md) · [`DECISIONS_INDEX.md`](https://github.com/coralstay/central-docs/blob/main/DECISIONS_INDEX.md) · [`prompt-hierarchy/`](https://github.com/coralstay/central-docs/tree/main/prompt-hierarchy) · `by-repo/*/REPO_SUMMARY.md`는 에이전트가 수천 개 파일을 한꺼번에 읽지 않고 **경량 인덱스만 먼저 읽어 필요한 레이어·파일만 Just-in-Time으로 탐색**하도록 설계한 직접 구현이다.
+- `central-docs` *(비공개 아카이브)*의 `INDEX.md` · `DECISIONS_INDEX.md` · `prompt-hierarchy/` · `by-repo/*/REPO_SUMMARY.md`는 에이전트가 수천 개 파일을 한꺼번에 읽지 않고 **경량 인덱스만 먼저 읽어 필요한 레이어·파일만 Just-in-Time으로 탐색**하도록 설계한 직접 구현이다.
 
 ## 5. 열린 질문
 - 새 세션을 열 때 해당 저장소의 `REPO_SUMMARY.md` + `00-L0` 핵심 규칙만 자동 요약 주입하는 최소 토큰 온보딩 명령을 만들면 얼마나 토큰이 절감될까?

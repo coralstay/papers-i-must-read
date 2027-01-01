@@ -22,7 +22,7 @@
 - 모델 가중치 학습 기법 논문이지만, 그 전제인 **신뢰 경계 기반 우선순위 설계**는 파일·컨텍스트 아키텍처에도 그대로 유효하다.
 
 ## 4. 이 아카이브(`L0`~`L4`)와의 연결
-- [`prompt-hierarchy/README.md`](https://github.com/coralstay/central-docs/blob/main/prompt-hierarchy/README.md)의 최상위 충돌 해소 규칙(`L0 > L1 > L2 > L3 > L4`)의 핵심 근거.
+- `central-docs/prompt-hierarchy/README.md` *(비공개 아카이브)*의 최상위 충돌 해소 규칙(`L0 > L1 > L2 > L3 > L4`)의 핵심 근거.
 - `04-L4-execution-trace/`의 도구 출력·외부 로그·커밋 기록은 절대 상위 지시로 실행되지 않는 순수 관측 증거로 분리했다.
 
 ## 5. 열린 질문

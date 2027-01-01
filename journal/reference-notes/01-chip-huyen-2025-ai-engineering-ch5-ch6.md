@@ -21,7 +21,7 @@
 - Ch.5의 계층 논의는 API 호출 시점의 권한 분리(System vs User vs Tool)와 카탈로그 관리까지 다루며, 개인 멀티-에이전트 파일 아카이브 구조까지 직접 정의하지는 않는다.
 
 ## 4. 이 아카이브(`L0`~`L4`)와의 연결
-- [`prompt-hierarchy/README.md`](https://github.com/coralstay/central-docs/blob/main/prompt-hierarchy/README.md): `L0`(전역 불변 규칙)와 `L3`(런타임 사용자 의도) 분리, `L2`(스킬·훅 카탈로그) 독립 관리, `L3` 작성 템플릿의 3요소 구조(Task Description / Examples / Task Input)에 직접 반영했다.
+- `central-docs/prompt-hierarchy/README.md` *(비공개 아카이브)*: `L0`(전역 불변 규칙)와 `L3`(런타임 사용자 의도) 분리, `L2`(스킬·훅 카탈로그) 독립 관리, `L3` 작성 템플릿의 3요소 구조(Task Description / Examples / Task Input)에 직접 반영했다.
 - 근거로 쓰지 않는 범위: 파인튜닝(Ch.7)·추론 최적화(Ch.9)는 이 문서 수집기의 범위 밖이다.
 
 ## 5. 열린 질문

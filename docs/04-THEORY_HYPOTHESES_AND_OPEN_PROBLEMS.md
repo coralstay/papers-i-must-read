@@ -193,4 +193,4 @@ $$C(N) = \frac{N}{1 + \alpha(N-1) + \beta N(N-1)}, \qquad N^* = \sqrt{\frac{1-\a
 
 ## 관련 문서 바로가기
 
-- [대문 · 대립쌍 5선 · 72편 링크 지도](../README.md) · [72편 상세 · 코드 대조 (01)](01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론 · 기업 사례 (02)](02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [적대적 감사 원장 (03)](03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) · [읽기 전략 가이드 (05)](05-READING_STRATEGY_AND_NOTES_GUIDE.md)
+- [대문 · 대립쌍 5선 · 72편 링크 지도](../README.md) · [72편 상세 · 코드 대조 (01)](01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론 · 기업 사례 (02)](02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [적대적 감사 원장 (03)](03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) · [읽기 전략 (05)](05-READING_STRATEGY_AND_NOTES_GUIDE.md) · [이해·검증 근거 (06)](06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md) · [연구 지도 (07)](07-RESEARCH_DOMAINS_AND_SUBJECT_MAP.md) · [AI 투입 근거 (08)](08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md)

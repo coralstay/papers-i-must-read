@@ -1,0 +1,471 @@
+{
+  "schema_version": 1,
+  "scope": "~/githubs 및 연관 연구 원장 인용 외부 문헌 (254편 공개 PDF·DOI 카드와 중복 0건)",
+  "deduplication_notes": [
+    "254편 카탈로그 기수록 4편(6건) 제외: 10.1109/ISRE.2001.948567(057_STD-19), 10.1145/3143561(062_STD-23), 10.1145/3712003 x3(198_STD-02), research.google scaling-agent-systems(123_EC-01).",
+    "내부 중복 2건 제외: 10.1184/R1/6607958(Parnas 1972 중복), dl.acm.org/doi/abs/10.1145/3774905.3793914(중복).",
+    "비논문 목차·프로시딩스 2건 제외: 10.18653/v1/2021.emnlp-main, dl.acm.org/toc/tosem/justaccepted."
+  ],
+  "academic_dois": [
+    {
+      "year": "1948",
+      "title": "A Mathematical Theory of Communication",
+      "repos": "toy-project/settlebook",
+      "doi": "10.1002/j.1538-7305.1948.tb01338.x"
+    },
+    {
+      "year": "1999",
+      "title": "Vacuity Detection in Temporal Model Checking",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1007/3-540-48153-2_8"
+    },
+    {
+      "year": "2009",
+      "title": "Automatic rule-based checking of building designs",
+      "repos": "central-docs",
+      "doi": "10.1016/j.autcon.2009.07.002"
+    },
+    {
+      "year": "2001",
+      "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1017/S0140525X01003922"
+    },
+    {
+      "year": "1993",
+      "title": "The role of deliberate practice in the acquisition of expert performance",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1037/0033-295X.100.3.363"
+    },
+    {
+      "year": "2026",
+      "title": "Orchestrated multi agents sustain accuracy under clinical-scale workloads compared to a single agent",
+      "repos": "coralstay-software-factory",
+      "doi": "10.1038/s44401-026-00077-0"
+    },
+    {
+      "year": "2025",
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1073/pnas.2422633122"
+    },
+    {
+      "year": "2003",
+      "title": "Real estate appraisal: a review of valuation methods",
+      "repos": "central-docs",
+      "doi": "10.1108/14635780310483656"
+    },
+    {
+      "year": "2018",
+      "title": "From digital currencies to digital finance: the case for a smart financial contract standard",
+      "repos": "central-docs",
+      "doi": "10.1108/JRF-02-2017-0025"
+    },
+    {
+      "year": "1998",
+      "title": "Detection of logical coupling based on product release history",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1109/ICSM.1998.738508"
+    },
+    {
+      "year": "2017",
+      "title": "A Survey on Web Tracking: Mechanisms, Implications, and Defenses",
+      "repos": "toy-project/settlebook",
+      "doi": "10.1109/JPROC.2016.2637878"
+    },
+    {
+      "year": "1987",
+      "title": "No Silver Bullet — Essence and Accidents of Software Engineering",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1109/MC.1987.1663532"
+    },
+    {
+      "year": "2012",
+      "title": "A Research Agenda Acknowledging the Persistence of Passwords",
+      "repos": "toy-project/settlebook",
+      "doi": "10.1109/MSP.2011.150"
+    },
+    {
+      "year": "2009",
+      "title": "Easy Approach to Requirements Syntax (EARS)",
+      "repos": "central-docs, dev-tools/requirements-engineering",
+      "doi": "10.1109/RE.2009.9"
+    },
+    {
+      "year": "1976",
+      "title": "A Complexity Measure",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1109/TSE.1976.233837"
+    },
+    {
+      "year": "2006",
+      "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1111/j.1467-9280.2006.01693.x"
+    },
+    {
+      "year": "2008",
+      "title": "What's Wrong with Risk Matrices?",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1111/j.1539-6924.2008.01030.x"
+    },
+    {
+      "year": "1977",
+      "title": "Fast Pattern Matching in Strings",
+      "repos": "central-docs, freeride/handcrafted-cpp",
+      "doi": "10.1137/0206024"
+    },
+    {
+      "year": "2005",
+      "title": "Use of relative code churn measures to predict system defect density",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1145/1062455.1062514"
+    },
+    {
+      "year": "2008",
+      "title": "Robust defenses for cross-site request forgery",
+      "repos": "toy-project/settlebook",
+      "doi": "10.1145/1455770.1455782"
+    },
+    {
+      "year": "1959",
+      "title": "Critical-path planning and scheduling",
+      "repos": "central-docs",
+      "doi": "10.1145/1460299.1460318"
+    },
+    {
+      "year": "2010",
+      "title": "Testing metrics for password creation policies by attacking large sets of revealed passwords",
+      "repos": "toy-project/settlebook",
+      "doi": "10.1145/1866307.1866327"
+    },
+    {
+      "year": "2010",
+      "title": "An experimental study of home gateway characteristics",
+      "repos": "toy-project/settlebook",
+      "doi": "10.1145/1879141.1879174"
+    },
+    {
+      "year": "2012",
+      "title": "The most dangerous code in the world: validating SSL certificates in non-browser software",
+      "repos": "toy-project/settlebook",
+      "doi": "10.1145/2382196.2382204"
+    },
+    {
+      "year": "2014",
+      "title": "Coverage is not strongly correlated with test suite effectiveness",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1145/2568225.2568271"
+    },
+    {
+      "year": "2015",
+      "title": "Certified symbolic management of financial multi-party contracts",
+      "repos": "central-docs",
+      "doi": "10.1145/2784731.2784747"
+    },
+    {
+      "year": "2016",
+      "title": "Usage, costs, and benefits of continuous integration in open-source projects",
+      "repos": "central-docs",
+      "doi": "10.1145/2970276.2970358"
+    },
+    {
+      "year": "2018",
+      "title": "Modern Code Review: A Case Study at Google",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1145/3183519.3183525"
+    },
+    {
+      "year": "2021",
+      "title": "The SPACE of Developer Productivity",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1145/3453928"
+    },
+    {
+      "year": "2023",
+      "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1145/3544548.3580919"
+    },
+    {
+      "year": "1972",
+      "title": "On the criteria to be used in decomposing systems into modules",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1145/361598.361623"
+    },
+    {
+      "year": "2026",
+      "title": "Collaborative LLM Agents for End-to-End Software Development",
+      "repos": "central-docs",
+      "doi": "10.1145/3774905.3793914"
+    },
+    {
+      "year": "1986",
+      "title": "The British Nationality Act as a logic program",
+      "repos": "central-docs",
+      "doi": "10.1145/5689.5920"
+    },
+    {
+      "year": "1987",
+      "title": "Keynote address — Data abstraction and hierarchy",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1145/62139.62141"
+    },
+    {
+      "year": "1974",
+      "title": "Structured design",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1147/sj.132.0115"
+    },
+    {
+      "year": "1988",
+      "title": "Cognitive Load During Problem Solving: Effects on Learning",
+      "repos": "central-docs, github-gardenning",
+      "doi": "10.1207/s15516709cog1202_4"
+    },
+    {
+      "year": "2017",
+      "title": "Password Creation in the Presence of Blacklists",
+      "repos": "toy-project/settlebook",
+      "doi": "10.14722/usec.2017.23043"
+    },
+    {
+      "year": "2020",
+      "title": "Cracking the Code: Girls' and Women's Education in STEM / OECD Report",
+      "repos": "central-docs",
+      "doi": "10.1787/3afe6ba5-en"
+    },
+    {
+      "year": "1993",
+      "title": "Distribution-free Calculation of the Standard Error of Chain Ladder Reserve Estimates",
+      "repos": "central-docs",
+      "doi": "10.2143/AST.23.2.2005092"
+    },
+    {
+      "year": "2026",
+      "title": "Toward Scalable LLM-Based Multi-Agent Collaboration: A Dynamic Task Graph Approach with Asynchronous Parallel Execution",
+      "repos": "central-docs, coralstay-software-factory",
+      "doi": "10.3390/electronics15112475"
+    }
+  ],
+  "standard_dois": [
+    {
+      "year": "1969",
+      "title": "ASCII format for network interchange (RFC 20)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.17487/RFC0020"
+    },
+    {
+      "year": "2008",
+      "title": "Internet X.509 Public Key Infrastructure Certificate and CRL Profile (RFC 5280)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.17487/RFC5280"
+    },
+    {
+      "year": "2011",
+      "title": "TOTP: Time-Based One-Time Password Algorithm (RFC 6238)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.17487/RFC6238"
+    },
+    {
+      "year": "2012",
+      "title": "The OAuth 2.0 Authorization Framework (RFC 6749)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.17487/RFC6749"
+    },
+    {
+      "year": "2018",
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3 (RFC 8446)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.17487/RFC8446"
+    },
+    {
+      "year": "2022",
+      "title": "Recommendations for Secure Use of TLS and DTLS (RFC 9325)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.17487/RFC9325"
+    },
+    {
+      "year": "2019",
+      "title": "Security Requirements for Cryptographic Modules (NIST FIPS 140-3)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.FIPS.140-3"
+    },
+    {
+      "year": "2022",
+      "title": "Personal Identity Verification (PIV) of Federal Employees and Contractors (NIST FIPS 201-3)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.FIPS.201-3"
+    },
+    {
+      "year": "2017",
+      "title": "An Introduction to Privacy Engineering and Risk Management in Federal Systems (NIST IR 8062)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.IR.8062"
+    },
+    {
+      "year": "2019",
+      "title": "Transitioning the Use of Cryptographic Algorithms and Key Lengths (NIST SP 800-131Ar2)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-131Ar2"
+    },
+    {
+      "year": "2010",
+      "title": "Recommendation for Password-Based Key Derivation (NIST SP 800-132)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-132"
+    },
+    {
+      "year": "2023",
+      "title": "Guidelines for Derived Personal Identity Verification (PIV) Credentials (NIST SP 800-157r1)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-157r1.ipd"
+    },
+    {
+      "year": "2018",
+      "title": "Risk Management Framework for Information Systems and Organizations (NIST SP 800-37r2)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-37r2"
+    },
+    {
+      "year": "2007",
+      "title": "Recommendation for Block Cipher Modes of Operation: GCM (NIST SP 800-38D)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-38D"
+    },
+    {
+      "year": "2011",
+      "title": "Managing Information Security Risk (NIST SP 800-39)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-39"
+    },
+    {
+      "year": "2019",
+      "title": "Guidelines for the Selection, Configuration, and Use of TLS Implementations (NIST SP 800-52r2)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-52r2"
+    },
+    {
+      "year": "2020",
+      "title": "Security and Privacy Controls for Information Systems and Organizations (NIST SP 800-53r5)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-53r5"
+    },
+    {
+      "year": "2020",
+      "title": "Recommendation for Key Management (NIST SP 800-57 Part 1 Rev 5)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-57pt1r5"
+    },
+    {
+      "year": "2025",
+      "title": "Digital Identity Guidelines Overview (NIST SP 800-63-4)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-63-4"
+    },
+    {
+      "year": "2025",
+      "title": "Digital Identity Guidelines: Enrollment and Identity Proofing (NIST SP 800-63A-4)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-63A-4"
+    },
+    {
+      "year": "2025",
+      "title": "Digital Identity Guidelines: Federation and Assertions (NIST SP 800-63C-4)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-63C-4"
+    },
+    {
+      "year": "2024",
+      "title": "Interfaces for Personal Identity Verification (NIST SP 800-73pt2-5)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-73pt2-5"
+    },
+    {
+      "year": "2025",
+      "title": "Guidelines for Media Sanitization (NIST SP 800-88r2)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-88r2"
+    },
+    {
+      "year": "2015",
+      "title": "Recommendation for Random Number Generation Using Deterministic RBGs (NIST SP 800-90Ar1)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-90Ar1"
+    },
+    {
+      "year": "2018",
+      "title": "Recommendation for the Entropy Sources Used for Random Bit Generation (NIST SP 800-90B)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-90B"
+    },
+    {
+      "year": "2024",
+      "title": "Recommendation for Random Bit Generator (RBG) Constructions (NIST SP 800-90C)",
+      "repos": "toy-project/settlebook",
+      "doi": "10.6028/NIST.SP.800-90C.4pd"
+    }
+  ],
+  "venue_urls": [
+    {
+      "repos": "toy-project/settlebook",
+      "url": "http://ieeexplore.ieee.org/iel5/6233637/6234400/06234434.pdf"
+    },
+    {
+      "repos": "toy-project/settlebook",
+      "url": "https://dl.acm.org/doi/10.1145/2976749.2978363"
+    },
+    {
+      "repos": "toy-project/settlebook",
+      "url": "https://dl.acm.org/doi/10.1145/3149371"
+    },
+    {
+      "repos": "toy-project/settlebook",
+      "url": "https://dl.acm.org/doi/10.1145/3274808.3274816"
+    },
+    {
+      "repos": "toy-project/settlebook",
+      "url": "https://dl.acm.org/doi/10.1145/3507920"
+    },
+    {
+      "repos": "central-docs",
+      "url": "https://dl.acm.org/doi/10.1145/3744916.3773202"
+    },
+    {
+      "repos": "central-docs, freeride/handcrafted-cpp",
+      "url": "https://dl.acm.org/doi/10.5555/1109557.1109622"
+    },
+    {
+      "repos": "toy-project/settlebook",
+      "url": "https://dl.acm.org/doi/10.5555/1251440.1251447"
+    },
+    {
+      "repos": "central-docs",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3796507"
+    },
+    {
+      "repos": "central-docs, coralstay-software-factory",
+      "url": "https://ieeexplore.ieee.org/document/11343819/"
+    },
+    {
+      "repos": "toy-project/settlebook",
+      "url": "https://ieeexplore.ieee.org/document/1659158/"
+    },
+    {
+      "repos": "central-docs",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-2005-12.pdf"
+    },
+    {
+      "repos": "central-docs",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/contracts-icfp.pdf"
+    },
+    {
+      "repos": "central-docs, freeride/handcrafted-cpp",
+      "url": "https://www.usenix.org/conference/atc19/presentation/wang-xiang"
+    },
+    {
+      "repos": "toy-project/settlebook",
+      "url": "https://www.usenix.org/conference/usenixsecurity18/presentation/lyastani"
+    }
+  ]
+}

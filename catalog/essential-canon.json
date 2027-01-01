@@ -571,7 +571,7 @@
       "ec_id": "EC-11",
       "pillar_id": "P2",
       "title": "Sandlock: Confining AI Agent Code with Unprivileged Linux Primitives",
-      "authors": "Sandlock Authors (2026)",
+      "authors": "Cong Wang, Yusheng Zheng",
       "year": 2026,
       "venue": "arXiv preprint (cs.CR / cs.OS)",
       "identifier": "arXiv:2605.26298",
@@ -755,7 +755,7 @@
       "ec_id": "EC-15",
       "pillar_id": "P3",
       "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
-      "authors": "Thibaud Gloaguen, Niels Mündler, Mark Niklas Müller, Veselin Raychev, Martin Vechev",
+      "authors": "Thibaud Gloaguen, Niels Mündler-Sasahara, Mark Niklas Müller, Veselin Raychev, Martin Vechev",
       "year": 2026,
       "venue": "arXiv preprint (CoRR)",
       "identifier": "arXiv:2602.11988",
@@ -803,7 +803,7 @@
       "ec_id": "EC-16",
       "pillar_id": "P3",
       "title": "One Goal, Many Commands: Characterizing Denylist Fragility in AI Agents",
-      "authors": "ShellSieve Authors (2026)",
+      "authors": "Chuyang Chen, Zhiqiang Lin",
       "year": 2026,
       "venue": "arXiv preprint (cs.CR / cs.AI)",
       "identifier": "arXiv:2606.15549",
@@ -1075,7 +1075,7 @@
       "ec_id": "EC-22",
       "pillar_id": "P4",
       "title": "Evaluating Classical Software Process Models as Coordination Mechanisms for LLM-Based Software Generation",
-      "authors": "Process-Model Coordination Authors (2025)",
+      "authors": "Duc Minh Ha, Phu Trac Kien, Tho Quan, Anh Nguyen-Duc",
       "year": 2025,
       "venue": "arXiv preprint (cs.SE)",
       "identifier": "arXiv:2509.13942",
@@ -1826,7 +1826,7 @@
           "path": "collector/trajectory_extractors.py",
           "lines": "L89",
           "symbol": "load_existing_trajectory_events",
-          "url": "https://github.com/coralstay/central-docs-collector/blob/main/collector/trajectory_extractors.py#L89"
+          "url": "https://github.com/coralstay/central-docs-collector/blob/main/collector/trajectory_extractors.py#L81-L89"
         }
       ],
       "code_evidence_ko": "다중 턴 성능 저하 재현 벤치마크는 없으나 장수 대화를 억제하는 반증 근거로 쓰이며, 프로세스 회수(AgentSpawner)·외부 체크포인트(session-checkpoints)·압축 전 백업(pre_compact_backup)으로 완화."
@@ -1875,7 +1875,7 @@
       "ec_id": "EC-40",
       "pillar_id": "P7",
       "title": "Don't Break the Cache: An Evaluation of Prompt Caching for Long-Horizon Agentic Tasks",
-      "authors": "Prompt-Caching Evaluation Authors (2026)",
+      "authors": "Elias Lumer, Faheem Nizar, Akshaya Jangiti, Kevin Frank, Anmol Gulati, Mandar Phadate, Vamse Kumar Subbiah",
       "year": 2026,
       "venue": "arXiv preprint (cs.SE / cs.CL)",
       "identifier": "arXiv:2601.06007",
@@ -2106,7 +2106,7 @@
           "path": "refactoring_mechanical/preflight.py",
           "lines": "L361-L428",
           "symbol": "_compute_readiness_grade (리팩토링 준비도 게이트)",
-          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/preflight.py#L361-L428"
+          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/preflight.py#L356-L428"
         },
         {
           "repo": "coralstay/workspace-audit",
@@ -2146,7 +2146,7 @@
           "path": "backend/settlebook-api/src/test/java/com/settlebook/api/ArchitectureBoundaryTest.java",
           "lines": "L88",
           "symbol": "ArchitectureBoundaryTest",
-          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/test/java/com/settlebook/api/ArchitectureBoundaryTest.java#L88"
+          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/test/java/com/settlebook/api/ArchitectureBoundaryTest.java#L124"
         },
         {
           "repo": "coralstay/settlebook",
@@ -2282,7 +2282,7 @@
           "path": "refactoring_mechanical/verifier.py",
           "lines": "L168-L203",
           "symbol": "verify_refactoring",
-          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/verifier.py#L168-L203"
+          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/verifier.py#L173-L203"
         }
       ],
       "code_evidence_ko": "외부 대형 언어 모델 조언자 JSON의 전략 선택을 결정론적 선행조건으로 검증하고 전후 테스트를 비교할 뿐, 통합 개발 환경 네이티브 추상 구문 트리 기반 자동 메서드 추출(ExtractMethod)은 미구현."
@@ -2314,7 +2314,7 @@
           "path": "refactoring_mechanical/preflight.py",
           "lines": "L361-L428",
           "symbol": "_compute_readiness_grade / assess_readiness",
-          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/preflight.py#L361-L428"
+          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/preflight.py#L356-L428"
         },
         {
           "repo": "coralstay/refactoring-mechanical",
@@ -2322,7 +2322,7 @@
           "path": "refactoring_mechanical/session.py",
           "lines": "L176-L288",
           "symbol": "require_preflight_ready / require_scan_sealed",
-          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/session.py#L176-L288"
+          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/session.py#L158-L288"
         }
       ],
       "code_evidence_ko": "수동 치실 리팩토링 실증 조사 논문으로 직접 구현 알고리즘은 없으며, refactoring-mechanical의 0~4단계 순서·L0~L3 준비도 강제 게이트의 배경 근거로 연결됨."
@@ -2506,7 +2506,7 @@
           "path": "daemon/daemon_hist.h",
           "lines": "L40-L75",
           "symbol": "kray_hist_quantile_us (p50/p95/p99/p999)",
-          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/daemon/daemon_hist.h#L40-L75"
+          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/daemon/daemon_hist.h#L37-L75"
         },
         {
           "repo": "coralstay/canary-rollout-lab",
@@ -2514,7 +2514,7 @@
           "path": "engine/canary_rollout.py",
           "lines": "L364-L384",
           "symbol": "_is_isolated_cold_start_tail / evaluate_canary_health(L387)",
-          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/canary_rollout.py#L364-L384"
+          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/canary_rollout.py#L365-L393"
         }
       ],
       "code_evidence_ko": "커널 내 log2 지연 히스토그램·p99/p99.9 백분위수·꼬리 스파이크 선별(kray)과 카나리 p95 판정(canary-rollout-lab)을 구현했으나, 논문의 완화 기법인 헤지 요청(Hedged Requests)이나 연계 요청은 미구현."
@@ -2546,7 +2546,7 @@
           "path": "progs/tracer_l2_xdp.bpf.c",
           "lines": "L136-L352",
           "symbol": "SEC(\"xdp\") xdp_ingress_filter",
-          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/progs/tracer_l2_xdp.bpf.c#L136-L352"
+          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/progs/tracer_l2_xdp.bpf.c#L20-L77"
         },
         {
           "repo": "coralstay/ebpf-wire-to-code-tracer",
@@ -2554,7 +2554,7 @@
           "path": "daemon/tracer_daemon.c",
           "lines": "L643-L662",
           "symbol": "bpf_program__attach_xdp / bpf_xdp_attach",
-          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/daemon/tracer_daemon.c#L643-L662"
+          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/daemon/daemon_attach.c#L138-L195"
         }
       ],
       "code_evidence_ko": "리눅스 커널 SEC(\"xdp\") BPF CO-RE 프로그램이 드라이버 수신 경계에서 L2~L4 헤더를 직접 파싱·타임스탬핑하며 XDP_PASS 수동 계측 전용으로 부착·해제까지 직접 구현."
@@ -2586,7 +2586,7 @@
           "path": "progs/tracer_l2_xdp.bpf.c",
           "lines": "L136",
           "symbol": "xdp_ingress_filter",
-          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/progs/tracer_l2_xdp.bpf.c#L136"
+          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/progs/tracer_l2_xdp.bpf.c#L20-L77"
         },
         {
           "repo": "coralstay/ebpf-wire-to-code-tracer",
@@ -2594,7 +2594,7 @@
           "path": "progs/tracer_l7_uprobe.bpf.c",
           "lines": "L20-L163",
           "symbol": "trace_uprobe_entry / trace_uprobe_return(L165)",
-          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/progs/tracer_l7_uprobe.bpf.c#L20-L163"
+          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/progs/tracer_l7_uprobe.bpf.c#L18-L78"
         },
         {
           "repo": "coralstay/ebpf-wire-to-code-tracer",
@@ -2634,7 +2634,7 @@
           "path": "engine/canary_rollout.py",
           "lines": "L387-L536",
           "symbol": "evaluate_canary_health",
-          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/canary_rollout.py#L387-L536"
+          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/canary_rollout.py#L396-L541"
         },
         {
           "repo": "coralstay/canary-rollout-lab",
@@ -2642,7 +2642,7 @@
           "path": "engine/canary_rollout.py",
           "lines": "L910",
           "symbol": "RolloutController (start/observe/advance/rollback)",
-          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/canary_rollout.py#L910"
+          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/canary_rollout.py#L908"
         }
       ],
       "code_evidence_ko": "Google Cloud Run v2 단일 서비스 점진적 전환(1→5→25→50→100%)·자동 롤백 상태 머신을 구현했으나, Gandalf의 다중 롤아웃 시공간 결함 상관 대신 고정 산술·휴리스틱 임계치만 사용."
@@ -2674,7 +2674,7 @@
           "path": "engine/canary_rollout.py",
           "lines": "L387-L536",
           "symbol": "evaluate_canary_health (SRM 0줄; min_canary_requests=15)",
-          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/canary_rollout.py#L387-L536"
+          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/canary_rollout.py#L396-L541"
         }
       ],
       "code_evidence_ko": "canary-rollout-lab 전체에 표본 비율 불일치(SRM) 카이제곱 검정은 0줄로 전혀 미구현이며, 최소 표본 수(15건) 미달 시 INCONCLUSIVE 반환과 단순 오류율·p95 비교만 수행하는 향후 보강 대조 원전."
@@ -2703,26 +2703,26 @@
         {
           "repo": "coralstay/settlebook",
           "slug": "settlebook",
-          "path": "backend/settlebook-api/src/main/java/com/settlebook/api/tenancy/TenantTransactionExecutor.java",
+          "path": "backend/settlebook-api/src/main/java/com/settlebook/api/tenancy/infra/JdbcTenantTransactionExecutor.java",
           "lines": "L43-L59",
           "symbol": "READ COMMITTED + ISOLATION_REPEATABLE_READ + acquireAdvisoryXactLock(L104)",
-          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/tenancy/TenantTransactionExecutor.java#L43-L59"
+          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/tenancy/infra/JdbcTenantTransactionExecutor.java#L84-L95"
         },
         {
           "repo": "coralstay/settlebook",
           "slug": "settlebook",
-          "path": "backend/settlebook-api/src/main/java/com/settlebook/api/ingestion/DeliveryEventIngestionRepository.java",
+          "path": "backend/settlebook-api/src/main/java/com/settlebook/api/ingestion/infra/DeliveryEventIngestionRepository.java",
           "lines": "L64",
           "symbol": ".forNoKeyUpdate()",
-          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/ingestion/DeliveryEventIngestionRepository.java#L64"
+          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/ingestion/infra/DeliveryEventIngestionRepository.java#L110-L113"
         },
         {
           "repo": "coralstay/settlebook",
           "slug": "settlebook",
-          "path": "backend/settlebook-api/src/main/java/com/settlebook/api/reconciliation/ReconciliationService.java",
+          "path": "backend/settlebook-api/src/main/java/com/settlebook/api/reconciliation/application/ReconciliationService.java",
           "lines": "L60",
           "symbol": "executeAsTenantRepeatableRead",
-          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/reconciliation/ReconciliationService.java#L60"
+          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/reconciliation/application/ReconciliationService.java#L68-L71"
         },
         {
           "repo": "coralstay/settlebook",
@@ -2823,10 +2823,10 @@
         {
           "repo": "coralstay/settlebook",
           "slug": "settlebook",
-          "path": "backend/settlebook-api/src/main/java/com/settlebook/api/settlement/engine/SettlementCalculationResult.java",
+          "path": "backend/settlebook-api/src/main/java/com/settlebook/api/settlement/domain/engine/SettlementCalculationResult.java",
           "lines": "L104-L120",
           "symbol": "LedgerDraft.reverse()",
-          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/settlement/engine/SettlementCalculationResult.java#L104-L120"
+          "url": "https://github.com/coralstay/settlebook/blob/main/backend/settlebook-api/src/main/java/com/settlebook/api/settlement/domain/engine/SettlementCalculationResult.java#L101-L114"
         }
       ],
       "code_evidence_ko": "settlebook이 PostgreSQL BEFORE UPDATE/DELETE 불변 트리거·커밋 시점 차변=대변 지연 제약·LedgerDraft.reverse() 역분개로 추가 전용 불변 복식부기 원장을 프로덕션과 DB 커널에 직접 구현."
@@ -2858,7 +2858,7 @@
           "path": "refactoring_mechanical/pg_engine.py",
           "lines": "L259-L286",
           "symbol": "analyze_pg_sql_file (PG-01~10) / run_pg_catalog_verification(L610)",
-          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/pg_engine.py#L259-L286"
+          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/pg_engine.py#L245-L282"
         },
         {
           "repo": "coralstay/refactoring-mechanical",
@@ -2866,7 +2866,7 @@
           "path": "refactoring_mechanical/session.py",
           "lines": "L333-L364",
           "symbol": "enforce_pg_release_order",
-          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/session.py#L333-L364"
+          "url": "https://github.com/coralstay/refactoring-mechanical/blob/main/refactoring_mechanical/session.py#L324-L374"
         },
         {
           "repo": "coralstay/canary-rollout-lab",
@@ -2874,7 +2874,7 @@
           "path": "engine/sql_migration_guard.py",
           "lines": "L143-L200",
           "symbol": "scan_sql_text / check_flyway_future_tolerant",
-          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/sql_migration_guard.py#L143-L200"
+          "url": "https://github.com/coralstay/canary-rollout-lab/blob/main/engine/sql_migration_guard.py#L136-L200"
         }
       ],
       "code_evidence_ko": "파괴적 DDL 정적 차단(PG-01~10)·expand→migrate→contract 3릴리스 순서 강제·pg_class.relfilenode 불변 검증·Flyway future 검사를 구현했으나, 애플리케이션 코드의 자동 동시 재작성은 수행하지 않음."
@@ -2954,7 +2954,7 @@
           "path": "scripts/eval_flow_benchmark.py",
           "lines": "L190-L343",
           "symbol": "compute_table_score / compute_formula_score / evaluate_pair",
-          "url": "https://github.com/coralstay/pdf-flow-markdown/blob/main/scripts/eval_flow_benchmark.py#L190-L343"
+          "url": "https://github.com/coralstay/pdf-flow-markdown/blob/main/scripts/eval_flow_benchmark.py#L197-L343"
         },
         {
           "repo": "coralstay/handcrafted-python",
@@ -3042,7 +3042,7 @@
           "path": "docsync_core/doc_matrix.py",
           "lines": "L117-L166",
           "symbol": "_check_markdown_authored / verify_document_matrix(L261)",
-          "url": "https://github.com/coralstay/docsync/blob/main/docsync_core/doc_matrix.py#L117-L166"
+          "url": "https://github.com/coralstay/docsync/blob/main/docsync_core/doc_matrix.py#L120-L166"
         },
         {
           "repo": "coralstay/docsync",
@@ -3082,7 +3082,7 @@
           "path": "source_header_core/rules/freshness_rules.py",
           "lines": "L31-L49",
           "symbol": "rule_updated_date_freshness (B8)",
-          "url": "https://github.com/coralstay/source-header/blob/main/source_header_core/rules/freshness_rules.py#L31-L49"
+          "url": "https://github.com/coralstay/source-header/blob/main/source_header_core/rules/freshness_rules.py#L33-L50"
         },
         {
           "repo": "coralstay/source-header",
@@ -3090,7 +3090,7 @@
           "path": "source_header_core/rules/comment_rules.py",
           "lines": "L70-L147",
           "symbol": "rule_sections (Q001) / rule_note_markers (N001)",
-          "url": "https://github.com/coralstay/source-header/blob/main/source_header_core/rules/comment_rules.py#L70-L147"
+          "url": "https://github.com/coralstay/source-header/blob/main/source_header_core/rules/comment_rules.py#L68-L147"
         }
       ],
       "code_evidence_ko": "커밋 전 --staged 시점에 YAML updated_date 갱신(B8)·4절 순서(Q001)·하단 노트 번호 일치(N001)만 구조 검사하며, 딥러닝 기반 코드 diff 대 주석 의미 불일치 탐지는 미구현."
@@ -3122,7 +3122,7 @@
           "path": "Sources/EnclaveSSHQueueCore/BlastRadiusAnalyzer.swift",
           "lines": "L377-L450",
           "symbol": "analyze / extractModifiedSymbols(L472) / computeReferencesFromBlobs(L632)",
-          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/BlastRadiusAnalyzer.swift#L377-L450"
+          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/BlastRadiusAnalyzer.swift#L86-L163"
         },
         {
           "repo": "coralstay/enclave-ssh-queue",
@@ -3130,15 +3130,15 @@
           "path": "Sources/EnclaveSSHQueueCore/DiffViewerLauncher.swift",
           "lines": "L77",
           "symbol": "DiffPreviewPayload / DiffViewerLauncher(L178)",
-          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/DiffViewerLauncher.swift#L77"
+          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/DiffViewerLauncher.swift#L76-L86"
         },
         {
           "repo": "coralstay/enclave-ssh-queue",
           "slug": "enclave-ssh-queue",
-          "path": "Sources/EnclaveSSHQueueCLI/DiffInspectorSheet.swift",
+          "path": "Sources/EnclaveSSHQueueCLI/QueuePopoverBlastSection.swift",
           "lines": "L1",
           "symbol": "내장 Diff 시트",
-          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCLI/DiffInspectorSheet.swift#L1"
+          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCLI/QueuePopoverBlastSection.swift#L1"
         }
       ],
       "code_evidence_ko": "불변 Git 블롭 기반 수정 심볼 추출·1-depth 참조 파일 역추적(BlastRadiusAnalyzer)과 내장 Diff 뷰어(DiffViewerLauncher)를 Swift 프로덕션 코드로 구현(동적 리플렉션·외부 저장소 호출은 정적 분석 한계)."
@@ -3170,7 +3170,7 @@
           "path": "Sources/EnclaveSSHQueueCore/ApprovalSlicePolicy.swift",
           "lines": "L175-L180",
           "symbol": "recommendedMinModifiedFiles=3, defaultMaxModifiedFiles=5 / evaluate(L306) / suggestSplitPlan(L436)",
-          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/ApprovalSlicePolicy.swift#L175-L180"
+          "url": "https://github.com/coralstay/enclave-ssh-queue/blob/main/Sources/EnclaveSSHQueueCore/ApprovalSlicePolicy.swift#L106-L165"
         },
         {
           "repo": "coralstay/enclave-ssh-queue",
@@ -3218,7 +3218,7 @@
           "path": "scripts/sync_github_governance.py",
           "lines": "L110-L119",
           "symbol": "copilot_code_review 규칙 직렬화",
-          "url": "https://github.com/coralstay/.github/blob/main/scripts/sync_github_governance.py#L110-L119"
+          "url": "https://github.com/coralstay/.github/blob/main/scripts/sync_github_governance.py#L131-L140"
         }
       ],
       "code_evidence_ko": "SWR-Bench 평가 하네스 코드는 0줄이며, .github 규칙 집합에서 Copilot 리뷰를 초안 1회(review_on_push=false)로 제한하고 fallback_policy를 JSON/ADR에 선언한 대조 근거(런타임 집행 미포함)."
@@ -3314,7 +3314,7 @@
           "path": "scripts/package_release.py",
           "lines": "L128-L145",
           "symbol": "_normalize_tarinfo (uid=0/gid=0, 경로 정렬; mtime 미고정)",
-          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/scripts/package_release.py#L128-L145"
+          "url": "https://github.com/coralstay/ebpf-wire-to-code-tracer/blob/main/scripts/package_release.py#L130-L145"
         },
         {
           "repo": "coralstay/docsync",

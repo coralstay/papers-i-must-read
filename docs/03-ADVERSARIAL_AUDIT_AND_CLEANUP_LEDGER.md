@@ -176,7 +176,7 @@ v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기했다.
 | 39 | [`dev-tools/refactoring-mechanical`](https://github.com/coralstay/refactoring-mechanical) | 공통 | 행위 100% 보존 기계적 리팩토링 순서 강제·PostgreSQL 3-릴리스 락 안전 마이그레이션 |
 | 40 | [`dev-tools/refactoring-domain`](https://github.com/coralstay/refactoring-domain) | 공통 | 반례 주도 이중 진화 루프, 비결정성 5요소 정적 검사, 시드 차분 오라클 |
 | 41 | [`toy-project/pdf-flow-markdown`](https://github.com/coralstay/pdf-flow-markdown) | 결과물 | `PDF` 사람 기준 읽기 흐름(`Reading Flow`) 보존 중간 표현(`flow.ir.v1`) 및 `OmniDocBench` 평가 |
-| 42 | [`central-docs`](https://github.com/coralstay/central-docs) | 공통 | 실험 프롬프트 시계열(5,217건 · 63세션), 소프트웨어 공학 의사결정 기록(995건), 보유 도서 234권 서지 검증 중앙 아카이브 *(원격 공개)* |
+| 42 | `central-docs` *(비공개 아카이브, private — 링크 생략)* | 공통 | 실험 프롬프트 시계열(5,217건 · 63세션), 소프트웨어 공학 의사결정 기록(995건), 보유 도서 234권 서지 검증 중앙 아카이브 *(수집기 공개: [`central-docs-collector`](https://github.com/coralstay/central-docs-collector))* |
 | 43 | [`github-gardenning`](https://github.com/coralstay/github-gardenning) | 공통 | 다중 저장소 읽기 전용 관측, 3x3 운영 매트릭스, 프롬프트-코드 인과 분석 및 회귀 추적 관측 저장소 *(원격 공개)* |
 | 44 | [`Backlog.md`](https://github.com/coralstay/Backlog.md) *(포크)* | 공통 | 사람과 인공지능 에이전트 간 Git 기반 태스크·드래프트 인계 백로그 도구 포크 |
 | 45 | [`langgraph`](https://github.com/coralstay/langgraph) *(포크)* | 참조 | 상태 그래프 기반 내결함 에이전트 런타임(LangGraph) 비교·참조 포크 |
@@ -188,4 +188,4 @@ v1의 309KB·426KB 중복 덤프와 오염된 454건 복제본을 폐기했다.
 
 ## 관련 문서 바로가기
 
-- [대문 · 대립쌍 5선 · 72편 링크 지도](../README.md) · [72편 상세 · 코드 대조 (01)](01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론 · 기업 사례 (02)](02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [이론 · 가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [읽기 전략 가이드 (05)](05-READING_STRATEGY_AND_NOTES_GUIDE.md)
+- [대문 · 대립쌍 5선 · 72편 링크 지도](../README.md) · [72편 상세 · 코드 대조 (01)](01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론 · 기업 사례 (02)](02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [이론 · 가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [읽기 전략 (05)](05-READING_STRATEGY_AND_NOTES_GUIDE.md) · [이해·검증 근거 (06)](06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md) · [연구 지도 (07)](07-RESEARCH_DOMAINS_AND_SUBJECT_MAP.md) · [AI 투입 근거 (08)](08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md)

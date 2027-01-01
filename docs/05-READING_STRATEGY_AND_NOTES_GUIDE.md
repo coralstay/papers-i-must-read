@@ -12,7 +12,7 @@ updated_date: '2027-01-01'
 
 ## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
-- **[왜]**: 논문 `72`편(`~/githubs` 전체 인용 아이패드 확장판 `254`편 + 외부 `DOI` 원장 `91`건)을 앞에서부터 밑줄 그으며 요약하면 보상이 늦고 기존 직관이 깨지지 않아 독서가 중단된다. 읽는 과정 자체에서 예측 오차와 반증을 일으켜 기억을 갱신하고, 이 자산을 인간과 인공지능 에이전트 모두가 저잡음으로 활용하게 만드는 운영 가이드가 필요하다.
+- **[왜]**: 핵심 정본 `72`편을 포함한 전체 인용 `254`편(공개 `PDF` `222`편 + 공식 `DOI` 카드 `32`편)과 중복 제거 외부 `DOI` 원장 `81`건(총 `335`건)을 앞에서부터 밑줄 그으며 요약하면 보상이 늦고 기존 직관이 깨지지 않아 독서가 중단된다. 읽는 과정 자체에서 예측 오차와 반증을 일으켜 기억을 갱신하고, 이 자산을 인간과 인공지능 에이전트 모두가 저잡음으로 활용하게 만드는 운영 가이드가 필요하다.
 - **[동작]**: (1) 예측 오차·과교정 효과·대립쌍 대조·`30`분 반증 프로브로 구성된 `45`분 발견 루프; (2) 반증 습관이 있을 때 해설·결론을 열어 보며 진행해도 유효한 조건과 1차 근거; (3) 논문 · 프로그래밍 · 런타임 · 배포 서비스 `4`개 층위 연결 지도; (4) GoodNotes 벡터 `PDF` 템플릿과 인공지능 투입용 `Map, Not a Manual` 규칙을 정의한다.
 - **[확인]**: 자작 GoodNotes `PDF` 템플릿 생성 스크립트([`build_goodnotes_templates.py`](../scripts/build_goodnotes_templates.py))와 아이패드 전체 배포본 빌드 스크립트([`build_ipad_edition.py`](../scripts/build_ipad_edition.py)) 재현 실행, `docsync check . --strict`, `source-header lint --strict .` 통과로 확인한다.
 - **[한계]**: 이 전략은 `254`편 전수 통독 시간표가 아니다. `30`분 미니 프로브는 직관 점검과 반증 가설 발굴까지를 다루며, 학회 게재나 서비스 최종 도입용 통계 검증은 [이론·가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)의 통제 실험 절차로 분리한다.
@@ -58,11 +58,11 @@ updated_date: '2027-01-01'
 
 4. **30분 반증 프로브와 이중 필기 차단 (`43~45`분 + 선택 `30`분)**
 
-   `05` 칸에 "조건 X에서도 성립할까"라는 반증 질문 `1`줄을 적고 인지 갱신 체크박스(예측 수정 · 두 원리 합류 · 실험 의욕)를 표시한다. GoodNotes 필기를 다시 타이핑하지 말고, 평소에는 손글씨 1쪽으로 끝낸 뒤 큰 반전이 나온 `3~4`편 중 `1`편만 [`journal/`](../journal/INDEX.md)로 승격한다.
+   `05` 칸에 "조건 X에서도 성립할까"라는 반증 질문 `1`줄을 적고 인지 갱신 체크박스(예측 수정 · 두 원리 합류 · 30분 실험 의욕 · 2연속 무감흥)를 표시한다. GoodNotes 필기를 다시 타이핑하지 말고, 평소에는 손글씨 1쪽으로 끝낸 뒤 큰 반전이 나온 `3~4`편 중 `1`편만 [`journal/`](../journal/INDEX.md)로 승격한다.
 
 ---
 
-## 4. 바로 시작하는 추천 대립쌍 5선 + 확장 3선
+## 4. 바로 시작하는 추천 대립쌍 5선 + 확장 4선 (총 9선)
 
 단일 논문만 읽으면 성립 조건과 우연한 배경이 섞인다. 상반된 결론이나 `40`년 시차가 부딪히는 두 편을 나란히 읽을 때 경계 조건이 선명하게 분리된다.
 
@@ -72,7 +72,11 @@ updated_date: '2027-01-01'
 | **쌍 2. 문맥 초기화 대 프리픽스 캐시** | [`EC-38` 다중 턴 붕괴](https://arxiv.org/pdf/2505.06120) 대 [`EC-40` 프리픽스 캐시](https://arxiv.org/pdf/2601.06007) | 다중 턴 누적 평균 `-39%` 하락 vs 프리픽스 캐시 비용 `41~80%` 절감 | `H2` · 에이전트 문맥 |
 | **쌍 3. 추론 형식 위축 대 도구 압축** | [`EC-34` 자유 추론 손실](https://aclanthology.org/2024.emnlp-industry.91.pdf) 대 [`EC-36` 적정 도구 수](https://arxiv.org/pdf/2605.24660) | 추론 중 `JSON` 강제 시 큰 폭 하락 vs 평균 `~7`개 적응형 도구 선별 상승 | `H3` · 도구 설계 |
 | **쌍 4. 40년 고전 대 2025 실증** | [`EC-47` 자동화 역설](https://doi.org/10.1016/0005-1098%2883%2990046-8)·[`EC-48` 프로그램 이론](https://doi.org/10.1016/0165-6074%2885%2990032-8) 대 [`EC-43` METR](https://arxiv.org/pdf/2507.09089)·[`EC-18` Meta 변이](https://arxiv.org/pdf/2501.12862) | 1983~85 자동화 역설·이론 단절이 2025 숙련자 `+19%` 지연(체감 `-20%`)과 변이 수용 `73%`로 재현 | `H4` · 2층위·4층위 |
-| **쌍 5. 충돌 전용 대 불변 원장** | [`EC-13` 충돌 전용 소프트웨어](https://www.usenix.org/legacy/events/hotos03/tech/full_papers/candea/candea.pdf) + [`EC-61` 불변성 원전](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf) | `6~7`쪽 짧은 원전 2편으로 강제 재기동과 불변 복식부기 원장의 공통 원리 통합 | Stage 0 워밍업 |
+| **쌍 5 (고전 워밍업). 충돌 전용 대 불변 원장** | [`EC-13` 충돌 전용 소프트웨어](https://www.usenix.org/legacy/events/hotos03/tech/full_papers/candea/candea.pdf) + [`EC-61` 불변성 원전](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf) | `6~7`쪽 짧은 원전 2편으로 강제 재기동과 불변 복식부기 원장의 공통 원리 통합 | Stage 0 워밍업 |
+| **쌍 6 (확장). 자율 자기수정 대 결정론 검증기** | [`EC-17` 자기수정 한계](https://arxiv.org/pdf/2310.01798) 대 [`EC-14` AgentSpec](https://arxiv.org/pdf/2503.18666) | 외부 피드백 없는 자기수정 실패 vs 결정론적 규격 검증기 실행 제어 | `H1` · 에이전트 제어 |
+| **쌍 7 (확장). 추론-행동 루프 대 인터페이스 설계** | `ARX-06` ReAct (`156`) 대 [`EC-32` SWE-agent](https://arxiv.org/pdf/2405.15793) | 모델 프롬프트 추론-행동 루프 vs 에이전트-컴퓨터 인터페이스(`ACI`) 경계 설계 | `H3` · Stage 3B·3A |
+| **쌍 8 (확장). 다중 에이전트 협업 대 조정 비용** | [`EC-01` 확장 법칙](https://arxiv.org/pdf/2512.08296) 대 [`EC-02` MAST 실패 분류](https://arxiv.org/pdf/2503.13657) | 순차 작업에서 다중 에이전트 `-39%~-70%` 저하와 14종 실패 양상 교차 확인 | `H1` · 다중 에이전트 |
+| **쌍 9 (확장). 정제 교과서 학습 대 재귀 모델 붕괴** | `EX-15` Textbooks Are All You Need (`034`) 대 `CL-14` Model Collapse (`033`) | 원전 접지 고품질 교안의 소형 모델 도약 vs 근거 없는 재귀 생성의 분포 붕괴 | 기계 학습 · 08 원장 |
 
 ---
 
@@ -80,9 +84,9 @@ updated_date: '2027-01-01'
 
 이 아카이브는 인간이 아이패드에서 편하게 읽는 문서인 동시에, 인공지능 코딩 에이전트와 기계 학습(Machine Learning) 파이프라인에 공급하는 정제 지식 자산이다. 양측 학술 근거와 빅테크 사례는 [08 근거 원장](08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md)에 정리되어 있다.
 
-인간 독자에게는 쉬운 단문단과 GoodNotes 필기 시트([단편 세로 A4](../journal/templates/goodnotes-single-note-a4.pdf), [대립쌍 가로 A4](../journal/templates/goodnotes-clash-pair-a4-landscape.pdf), [마크다운 5블록](../journal/_TEMPLATE.md))를 제공한다. 반대로 인공지능 에이전트에는 수백 쪽 `PDF`를 한꺼번에 밀어 넣지 않고, 경량 지도(`README.md`)와 구조화 정본 `JSON`(`catalog/essential-canon.json`, `catalog/ipad-full-catalog.json`)을 통해 필요한 논문·코드·테스트 포인터만 저잡음으로 조회하게 분리한다.
+인간 독자에게는 쉬운 단문단과 GoodNotes 필기 시트 3종([단편 세로 A4](../journal/templates/goodnotes-single-note-a4.pdf), [대립쌍 가로 A4](../journal/templates/goodnotes-clash-pair-a4-landscape.pdf), [누적 읽기 트래커 A4](../journal/templates/goodnotes-reading-tracker-a4.pdf), [마크다운 5블록](../journal/_TEMPLATE.md))을 제공한다. 반대로 인공지능 에이전트에는 수백 쪽 `PDF`를 한꺼번에 밀어 넣지 않고, 경량 지도(`README.md`)와 구조화 정본 `JSON`(`catalog/essential-canon.json`, `catalog/ipad-full-catalog.json`, `catalog/external-doi-ledger.json`)을 통해 필요한 논문·코드·테스트 포인터만 저잡음으로 조회하게 분리한다.
 
-- **운영 배분과 전환 기준**: 호기심 탐구 `70%` 대 고정 연구 질문 원고 선별 `30%`. `2`회 연속 인지 갱신 `3`항목(예측 수정 · 원리 합류 · 실험 의욕)이 모두 `0`건이면 해당 하위 주제는 즉시 건너뛰고 다른 대립쌍으로 전환한다.
+- **운영 배분과 전환 기준**: 호기심 탐구 `70%` 대 고정 연구 질문 원고 선별 `30%`. `2`회 연속 인지 갱신 `3`항목(예측 수정 · 두 원리 합류 · 30분 실험 의욕)이 모두 `0`건이면 해당 하위 주제는 즉시 건너뛰고 다른 대립쌍으로 전환한다.
 - **템플릿 · 아이패드 배포본 재생성**:
 
 ```bash
@@ -94,4 +98,4 @@ python3 scripts/build_ipad_edition.py --check
 
 ## 관련 문서 바로가기
 
-- [대문 · 72편 링크 지도](../README.md) · [교안 AI 투입 양측 근거 (08)](08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md) · [GoodNotes 기록 서재 (`journal/`)](../journal/INDEX.md) · [72편 상세 · 코드 대조 (01)](01-ESSENTIAL_CANON_TOP_TIER.md) · [이론 · 가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md)
+- [대문 · 72편 링크 지도](../README.md) · [72편 상세 · 코드 대조 (01)](01-ESSENTIAL_CANON_TOP_TIER.md) · [방법론 · 사례 (02)](02-SE_METHODOLOGIES_AND_INDUSTRY_PLAYBOOK.md) · [적대적 감사 (03)](03-ADVERSARIAL_AUDIT_AND_CLEANUP_LEDGER.md) · [이론 · 가설 (04)](04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [이해·검증 근거 (06)](06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md) · [연구 지도 (07)](07-RESEARCH_DOMAINS_AND_SUBJECT_MAP.md) · [AI 투입 근거 (08)](08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md) · [서재 (`journal/`)](../journal/INDEX.md)

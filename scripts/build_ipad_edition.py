@@ -6,14 +6,15 @@
 # license: AGPL-3.0-only
 # status: draft
 # created_date: '2027-01-01'
-# updated_date: '2027-01-01'
+# updated_date: '2027-01-02'
 # ---
-# [왜] ~/githubs 자체 저장소에서 인용된 모든 학술 문헌(254편 고유 논문·카드 + 외부 DOI 원장 91건)을
+# [왜] ~/githubs 자체 저장소에서 인용된 모든 학술 문헌(254편 고유 논문·카드 + 중복 제거 외부 DOI 원장 81건)을
 #   중복 없이 아이패드 GoodNotes 배포본과 인공지능 투입용 정본 JSON으로 일치시켜 재현 생성하는
 #   단일 파이프라인이 필요하다.
-# [동작] catalog/ipad-full-catalog.json과 docs/01~08 마크다운 정본을 입력으로 받아 pandoc과
-#   Headless Chrome(--print-to-pdf)으로 통합 로드맵 PDF, 심화 사전 PDF 7권, 7권 Stage GoodNotes
-#   필기 워크북(254쪽 개별 시트)을 결정론적으로 렌더링하고 manifest.json과 무결성을 검증한다.
+# [동작] catalog/ipad-full-catalog.json, catalog/external-doi-ledger.json과 docs/01~08 마크다운 정본을 입력으로 받아
+#   pandoc과 Headless Chrome(--print-to-pdf)으로 통합 로드맵 PDF, 심화 사전·외부 DOI 원장 PDF 8권,
+#   GoodNotes 템플릿 3종, 7권 Stage GoodNotes 필기 워크북(254쪽 개별 시트)을 결정론적으로 렌더링하고
+#   manifest.json과 무결성을 검증한다.
 # [확인] --check(및 --verify-hash) 모드로 중복 0건·구 폴더 번호 0건·Stage 순번 정합성·실물 PDF
 #   SHA-256 일치를 확인하고, --build 후 pdfinfo 쪽수 일치와 source-header lint --strict로 검증한다.
 # [한계] PDF 렌더링에는 로컬 macOS의 Google Chrome(또는 Chromium)과 pandoc, pdfinfo가 필요하며
@@ -27,6 +28,7 @@ import argparse
 import hashlib
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -37,8 +39,12 @@ from pathlib import Path
 
 REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CATALOG_PATH = REPOSITORY_ROOT / "catalog" / "ipad-full-catalog.json"
+DEFAULT_EXTERNAL_LEDGER_PATH = REPOSITORY_ROOT / "catalog" / "external-doi-ledger.json"
 DEFAULT_IPAD_DIRECTORY = Path(
-    "/Users/flynn_macpro/Desktop/01_아이패드_전송용_PDF/01_논문_254편_및_필기워크북"
+    os.environ.get(
+        "IPAD_OUTPUT_DIR",
+        str(Path.home() / "Desktop" / "01_아이패드_전송용_PDF" / "01_논문_254편_및_필기워크북"),
+    )
 )
 CHROME_CANDIDATES = (
     Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"),
@@ -58,6 +64,132 @@ REFERENCE_PDF_SPECS = (
 )
 
 ROWS_PER_PREFACE_PAGE = 22
+
+
+def format_page_badge(paper_entry: dict) -> str:
+    """Distinguish 1-page official DOI cards from full-text PDF page counts."""
+    if "[공식DOI카드]" in paper_entry.get("file", ""):
+        return f"DOI카드({paper_entry['pages']}p)"
+    return f"{paper_entry['pages']}p"
+
+
+def build_external_doi_ledger_html(external_ledger: dict) -> str:
+    """Build clean A4 HTML for the deduplicated external DOI, standards, and venue URL ledger."""
+    academic_items = external_ledger["academic_dois"]
+    standard_items = external_ledger["standard_dois"]
+    venue_items = external_ledger["venue_urls"]
+    total_count = len(academic_items) + len(standard_items) + len(venue_items)
+
+    academic_rows = "".join(
+        "<tr>"
+        f"<td style='text-align:center;'>{index}</td>"
+        f"<td style='text-align:center;white-space:nowrap;'>{html.escape(item['year'])}</td>"
+        f"<td>{html.escape(item['title'])}</td>"
+        f"<td><code>{html.escape(item['repos'])}</code></td>"
+        f"<td><a href='https://doi.org/{html.escape(item['doi'])}'>{html.escape(item['doi'])}</a></td>"
+        "</tr>"
+        for index, item in enumerate(academic_items, 1)
+    )
+    standard_rows = "".join(
+        "<tr>"
+        f"<td style='text-align:center;'>{index}</td>"
+        f"<td style='text-align:center;white-space:nowrap;'>{html.escape(item['year'])}</td>"
+        f"<td>{html.escape(item['title'])}</td>"
+        f"<td><code>{html.escape(item['repos'])}</code></td>"
+        f"<td><a href='https://doi.org/{html.escape(item['doi'])}'>{html.escape(item['doi'])}</a></td>"
+        "</tr>"
+        for index, item in enumerate(standard_items, 1)
+    )
+    venue_rows = "".join(
+        "<tr>"
+        f"<td style='text-align:center;'>{index}</td>"
+        f"<td><code>{html.escape(item['repos'])}</code></td>"
+        f"<td><a href='{html.escape(item['url'])}'>{html.escape(item['url'])}</a></td>"
+        "</tr>"
+        for index, item in enumerate(venue_items, 1)
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>07. 외부 인용 유료 논문 · 국제 표준 DOI {total_count}건 클릭 원장</title>
+<style>
+  @page {{
+    size: A4 portrait;
+    margin: 13mm 12mm 14mm 12mm;
+    @bottom-right {{
+      content: counter(page) " / " counter(pages);
+      font-family: "Apple SD Gothic Neo", sans-serif;
+      font-size: 8pt;
+      color: #627D98;
+    }}
+  }}
+  body {{ font-family: "Apple SD Gothic Neo", "AppleGothic", sans-serif; font-size: 8.6pt; line-height: 1.45; color: #1C252C; margin: 0; }}
+  .banner {{ background: #FAF8F4; border: 1px solid #D6CEC0; border-left: 5px solid #264653; border-radius: 6px; padding: 11px 14px; margin-bottom: 12px; }}
+  .eyebrow {{ font-size: 7.5pt; font-weight: 700; color: #9C4A22; letter-spacing: 0.06em; }}
+  .banner h1 {{ margin: 3px 0 4px; font-size: 13.5pt; color: #1C252C; border: none; }}
+  .banner p {{ margin: 0; font-size: 8.4pt; color: #334E68; }}
+  h2 {{ font-size: 10.5pt; color: #264653; border-bottom: 1.5px solid #264653; padding-bottom: 3px; margin: 13px 0 7px; page-break-after: avoid; }}
+  table {{ width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 7.6pt; margin-bottom: 12px; }}
+  thead {{ display: table-header-group; }}
+  tr {{ page-break-inside: avoid; }}
+  th {{ background: #264653; color: #FFFFFF; padding: 4.5px 5px; text-align: left; border: 1px solid #264653; }}
+  td {{ padding: 4px 5px; border: 1px solid #D6CEC0; vertical-align: top; word-break: break-word; }}
+  tbody tr:nth-child(even) {{ background: #FAF8F4; }}
+  code {{ font-family: "SF Mono", Menlo, monospace; font-size: 6.9pt; background: #F1F5F7; padding: 1px 3px; border-radius: 2px; }}
+  a {{ color: #1B4965; text-decoration: none; }}
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="eyebrow">PAPERS-I-MUST-READ · DEDUPLICATED EXTERNAL DOI LEDGER ({total_count})</div>
+    <h1>07. 외부 인용 유료 논문 · 국제 표준 DOI {total_count}건 클릭 원장</h1>
+    <p>254편 공개 PDF·공식 DOI 카드와 중복 0건으로 정제한 외부 문헌 {total_count}건(학술 논문 DOI {len(academic_items)}건 · 국제 표준/RFC {len(standard_items)}건 · 학회 원문 URL {len(venue_items)}건). 아이패드 GoodNotes에서 각 링크를 탭하면 공식 페이지로 열립니다.</p>
+  </div>
+
+  <h2>1. 학술 논문 DOI ({len(academic_items)}건)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:5%;text-align:center;">번호</th>
+        <th style="width:7%;text-align:center;">연도</th>
+        <th style="width:39%;">제목</th>
+        <th style="width:23%;">인용 저장소</th>
+        <th style="width:26%;">공식 DOI 링크</th>
+      </tr>
+    </thead>
+    <tbody>{academic_rows}</tbody>
+  </table>
+
+  <h2>2. 국제 표준 · RFC DOI ({len(standard_items)}건)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:5%;text-align:center;">번호</th>
+        <th style="width:7%;text-align:center;">연도</th>
+        <th style="width:41%;">표준명</th>
+        <th style="width:21%;">인용 저장소</th>
+        <th style="width:26%;">공식 DOI 링크</th>
+      </tr>
+    </thead>
+    <tbody>{standard_rows}</tbody>
+  </table>
+
+  <h2>3. 학회 · 저널 원문 URL ({len(venue_items)}건)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:6%;text-align:center;">번호</th>
+        <th style="width:30%;">인용 저장소</th>
+        <th style="width:64%;">공식 URL</th>
+      </tr>
+    </thead>
+    <tbody>{venue_rows}</tbody>
+  </table>
+</body>
+</html>
+"""
 
 
 def short_folder_code(stage_folder_name: str) -> str:
@@ -607,7 +739,7 @@ def build_master_roadmap_html(
         entry = paper_by_orig_id[orig_id]
         return (
             f"<code>{html.escape(short_folder_code(entry['stage_folder']))}</code> "
-            f"<strong>{html.escape(entry['seq_code'])}</strong> {html.escape(short_label)}({entry['pages']}p)"
+            f"<strong>{html.escape(entry['seq_code'])}</strong> {html.escape(short_label)}({format_page_badge(entry)})"
         )
 
     bridge_rows_specs = (
@@ -655,7 +787,7 @@ def build_master_roadmap_html(
         starter_items = "".join(
             f"<li><strong>{html.escape(paper_entry['seq_code'])} ({html.escape(paper_entry['orig_display_id'])})</strong> "
             f"— {html.escape(paper_entry['korean_subtitle'])} "
-            f"({paper_entry['pages']}쪽 · {html.escape(paper_entry['domain'])})</li>"
+            f"({format_page_badge(paper_entry)} · {html.escape(paper_entry['domain'])})</li>"
             for paper_entry in stage_papers[:5]
         )
         stage_cards_html.append(
@@ -678,7 +810,8 @@ def build_master_roadmap_html(
     for pair in clash_pairs:
         paper_refs = " + ".join(
             f"<strong>{html.escape(ref['seq_code'])}</strong> ({html.escape(ref['orig_id'])}, "
-            f"<code>{html.escape(short_folder_code(ref['stage_folder']))}</code>, {ref['pages']}p)"
+            f"<code>{html.escape(short_folder_code(ref['stage_folder']))}</code>, "
+            f"{format_page_badge(paper_by_orig_id.get(ref['orig_id'], ref))})"
             for ref in pair["papers"]
         )
         clash_rows_html.append(
@@ -704,7 +837,7 @@ def build_master_roadmap_html(
             f"<td><strong>{html.escape(paper_entry['korean_subtitle'])}</strong>"
             f"<div class='app-en'>{html.escape(paper_entry['title'])}</div></td>"
             f"<td>{html.escape(paper_entry['domain'])}</td>"
-            f"<td style='text-align:center;'>{paper_entry['pages']}p</td>"
+            f"<td style='text-align:center;'>{format_page_badge(paper_entry)}</td>"
             f"<td style='text-align:center;font-weight:700;color:#9C4A22;'>p.{wb_page}</td>"
             "</tr>"
         )
@@ -829,7 +962,7 @@ def build_master_roadmap_html(
     <strong>해설·결론을 보며 진행해도 되는 조건:</strong> 해설이나 결론을 먼저 보는 일 자체가 금기는 아닙니다. 각 단계의 전제와 경계 조건을 스스로 캐묻고 반례를 대입하는 반증 습관이 이미 몸에 배어 있다면 해설을 보며 진행해도 원거리 전이 효과가 유지됩니다(Chi et al. 1989 자기설명 효과; Chi &amp; Wylie 2014 구성적 참여; Kalyuga et al. 2003 숙련도 역전). 3분 직관 베팅은 수동 고개 끄덕임을 막는 구조적 안전장치입니다.
   </div>
 
-  <h2>1.3 이 교안을 인공지능에 먹일 때의 양측 근거 (Map, Not a Manual)</h2>
+  <h2>1.3 이 교안을 인공지능에 투입할 때의 양측 근거 (Map, Not a Manual)</h2>
   <p>이 {total_papers}편 아카이브와 심화 사전은 인간 독자뿐 아니라 인공지능 모델과 코딩 에이전트에 공급하는 정제 지식 자산이기도 합니다. 학술 논문과 빅테크 실무 사례를 양쪽 모두 대조하면 결과는 형식과 주입 방식에서 갈립니다(상세 원장: <code>00_전체지도_및_심화사전/08_교안_AI투입_양측근거원장.pdf</code>).</p>
 
   <table>
@@ -848,7 +981,7 @@ def build_master_roadmap_html(
       </tr>
       <tr>
         <td><strong>데이터 원천</strong></td>
-        <td>1차 원전 검증 없이 인공지능이 만든 산문을 다시 모델에 먹이면 꼬리 분포가 지워지는 모델 붕괴가 일어납니다(Shumailov et al. Nature 2024).</td>
+        <td>1차 원전 검증 없이 인공지능이 만든 산문을 다시 모델에 투입하면 꼬리 분포가 지워지는 모델 붕괴가 일어납니다(Shumailov et al. Nature 2024).</td>
         <td>잡음을 걷어낸 교과서급 데이터와 단계별 커리큘럼은 모델 크기 격차를 뒤집습니다(Microsoft Phi-1 2023; Meta LIMA 2023; Bengio Curriculum Learning 2009).</td>
       </tr>
       <tr>
@@ -903,7 +1036,7 @@ def build_master_roadmap_html(
   <p><strong>탈출 1 — 3패스 축약(Keshav 2007):</strong> 전체 {total_papers}편 중 80%는 1패스(5분 뼈대)와 2패스(그림·표·원인 절 25분)로 충분합니다. 50쪽이 넘는 표준서나 서베이는 통독하지 않고 목차에서 필요한 1개 절만 사전처럼 꺼내 읽습니다.</p>
   <p><strong>탈출 2 — 수식 한국어 번역 3규칙:</strong> 그리스 문자를 외우기 전에 ① 입력·연산·목표 3덩어리로 네모 상자를 치고, ② 기호를 인과 동사로 직역하며(<code>P(Y|X)</code>는 조건 X일 때 Y 비율, <code>|-</code>는 논리 보장), ③ 0·1·100 같은 극단값을 대입해 깨지는 반례를 확인합니다. 예를 들어 정족수 <code>R + W &gt; N</code>에서 <code>N=3, R=1, W=1</code>을 넣으면 최신값 보장이 즉시 깨집니다.</p>
   <p><strong>탈출 3 — 용어 2분 경계:</strong> 모르는 영어 단어를 매번 검색하면 작업 기억이 끊깁니다. 처음 본 용어는 동그라미만 치고 넘어가되, 핵심 도표나 결론에 3번 이상 반복될 때만 2분 이내로 한 줄 비유를 적어 복귀합니다.</p>
-  <p><strong>탈출 4 — 징검다리 우회 규칙:</strong> 같은 절을 15분 넘게 읽어도 문제의식이 잡히지 않으면 독해력 문제가 아니라 선행 배경이 빠진 상태입니다. 아래 표에 따라 <code>01_Stage0</code>·<code>02_Stage1</code>의 짧은 고전 1편을 먼저 읽고 돌아옵니다.</p>
+  <p><strong>탈출 4 — 징검다리 우회 규칙:</strong> 같은 절을 15분 넘게 읽어도 문제의식이 잡히지 않으면 독해력 문제가 아니라 선행 배경이 빠진 상태입니다. 아래 표에 따라 부족한 선행 개념을 다루는 기준 논문 1편을 먼저 읽고 돌아옵니다.</p>
 
   <table>
     <thead>
@@ -994,8 +1127,8 @@ def build_master_roadmap_html(
       <tr><td><code>04_업무방식_이해검증근거_63건.pdf</code></td><td>1972~2026 이해·검증 중심 개발 1차 근거 63건 식별자 조회</td></tr>
       <tr><td><code>05_연구분야_지적계보_지도.pdf</code></td><td>신뢰 가능한 AI 시스템 엔지니어링 4대 연구 영토와 방향 지도</td></tr>
       <tr><td><code>06_적대적감사원장.pdf</code></td><td>과거 문서 감사 42건 판정과 허위 식별자 격리 기록 확인</td></tr>
-      <tr><td><code>07_외부인용_유료표준DOI_91건_클릭원장.pdf</code></td><td>공개 PDF 미제공 유료 논문·표준·RFC 91건의 공식 DOI 클릭 링크 모음</td></tr>
-      <tr><td><code>08_교안_AI투입_양측근거원장.pdf</code></td><td>정제 교안·문서를 기계 학습과 에이전트에 먹일 때의 실패·성공 양측 근거</td></tr>
+      <tr><td><code>07_외부인용_유료표준DOI_{ext_doi_total}건_클릭원장.pdf</code></td><td>공개 PDF 미제공 유료 논문·표준·RFC {ext_doi_total}건(중복 제거)의 공식 DOI 클릭 링크 모음</td></tr>
+      <tr><td><code>08_교안_AI투입_양측근거원장.pdf</code></td><td>정제 교안·문서를 기계 학습과 에이전트에 투입할 때의 실패·성공 양측 근거</td></tr>
       <tr><td><code>09~11_goodnotes-*.pdf</code></td><td>단편 5블록(세로 A4) · 대립쌍 비교(가로 A4) · 누적 읽기 트래커(세로 A4)</td></tr>
     </tbody>
   </table>
@@ -1075,23 +1208,30 @@ def validate_catalog_and_disk(
     return findings
 
 
-def normalize_goodnotes_templates_in_reference_dir(reference_directory: Path) -> None:
-    """Keep existing GoodNotes templates and order them cleanly as 09..11 after 08 reference PDF."""
+def normalize_goodnotes_templates_in_reference_dir(reference_directory: Path) -> dict[str, int]:
+    """Copy all 3 reproducible GoodNotes templates as 09..11 and return their page counts."""
     single_src = REPOSITORY_ROOT / "journal" / "templates" / "goodnotes-single-note-a4.pdf"
     clash_src = REPOSITORY_ROOT / "journal" / "templates" / "goodnotes-clash-pair-a4-landscape.pdf"
-    old_tracker = reference_directory / "10_goodnotes-누적읽기트래커_세로A4.pdf"
-    new_tracker = reference_directory / "11_goodnotes-누적읽기트래커_세로A4.pdf"
-    old_single = reference_directory / "08_goodnotes-단편필기_5블록코넬_세로A4.pdf"
-    old_clash = reference_directory / "09_goodnotes-대립쌍비교_가로A4.pdf"
+    tracker_src = REPOSITORY_ROOT / "journal" / "templates" / "goodnotes-reading-tracker-a4.pdf"
+    for obsolete_name in (
+        "08_goodnotes-단편필기_5블록코넬_세로A4.pdf",
+        "09_goodnotes-대립쌍비교_가로A4.pdf",
+        "10_goodnotes-누적읽기트래커_세로A4.pdf",
+    ):
+        obsolete_path = reference_directory / obsolete_name
+        if obsolete_path.is_file():
+            obsolete_path.unlink()
 
-    if old_tracker.is_file() and not new_tracker.is_file():
-        old_tracker.rename(new_tracker)
-    if old_single.is_file():
-        old_single.unlink()
-    if old_clash.is_file():
-        old_clash.unlink()
-    shutil.copy2(single_src, reference_directory / "09_goodnotes-단편필기_5블록코넬_세로A4.pdf")
-    shutil.copy2(clash_src, reference_directory / "10_goodnotes-대립쌍비교_가로A4.pdf")
+    copied_pages: dict[str, int] = {}
+    for source_path, target_name in (
+        (single_src, "09_goodnotes-단편필기_5블록코넬_세로A4.pdf"),
+        (clash_src, "10_goodnotes-대립쌍비교_가로A4.pdf"),
+        (tracker_src, "11_goodnotes-누적읽기트래커_세로A4.pdf"),
+    ):
+        destination_path = reference_directory / target_name
+        shutil.copy2(source_path, destination_path)
+        copied_pages[target_name] = inspect_pdf_page_count(destination_path)
+    return copied_pages
 
 
 def build_ipad_edition(catalog_payload: dict, ipad_directory: Path) -> dict:
@@ -1099,7 +1239,7 @@ def build_ipad_edition(catalog_payload: dict, ipad_directory: Path) -> dict:
     chrome_binary = find_chrome_binary()
     reference_directory = ipad_directory / "00_전체지도_및_심화사전"
     reference_directory.mkdir(parents=True, exist_ok=True)
-    normalize_goodnotes_templates_in_reference_dir(reference_directory)
+    template_page_summary = normalize_goodnotes_templates_in_reference_dir(reference_directory)
 
     reference_page_summary: dict[str, int] = {}
     for relative_markdown_path, output_pdf_name, banner_title in REFERENCE_PDF_SPECS:
@@ -1109,6 +1249,27 @@ def build_ipad_edition(catalog_payload: dict, ipad_directory: Path) -> dict:
         output_pdf_path = reference_directory / output_pdf_name
         page_count = render_html_to_pdf(chrome_binary, full_html, output_pdf_path)
         reference_page_summary[output_pdf_name] = page_count
+
+    if DEFAULT_EXTERNAL_LEDGER_PATH.is_file():
+        for old_ext_pdf in reference_directory.glob("07_외부인용_유료표준DOI_*건_클릭원장.pdf"):
+            old_ext_pdf.unlink()
+        external_ledger = json.loads(DEFAULT_EXTERNAL_LEDGER_PATH.read_text(encoding="utf-8"))
+        external_total = (
+            len(external_ledger["academic_dois"])
+            + len(external_ledger["standard_dois"])
+            + len(external_ledger["venue_urls"])
+        )
+        external_pdf_name = f"07_외부인용_유료표준DOI_{external_total}건_클릭원장.pdf"
+        external_pdf_path = reference_directory / external_pdf_name
+        external_pages = render_html_to_pdf(
+            chrome_binary,
+            build_external_doi_ledger_html(external_ledger),
+            external_pdf_path,
+        )
+        reference_page_summary[external_pdf_name] = external_pages
+
+    reference_page_summary.update(template_page_summary)
+    reference_page_summary = dict(sorted(reference_page_summary.items()))
 
     stage_workbooks_manifest: dict[str, dict] = {}
     workbook_preface_counts: dict[str, int] = {}

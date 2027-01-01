@@ -5,17 +5,19 @@ authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-09'
-updated_date: '2026-12-24'
+updated_date: '2027-01-01'
 ---
 
-# 연구 분야 및 핵심 주제 지도 — 신뢰 가능한 AI 시스템 엔지니어링
+# 07. 연구 분야 및 핵심 주제 지도 — 신뢰 가능한 AI 시스템 엔지니어링
 
-<!-- [왜] 바탕화면 MAP/subject.md에 분리되어 있던 연구 분야·주제 분류 문서를 문헌 아카이브(papers-i-must-read)의 단일 정본으로 통합해, 13대 기둥 72편 논문 및 4대 가설(H1~H4)과 직접 연결하기 위해 이관했다. -->
-<!-- [동작] (1) 4축 지적 계보 교차점, (2) 집중 탐구할 4대 핵심 연구 영토(자동 형식화·RLVR·에이전트 실행 격리/eBPF 관측·아키텍처 피트니스 함수), (3) 3갈래 커리어·연구 포지셔닝 비교표와 수렴 결론을 정리한다. -->
-<!-- [확인] ~/githubs/bin/source-header lint --strict . 및 ~/githubs/bin/docsync check . --strict 통과로 헤더·상대 링크·표 형식을 검증한다. -->
-<!-- [한계] 본 문서는 2026-12-09 작성된 방향성·연구 주제 지도 원문을 이관한 전략 메모이며, 개별 논문 식별자와 실측 검증 근거는 01·03·04·06 문서에 분리 기록한다. -->
+## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
-> [← 문헌 아카이브 메인으로 돌아가기](../README.md) · [72편 핵심 학술 정본 (01)](./01-ESSENTIAL_CANON_TOP_TIER.md) · [이론 · 가설 · 미해결 과제 (04)](./04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [업무 방식 근거 원장 63건 (06)](./06-AI_NATIVE_SOFTWARE_ENGINEERING_EVIDENCE.md)
+- **[왜]**: 별도 메모로 떨어져 있던 연구 분야·주제 지도를 `papers-i-must-read` 정본으로 통합해 `72`편(`217`편 확장) 문헌과 `4`대 가설(`H1~H4`), `4`개 공학 층위와 직접 연결했다.
+- **[동작]**: (1) `4`축 지적 계보 교차점, (2) 집중 탐구할 `4`대 핵심 연구 영토(자동 형식화 · 검증 가능한 보상 기반 강화 학습 · 에이전트 격리/eBPF 관측 · 아키텍처 피트니스 함수), (3) `3`갈래 커리어·연구 포지셔닝 비교표를 정리한다.
+- **[확인]**: `source-header lint --strict .` 및 `docsync check . --strict` 통과로 헤더·상대 링크·표 형식을 검증한다.
+- **[한계]**: 이 문서는 방향성과 연구 주제 지도를 다루는 전략 메모이며, 개별 논문 식별자와 실증 수치는 `01`·`03`·`04`·`06`·`08` 문서에 분리 기록한다.
+
+> [← 문헌 아카이브 메인으로 돌아가기](../README.md) · [72편 핵심 정본 (01)](./01-ESSENTIAL_CANON_TOP_TIER.md) · [이론·가설 (04)](./04-THEORY_HYPOTHESES_AND_OPEN_PROBLEMS.md) · [AI 투입 양측 근거 (08)](./08-CURATED_KNOWLEDGE_FOR_AI_EVIDENCE.md)
 
 ---
 

@@ -5,17 +5,17 @@ authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-19'
-updated_date: '2026-12-22'
+updated_date: '2027-01-01'
 ---
 
 # 02. 소프트웨어 공학 개발 방법론 · 실무자 하네스 · 기업 프로덕션 사례 총람
 
 ## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
-- **[왜]**: 애자일(Agile)·스크럼(Scrum)·테스트 주도 개발(Test-Driven Development)만 단편적으로 보면 통합 프로세스(Unified Process), 익스트림 프로그래밍(Extreme Programming), 칸반(Kanban), V-모델(V-Model), 나선형 모델(Spiral Model), 클린룸 소프트웨어 공학(Cleanroom Software Engineering), 도메인 주도 설계(Domain-Driven Design), 계약에 의한 설계(Design by Contract), 플랫폼 공학(Platform Engineering), 팀 토폴로지(Team Topologies), 하네스 공학(Harness Engineering)까지 이어지는 전체 지형을 놓친다. 또한 실무 생태계의 대표 구성(아판 무스타파의 `affaan-m/ECC`, 로렌 탄의 `pstack`·`poteto/noodle`·`poteto/brainmaxxing` 등)과 Stripe·OpenAI·Anthropic·Google·Meta·Spotify·Uber 등 실제 기업의 프로덕션 수치를 대조해야 `coralstay` 실험 1·2의 위치를 객관적으로 판정할 수 있다.
-- **[동작]**: 4개 장으로 구성한다. (1) 고전·현대 소프트웨어 공학 6대 계열·19개 방법론의 원전, 2023–2026년 코딩 에이전트 실증 수치, 학술 공백(Research Gap) 전수 비교표; (2) 2019–2026년 포스트-애자일(Post-Agile) 현대 실무 방법론 5축; (3) **아판 무스타파(Affaan Mustafa)의 `affaan-m/ECC`**와 **로렌 탄(Lauren Tan, `@poteto`)의 `pstack`·`noodle`·`brainmaxxing`**을 포함한 실무자 하네스·명세 주도 도구 10종과 `coralstay` 대조; (4) 실제 기업 11곳의 프로덕션 에이전트 배포 수치·결정론적 가드레일·실패 사례 종합.
-- **[확인]**: 본 문서의 모든 학술 식별자(`arXiv`/`DOI`), 실무자 저장소 주소(`https://github.com/affaan-m/ECC`, `https://github.com/cursor/plugins/tree/main/pstack`, `https://github.com/poteto/noodle`, `https://github.com/poteto/brainmaxxing` 등), 기업 엔지니어링 블로그 주소 및 프로덕션 수치는 2026-12-19~2026-12-22 기준 1차 원문과 GitHub 응용 프로그래밍 인터페이스(API)로 교차 검증했으며, 직접 실증 논문이 부재한 5개 방법론(+1개 부분 공백)은 추측으로 메우지 않고 `실증 공백 (Research Gap)`으로 명시했다.
-- **[한계]**: 기업 엔지니어링 블로그 수치(예: 주간 병합 요청 수, 시간 절감률)는 사내 비공개 코드베이스·전용 인프라 기준의 자기 보고(Self-Reported) 지표이며 동료 심사 통제 실험과 동일 선상에서 일반화할 수 없다.
+- **[왜]**: 애자일이나 테스트 주도 개발만 부분적으로 보면 고전 방법론부터 현대 하네스 공학까지의 전체 흐름을 놓치기 쉽다. 실무 생태계 도구(`affaan-m/ECC`, `pstack`, `noodle`, `brainmaxxing`)와 Stripe·OpenAI·Anthropic·Google·Meta·Spotify·Uber 프로덕션 수치를 함께 비교해 현재 설계 위치를 객관적으로 파악하기 위해 정리했다.
+- **[동작]**: 네 장으로 구성한다. (1) 고전·현대 소프트웨어 공학 `19`대 방법론의 원전과 코딩 에이전트 실증·연구 공백 비교표; (2) `2019–2026`년 포스트-애자일 실무 방법론 `5`축; (3) 실무자 하네스·명세 도구 `10`종 비교; (4) 글로벌 기업 `11`곳의 프로덕션 배포 수치와 가드레일 종합.
+- **[확인]**: 모든 논문 식별자(`arXiv`·`DOI`), 실무자 저장소 주소, 기업 엔지니어링 블로그 수치를 1차 원문으로 교차 검증했다. 직접 통제 실험이 없는 `5`개(+부분 `1`개) 방법론은 추측하지 않고 `실증 공백 (Research Gap)`으로 명시했다.
+- **[한계]**: 기업 엔지니어링 블로그 수치(주간 병합 요청 수, 시간 절감률 등)는 각 사 비공개 환경 기준의 보고치이므로 동료 심사 통제 실험과 동일 조건으로 일반화할 수 없다.
 
 ---
 

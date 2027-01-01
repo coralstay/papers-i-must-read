@@ -5,17 +5,17 @@ authors: [coralstay, ai-antigravity]
 license: AGPL-3.0-only
 status: draft
 created_date: '2026-12-19'
-updated_date: '2026-12-24'
+updated_date: '2027-01-01'
 ---
 
 # 03. 적대적 인용 · 방법론 검증 및 문서 정리 원장 (20개 저장소 · 42건)
 
 ## 문서 헤더 (`[왜] [동작] [확인] [한계]`)
 
-- **[왜]**: 과거에 대형 언어 모델(Large Language Model)과 함께 논문을 참고해 작성한 설계 문서·참고 문헌·실험 보고서, 그리고 본 저장소(`papers-i-must-read`, 구 `must-read-papers`) v1 초판 자체에 **허위·환각 식별자, 학회 게재처 부풀리기, 시대착오 인용, 범위 과장, 수학·통계 오류, 2.35MB 중복 덤프**가 섞여 있는지를 적대적으로 판별하고, 불필요하거나 틀린 문서를 과감히 정리해야 했다.
-- **[동작]**: `*.bak` 격리 파일을 완전 배제한 상태에서 20개 핵심 저장소의 인용·코드·체크섬·원문 `PDF`·공식 웹 색인을 교차 검증한 42건의 판정 결과를 `catalog/adversarial-audit-ledger.json`에 고정하고, (1) `papers-i-must-read`(구 `must-read-papers`) 내부 즉시 삭제·정화 완료 내역, (2) 타 저장소별 외과적 정리(`DELETE` / `FIX_CITATION` / `NARROW_CLAIM` / `PRUNE` / `KEEP`) 목록, (3) 허위 인용을 배제한 전체 48개 저장소(공개 46 · 비공개 2) 정화 색인으로 정리한다.
-- **[확인]**: 모든 42건의 판정(`INVALID_CITATION 10`, `OVERCLAIMED_SCOPE 11`, `METHODOLOGICAL_FLAW 5`, `REDUNDANT_OR_STALE_DOC 4`, `REDUNDANT_OR_BLOAT 3`, `VALID_AND_RIGOROUS 9`)은 파일 경로·줄 번호·`shasum -a 256 -c`·`pdftotext`·공식 `arXiv`/`DOI`/표준 규격 웹 검색 증거에 1:1로 묶여 있다.
-- **[한계]**: 본 저장소(`papers-i-must-read`, 구 `must-read-papers`) 내부 결함(`MRP-01`~`MRP-04`)은 즉시 삭제·재구축을 완료했으나, **타 저장소(10여 곳)의 파일 삭제 및 문서 수정은 소유자 확인 없이 임의 파기하지 않고 정확한 파일·줄 번호 목록으로 제시해 확정 후 실행**한다. 본 문서에 기록된 허위 `arXiv`/`DOI` 번호는 오직 **격리·삭제 대상 감사 기록**으로만 기재되며, 유효 인용 정본(`docs/01`, `catalog/essential-canon.json`)에는 단 1건도 포함되지 않는다.
+- **[왜]**: 과거 대형 언어 모델(Large Language Model)과 함께 만든 설계 문서와 초판 아카이브에 허위 식별자, 과장된 범위, 수학 오류, 중복 덤프가 섞여 있는지 적대적으로 가려내고 정리하기 위해 작성했다.
+- **[동작]**: `20`개 핵심 저장소의 인용·코드·원문 `PDF`를 교차 검증한 `42`건 판정을 `catalog/adversarial-audit-ledger.json`에 고정했다. 본 저장소 즉시 정리 내역, 타 저장소 수정 목록, 전체 `48`개 저장소 정화 색인을 한 곳에 모은다.
+- **[확인]**: `42`건 판정(`INVALID_CITATION 10`, `OVERCLAIMED_SCOPE 11`, `METHODOLOGICAL_FLAW 5`, `REDUNDANT_OR_STALE_DOC 4`, `REDUNDANT_OR_BLOAT 3`, `VALID_AND_RIGOROUS 9`)을 파일 경로·줄 번호·체크섬·공식 `arXiv`/`DOI` 조회 증거와 1:1로 묶었다.
+- **[한계]**: 본 저장소 내부 결함(`MRP-01`~`MRP-04`)은 정리 완료했고, 타 저장소 정리 항목은 소유자 확인 후 적용하도록 경로와 줄 번호로 명시했다. 본 문서에 적은 허위 식별자는 오직 격리·삭제 기록 용도이며 정본(`docs/01`)에는 `0`건이다.
 
 ---
 
